@@ -1,6 +1,6 @@
 ## A faire pour le 23/09/2021
 
-- [ ] 1. Trouver un "client" (hors de votre équipe) pour votre projet
+- [X] 1. Trouver un "client" (hors de votre équipe) pour votre projet
 - [ ] 2. Avoir discuté en équipe (et avec le client) pour bien définir les objectifs du projet choisi.
 
 <details>
