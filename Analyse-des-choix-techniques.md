@@ -78,13 +78,28 @@ Angular s’appuie sur des modules pour que chaque membre de l'équipe puisse tr
 
 ### Flutter
 
-<u>```Langage```</u> : 
+<u>```Langage```</u> : Dart (langage de programmation unique)
 
 <u>```Description```</u> : 
+Flutter est la boîte à outils d'interface utilisateur de Google permettant de créer des applications compilées en mode natif pour le mobile, le web et le bureau à partir d'un seul code. Flutter est doté d'un moteur de rendu de widgets en 2D qui fonctionne de manière cohérente avec Dart Framework et affiche l'interface utilisateur dans le canevas fourni par la plateforme. <br><br>
+Flutter se compose de 2 parties principales ; d’une part, on peut retrouver un SDK (Software Development Kit) qui est donc une collection d'outils qui vont aider à développer des applications. D’une autre part, on retrouve un Framework qui est une collection d'éléments d'interface utilisateur réutilisables (boutons, entrées de texte, curseurs, etc.) qu’il est possible de personnaliser pour nos propres besoins. <br>
+Pour développer avec Flutter, il faut utiliser langage de programmation appelé Dart. Ce langage ressemble à du Java/C++.
 
-<u>```Avantages```</u> : 
+<u>```Avantages```</u> :
+1. Développement multiplateformes (Android, iOS, Linux, Mac, Windows, Google Fuchsia, et le Web) 
+2. Dû au développement multiplateforme, cela permet un gain de temps car utilisation de la même base de code et une réduction des coûts
+3. Documentation détaillée et communauté
+4. Disponibilité des plugins - Cela permet aux développeurs d'avoir accès à d'autres bibliothèques JS natives. 
+5. Tous les 3 mois environ, une nouvelle version stable de Flutter est publiée - il s'améliore donc constamment pour répondre aux besoins des développeurs, mais reste stable tout de même 
+6. Flutter propose un vaste ensemble de widgets, qui correspondent étroitement à la spécification Material Design. Le catalogue de widgets de Flutter comprend également les widgets Cupertino, qui sont des répliques haute-fidélité de tous les composants d'interface utilisateur présents sur iOS. <br> Également possible de créer ses propres widgets, pour plus de personnalisation
+
 
 <u>```Inconvénients```</u> : 
+1. Nouveau donc peut être moins de features que les autres frameworks, pour l’instant
+2. Apprendre un nouveau langage - Dart 
+3. Certains composants ne sont disponibles que pour iOS ou Android mais pas pour les 2
+4. Toujours en développement et mises à jour continues
+
 
 # Backend
 # Framework CSS
