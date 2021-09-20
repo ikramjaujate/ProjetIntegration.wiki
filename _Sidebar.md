@@ -19,5 +19,5 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9"> Analyse des aspects de sécurité </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-de-la-mise-en-pratique-de-Scrum-et-du-travail-d'%C3%A9quipe"> Analyse de la mise en pratique de Scrum et du travail d'équipe </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Bilan-des-points-forts-et-am%C3%A9liorations"> Bilan des points forts et améliorations </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Schémas techniques </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Liste des user stories </a>
