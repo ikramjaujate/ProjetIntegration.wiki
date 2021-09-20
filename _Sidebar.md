@@ -15,7 +15,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-produit"> Description du produit </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Objectifs-et-valeur-ajout%C3%A9e">  Objectifs et valeur ajoutée du projet</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-du-produit"> Analyse du produit</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Analyse des choix techniques </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-choix-techniques"> Analyse des choix techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Analyse des aspects de sécurité </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Analyse de la mise en pratique de Scrum et du travail d'équipe </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Bilan des points forts et améliorations </a>
