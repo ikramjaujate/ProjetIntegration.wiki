@@ -13,7 +13,7 @@
 <h1>Projet</h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-produit"> Description du produit </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*">  Objectifs et valeur ajoutée du projet</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Objectifs-et-valeur-ajout%C3%A9e">  Objectifs et valeur ajoutée du projet</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Analyse du produit</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Analyse des choix techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*"> Analyse des aspects de sécurité </a>
