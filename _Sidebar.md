@@ -8,4 +8,4 @@
 
 <h1>Rapports des Sprints</h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Product-Owner">Sprint du </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*">Sprint du </a>
