@@ -30,7 +30,8 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-base-de-donn%C3%A9es">Technologies base de données</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frameworks-CSS">Technologies frameworks css</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frontend">Technologies frontend</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs">Technologies serveurs</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs-web">Technologies serveurs web</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GitFlow">Technologie GitFlow</a>
 
 <h1>Sources</h1>
 
