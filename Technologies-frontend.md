@@ -7,6 +7,9 @@ Il s'agit d'une bibliothèque déclarative et très précise qui fournit un code
 Ses principales caractéristiques sont SX et Virtual DOM, qui la distinguent des autres bibliothèques JavaScript. <br>
 React est connu pour son efficacité dans le développement d'applications web, bien qu’il ne se limite pas à cela. 
 
+<details>
+<summary>Avantages et inconvénients</summary><br>
+
 <u>```Avantages```</u> :
 1. Le DOM virtuel améliore et l'expérience de l'utilisateur et le travail du développeur (aide à mettre à jour les changements de l'utilisateur sans l'interférence des autres parties en appliquant des composants isolés)
 2. React optimise la vitesse de chargement des pages ainsi que l'efficacité des applications monopages
@@ -22,10 +25,13 @@ React est connu pour son efficacité dans le développement d'applications web, 
 3. Demande du temps pour l’apprendre jusqu’au bout
 4. Le rythme de développement élevé demande de réapprendre régulièrement les nouvelles façons de faire les choses
 
-<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[2|https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/]])([[3|https://www.w3schools.com/whatis/whatis_react.asp]])([[5|https://www.upgrad.com/blog/what-is-react-a-complete-overview/]])([[6|https://www.javatpoint.com/pros-and-cons-of-react]])([[7|https://rubygarage.org/blog/pros-and-cons-of-reactjs]])
+<h6>Sources : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[2|https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/]])([[3|https://www.w3schools.com/whatis/whatis_react.asp]])([[5|https://www.upgrad.com/blog/what-is-react-a-complete-overview/]])([[6|https://www.javatpoint.com/pros-and-cons-of-react]])([[7|https://rubygarage.org/blog/pros-and-cons-of-reactjs]])</h6>
+
+</details>
 
 
 ### Vue.js
+
 
 <u>```Langage```</u> : JavaScript
 
@@ -33,6 +39,9 @@ React est connu pour son efficacité dans le développement d'applications web, 
 Vue.js travaille principalement avec la couche de présentation. <br>
 Vue.js applique des modèles basés sur HTML et JavaScript. Il peut être appliqué aussi bien à des composants représentés qu'à des applications complètes à page unique.<br>
 Et pour finir, il traite les liaisons de données réactives bidirectionnelles et ne nécessite aucune bibliothèque supplémentaire.
+
+<details>
+<summary>Avantages et inconvénients</summary><br>
 
 <u>```Avantages```</u> : 
 1. Utilise un DOM virtuel (ce qui ne nécessite pas de ressources importantes et toutes les modifications nécessaires sont effectuées et introduites beaucoup plus rapidement)
@@ -48,7 +57,9 @@ Et pour finir, il traite les liaisons de données réactives bidirectionnelles e
 3. Manque de support pour les projets à grande échelle (Vue.js est un framework encore jeune)
 4. Pas autant de plugins supportés par Vue.js comparé à d’autres frameworks
 
-<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[8|https://vuejs.org/v2/guide/]])([[9|https://newline.tech/what-is-vuejs/]])([[10|https://www.altexsoft.com/blog/engineering/pros-and-cons-of-vue-js/]])
+<h6>Sources : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[8|https://vuejs.org/v2/guide/]])([[9|https://newline.tech/what-is-vuejs/]])([[10|https://www.altexsoft.com/blog/engineering/pros-and-cons-of-vue-js/]])</h6>
+
+</details>
 
 
 ### Angular
@@ -59,6 +70,9 @@ Et pour finir, il traite les liaisons de données réactives bidirectionnelles e
 Angular est un framework JavaScript open-source. Google en assure la maintenance, et son objectif principal est de développer des applications monopages. En tant que framework, Angular fournit une structure standard avec laquelle les développeurs peuvent travailler. Il permet aux utilisateurs de créer de grandes applications d'une manière facile à maintenir.
 De plus, Angular travaille avec une liaison de données bidirectionnelle.
 Angular s’appuie sur des modules pour que chaque membre de l'équipe puisse travailler sur sa partie du code sans avoir peur de casser quoi que ce soit dans le code d'un autre. Cela permet donc de réduire la charge pour le chevauchement des travaux et l'assurance qualité.
+
+<details>
+<summary>Avantages et inconvénients</summary><br>
 
 <u>```Avantages```</u> : 
 1. Possible de créer l'interface utilisateur avec des éléments uniques (composants) réutilisables. 
@@ -76,7 +90,9 @@ Angular s’appuie sur des modules pour que chaque membre de l'équipe puisse tr
 3. La documentation du CLI est mal décrite
 4. Nombre limité d'options de référencement et la faible accessibilité pour les robots d'exploration des moteurs de recherche
 
-<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[11|https://www.simplilearn.com/tutorials/angular-tutorial/what-is-angular#what_is_angular]])([[12|https://www.hostinger.com/tutorials/what-is-angular]])([[13|https://www.edureka.co/blog/advantages-and-disadvantages-of-angular/]])
+<h6>Sources : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[11|https://www.simplilearn.com/tutorials/angular-tutorial/what-is-angular#what_is_angular]])([[12|https://www.hostinger.com/tutorials/what-is-angular]])([[13|https://www.edureka.co/blog/advantages-and-disadvantages-of-angular/]])</h6>
+
+</details>
 
 
 ### Flutter
@@ -87,6 +103,9 @@ Angular s’appuie sur des modules pour que chaque membre de l'équipe puisse tr
 Flutter est la boîte à outils d'interface utilisateur de Google permettant de créer des applications compilées en mode natif pour le mobile, le web et le bureau à partir d'un seul code. Flutter est doté d'un moteur de rendu de widgets en 2D qui fonctionne de manière cohérente avec Dart Framework et affiche l'interface utilisateur dans le canevas fourni par la plateforme. <br><br>
 Flutter se compose de 2 parties principales ; d’une part, on peut retrouver un SDK (Software Development Kit) qui est donc une collection d'outils qui vont aider à développer des applications. D’une autre part, on retrouve un Framework qui est une collection d'éléments d'interface utilisateur réutilisables (boutons, entrées de texte, curseurs, etc.) qu’il est possible de personnaliser pour nos propres besoins. <br>
 Pour développer avec Flutter, il faut utiliser langage de programmation appelé Dart. Ce langage ressemble à du Java/C++.
+
+<details>
+<summary>Avantages et inconvénients</summary><br>
 
 <u>```Avantages```</u> :
 1. Développement multiplateformes (Android, iOS, Linux, Mac, Windows, Google Fuchsia, et le Web) 
@@ -102,4 +121,8 @@ Pour développer avec Flutter, il faut utiliser langage de programmation appelé
 3. Certains composants ne sont disponibles que pour iOS ou Android mais pas pour les 2
 4. Toujours en développement et mises à jour continues
 
-<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[4|https://www.perfecto.io/blog/what-is-flutter-framework]])([[14|https://blog.udemy.com/what-is-flutter/]])([[15|https://www.educba.com/what-is-flutter/]])([[16|https://www.freecodecamp.org/news/what-is-flutter-and-why-you-should-learn-it-in-2020/]])
+<h6>Sources : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[4|https://www.perfecto.io/blog/what-is-flutter-framework]])([[14|https://blog.udemy.com/what-is-flutter/]])([[15|https://www.educba.com/what-is-flutter/]])([[16|https://www.freecodecamp.org/news/what-is-flutter-and-why-you-should-learn-it-in-2020/]])</h6>
+
+</details>
+
+<h6>Toutes les sources utilisées sur cette page-ci peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-frontend]].</h6>
