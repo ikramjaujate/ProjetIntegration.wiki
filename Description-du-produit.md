@@ -1,5 +1,5 @@
 ## Client 
-Notre client est Martin Michotte, ancien étudiant de l'EPHEC en TI. Il travaille actuellement dans ... en tant que ... .
+Notre client est Martin Michotte, ancien étudiant de l'EPHEC en TI. Il travaille actuellement en tant que technical engineer .
 
 Il souhaiterait posséder un moyen de déverrouiller une porte grâce à la reconnaissance faciale.
 
