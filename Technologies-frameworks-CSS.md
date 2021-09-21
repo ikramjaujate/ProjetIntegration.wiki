@@ -16,7 +16,7 @@ Bootstrap est l’un des frameworks CSS les plus utilisés actuellement.
 2. Bootstrap n’étant compatible qu’avec la dernière version des navigateurs populaires, ce n'est pas le cas avec les anciennes versions. Donc l'apparence d’un site Web dépendra entièrement de la diligence des utilisateurs à mettre à jour leur navigateur.
 3. Disposer d'un grand nombre de fonctions implique des fichiers de grande taille. Cela peut donc ralentir le temps de chargement du site Web et surcharger le serveur si on ne fait pas attention. 
 
-<u>```Sources```</u> : (1)(2)
+<u>```Sources```</u> : ([[1|https://www.mockplus.com/blog/post/css-framework]])([[2|https://www.hostinger.com/tutorials/what-is-bootstrap/]])
 
 
 ### Semantic UI 
@@ -36,7 +36,7 @@ Leur but est de créer des interfaces utilisateur intuitives.
 2. Peu de compatibilité au niveau des navigateurs
 4. Soutien limité de la communauté
 
-<u>```Sources```</u> : (1)(3)(4)(5)
+<u>```Sources```</u> : ([[1|https://www.mockplus.com/blog/post/css-framework]])([[3|https://www.geeksforgeeks.org/introduction-to-semantic-ui/]])([[4|https://excodus.com/en/blog/post/what-semantic-ui-and-how-set-environment]])([[5|https://developerz.software/2020/03/29/semantic-ui-or-bootstrap-discover-the-pros-and-cons-of-each-framework/]])
 
 
 ### Tailwind css
@@ -54,7 +54,7 @@ Tailwind est écrit en PostCSS et configuré en JavaScript, ce qui signifie que 
 <u>```Inconvénients```</u> :
 1. Difficile à utiliser si pas d’expérience avec les classes utilitaires 
 
-<u>```Sources```</u> : (1)(6)(7)
+<u>```Sources```</u> : ([[1|https://www.mockplus.com/blog/post/css-framework]])([[6|https://material-tailwind.com/documentation/what-is-tailwind-css]])([[7|https://hackernoon.com/introducing-tailwind-css-pros-and-cons-of-tailwind-hd2k3zt2]])
 
 
 ### Chakra UI
@@ -72,4 +72,4 @@ Sa simplicité, son accessibilité, sa modularité le rendent plus performant. <
 <u>```Inconvénients```</u> :
 1. Impossible de styliser certains composants (comme les switchs, les cases à cocher et certains autres composants)
 
-<u>```Sources```</u> : (8)(9)(10)
+<u>```Sources```</u> : ([[8|https://www.freecodecamp.org/news/why-should-you-start-using-chakraui/]])([[9|https://www.vafion.com/blog/chakra-ui-tailwind-css-faster-front-end-development/]])([[10|https://isamatov.com/chakra-ui-react/]])
