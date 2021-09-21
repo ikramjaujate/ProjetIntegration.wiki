@@ -2,6 +2,9 @@
 
 ### Sources frontend
 
+<details>
+<summary>Voir plus</summary>
+
 * (1) https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks
 * (2) https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/
 * (3) https://www.w3schools.com/whatis/whatis_react.asp
@@ -19,8 +22,13 @@
 * (15) https://www.educba.com/what-is-flutter/
 * (16) https://www.freecodecamp.org/news/what-is-flutter-and-why-you-should-learn-it-in-2020/
 
+</details>
+
 
 ### Sources frameworks css
+
+<details>
+<summary>Voir plus</summary>
 
 * (1) https://www.mockplus.com/blog/post/css-framework
 * (2) https://www.hostinger.com/tutorials/what-is-bootstrap/
@@ -33,11 +41,18 @@
 * (9) https://www.vafion.com/blog/chakra-ui-tailwind-css-faster-front-end-development/
 * (10) https://isamatov.com/chakra-ui-react/
 
+</details>
+
 
 ### Sources serveurs web
+
+<details>
+<summary>Voir plus</summary>
 
 * (1) https://www.tecmint.com/best-open-source-web-servers/
 * (2) https://serverguy.com/servers/what-is-apache-web-server/
 * (3) https://apachebooster.com/blog/about-apache-web-server-its-advantages-and-disadvantages/
 * (4) https://alterwebhost.com/nginx-web-server-guide/
 * (5) https://bigstep.com/blog/top-linux-web-servers-pros-and-cons
+
+</details>
