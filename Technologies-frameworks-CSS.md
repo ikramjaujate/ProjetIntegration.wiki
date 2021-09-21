@@ -1,4 +1,4 @@
-### Bootstrap (4)(23)
+### Bootstrap
 
 <u>```Description```</u> : Bootstrap est un framework de développement web gratuit et open-source. Il est conçu pour faciliter le processus de développement de sites Web réactifs et axés sur le mobile en fournissant une collection de syntaxes pour les modèles de conception. Il permet, en d’autres termes, d’aider les développeurs Web à créer des sites Web plus rapidement, car ils n'ont pas à se soucier des commandes et fonctions de base. <br> Il se compose de scripts HTML, CSS et JS pour diverses fonctions et composants liés à la conception Web. <br>
 Bootstrap est l’un des frameworks CSS les plus utilisés actuellement. 
@@ -16,8 +16,10 @@ Bootstrap est l’un des frameworks CSS les plus utilisés actuellement.
 2. Bootstrap n’étant compatible qu’avec la dernière version des navigateurs populaires, ce n'est pas le cas avec les anciennes versions. Donc l'apparence d’un site Web dépendra entièrement de la diligence des utilisateurs à mettre à jour leur navigateur.
 3. Disposer d'un grand nombre de fonctions implique des fichiers de grande taille. Cela peut donc ralentir le temps de chargement du site Web et surcharger le serveur si on ne fait pas attention. 
 
+<u>```Sources```</u> : (1)(2)
 
-### Semantic UI (4)(24)(25)(26)
+
+### Semantic UI 
 
 <u>```Description```</u> : Semantic UI est un framework open-source qui utilise CSS et jQuery pour créer de superbes interfaces utilisateur. Il est identique à un bootstrap pour l'utilisation et possède de grands éléments différents à utiliser pour rendre un site Web plus unique. <br>
 Semantic UI utilise un HTML convivial, et possède plus de 3000 variables de thématisation et plus de 50 composants d'interface utilisateur. Il est intégré à de de nombreuses bibliothèques tierces, notamment React, Angular, Meteor, Ember et bien d'autres frameworks. <br>
@@ -34,8 +36,10 @@ Leur but est de créer des interfaces utilisateur intuitives.
 2. Peu de compatibilité au niveau des navigateurs
 4. Soutien limité de la communauté
 
+<u>```Sources```</u> : (1)(3)(4)(5)
 
-### Tailwind css (4)(27)(28)
+
+### Tailwind css
 
 <u>```Description```</u> : Tailwind CSS est un framework CSS de bas niveau, hautement personnalisable, qui offre tous les éléments dont nécessaire pour créer des conceptions sur mesure, sans avoir à se battre pour remplacer les styles imposés. <br>
 Tailwind est écrit en PostCSS et configuré en JavaScript, ce qui signifie que vous disposez de toute la puissance d'un véritable langage de programmation au bout des doigts.
@@ -50,8 +54,10 @@ Tailwind est écrit en PostCSS et configuré en JavaScript, ce qui signifie que 
 <u>```Inconvénients```</u> :
 1. Difficile à utiliser si pas d’expérience avec les classes utilitaires 
 
+<u>```Sources```</u> : (1)(6)(7)
 
-### Chakra UI (29)(30)(31)
+
+### Chakra UI
 
 <u>```Description```</u> : Chakra UI est une bibliothèque basée sur des composants. Elle est composée de blocs de construction de base qui peuvent aider à construire le front-end d’une application web. <br>
 Elle est personnalisable et réutilisable, et elle prend en charge ReactJs, ainsi que d'autres bibliothèques. <br>
@@ -65,3 +71,5 @@ Sa simplicité, son accessibilité, sa modularité le rendent plus performant. <
 
 <u>```Inconvénients```</u> :
 1. Impossible de styliser certains composants (comme les switchs, les cases à cocher et certains autres composants)
+
+<u>```Sources```</u> : (8)(9)(10)
