@@ -1,4 +1,4 @@
-### Apache (6)(32)(33)
+### Apache
 
 <u>```Description```</u> : Le serveur HTTP Apache est un serveur web gratuit et open source développé par Apache Software Foundatio. Apache a connu une croissance fulgurante pour devenir l'un des serveurs web les plus populaires et les plus utilisés, alimentant plus de 37 % de tous les sites web.
 Apache est écrit en langage C et est un serveur web hautement personnalisable grâce à ses tonnes de modules qui étendent les fonctionnalités du serveur web. 
@@ -22,8 +22,10 @@ Apache offre également un support d'hébergement virtuel qui vous permet d'héb
 3. Reconnaître et désactiver les services et modules indésirables car les laisser en place peut entraîner de graves menaces.
 4. La création d'un protocole personnalisé signifie que de nouveaux bogues seront également créés. D'où le besoin de débogueurs.
 
+<u>```Sources```</u> : (1)(2)(3)
 
-### Nginx (6)(34)
+
+### Nginx
 
 <u>```Description```</u> :
 Nginx est un serveur web opensource robuste et performant qui fait également office d'équilibreur de charge, de proxy inverse, de serveur proxy IMAP/POP3 et de passerelle API. Développé à l'origine par Igor Sysoev en 2004, Nginx a gagné en popularité pour dépasser ses rivaux et devenir l'un des serveurs Web les plus stables et les plus fiables.
@@ -44,8 +46,10 @@ Actuellement, Nginx détient une part de marché de 31 % de tous les sites Web h
 3. Limité sur le support de Windows
 4. Moins de support communautaire que les autres serveurs web
 
+<u>```Sources```</u> : (1)(4)
 
-### Caddy (6)(35)
+
+### Caddy
 
 <u>```Description```</u> : Écrit en Go, Caddy est un serveur web multiplateforme rapide et puissant qui peut également faire office de proxy inverse, d'équilibreur de charge et de passerelle API. Tout est intégré sans aucune dépendance.
 C'est un serveur Web idéal pour exécuter des applications écrites en GO et il offre une prise en charge complète d'IPv6 et de HTTP/2 pour permettre des requêtes HTTP rapides.
@@ -60,3 +64,5 @@ Caddy a une très petite part de marché et selon W3techs, il ne représente que
 
 <u>```Inconvénients```</u> : 
 1. Ne convient pas aux projets complexes qui nécessitent d'autres paramètres que ceux par défaut
+
+<u>```Sources```</u> : (1)(5)
