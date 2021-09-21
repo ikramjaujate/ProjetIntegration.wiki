@@ -22,7 +22,7 @@ React est connu pour son efficacité dans le développement d'applications web, 
 3. Demande du temps pour l’apprendre jusqu’au bout
 4. Le rythme de développement élevé demande de réapprendre régulièrement les nouvelles façons de faire les choses
 
-<u>```Sources```</u> : (1)(2)(3)(5)(6)(7)
+<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[2|https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/]])([[3|https://www.w3schools.com/whatis/whatis_react.asp]])([[5|https://www.upgrad.com/blog/what-is-react-a-complete-overview/]])([[6|https://www.javatpoint.com/pros-and-cons-of-react]])([[7|https://rubygarage.org/blog/pros-and-cons-of-reactjs]])
 
 
 ### Vue.js
@@ -48,7 +48,7 @@ Et pour finir, il traite les liaisons de données réactives bidirectionnelles e
 3. Manque de support pour les projets à grande échelle (Vue.js est un framework encore jeune)
 4. Pas autant de plugins supportés par Vue.js comparé à d’autres frameworks
 
-<u>```Sources```</u> : (1)(8)(9)(10)
+<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[8|https://vuejs.org/v2/guide/]])([[9|https://newline.tech/what-is-vuejs/]])([[10|https://www.altexsoft.com/blog/engineering/pros-and-cons-of-vue-js/]])
 
 
 ### Angular
@@ -76,7 +76,7 @@ Angular s’appuie sur des modules pour que chaque membre de l'équipe puisse tr
 3. La documentation du CLI est mal décrite
 4. Nombre limité d'options de référencement et la faible accessibilité pour les robots d'exploration des moteurs de recherche
 
-<u>```Sources```</u> : (1)(11)(12)(13)
+<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[11|https://www.simplilearn.com/tutorials/angular-tutorial/what-is-angular#what_is_angular]])([[12|https://www.hostinger.com/tutorials/what-is-angular]])([[13|https://www.edureka.co/blog/advantages-and-disadvantages-of-angular/]])
 
 
 ### Flutter
@@ -102,4 +102,4 @@ Pour développer avec Flutter, il faut utiliser langage de programmation appelé
 3. Certains composants ne sont disponibles que pour iOS ou Android mais pas pour les 2
 4. Toujours en développement et mises à jour continues
 
-<u>```Sources```</u> : (1)(4)(14)(15)(16)
+<u>```Sources```</u> : ([[1|https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks]])([[4|https://www.perfecto.io/blog/what-is-flutter-framework]])([[14|https://blog.udemy.com/what-is-flutter/]])([[15|https://www.educba.com/what-is-flutter/]])([[16|https://www.freecodecamp.org/news/what-is-flutter-and-why-you-should-learn-it-in-2020/]])
