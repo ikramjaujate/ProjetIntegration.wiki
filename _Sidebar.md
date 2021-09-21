@@ -2,13 +2,16 @@
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/A-faire">A faire</a>
 
+
 <h1>Product Owner</h1>
  
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Product-Owner">Notes</a>
 
+
 <h1>Rapports des Sprints</h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*">Sprint du </a>
+
 
 <h1>Projet</h1>
 
@@ -33,6 +36,13 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frontend">Technologies frontend</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs-web">Technologies serveurs web</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GitFlow">Technologie GitFlow</a>
+
+
+<h1>RSE</h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/D%C3%A9ontologie-&-RSE">Déontologie et RSE</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/D%C3%A9ontologie-&-RSE">Analyse GreenIT</a>
+
 
 <h1>Sources</h1>
 
