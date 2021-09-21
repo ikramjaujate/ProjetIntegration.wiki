@@ -32,9 +32,9 @@
 <hr>
 </details>
 
-- [ ] 4. Proposer quelques maquettes d'écran (ou autre) pour aider à comprendre (quelle que soit la technique. utilisée)
+- [X] 4. Proposer quelques maquettes d'écran (ou autre) pour aider à comprendre (quelle que soit la technique. utilisée)
 - [ ] 5. Préparer une liste de user stories ORDONNEES par ordre de priorité pour le client. (pas forcément déjà détaillées à ce stade, même si c'est mieux et du temps gagné)
-- [ ] 6. Définir le rôle de chacun dans le groupe et le mode de fonctionnement 
+- [X] 6. Définir le rôle de chacun dans le groupe et le mode de fonctionnement
 
 <details>
 <summary>&ensp; Rôles</summary><br>
@@ -44,7 +44,7 @@
 <hr>
 </details>
 
-- [ ] 7. Avoir préparé les outils de gestion : wiki, gestionnaires de source, de tâches et de temps. [ noms clairs pour les utilisateurs ! ]
+- [X] 7. Avoir préparé les outils de gestion : wiki, gestionnaires de source, de tâches et de temps. [ noms clairs pour les utilisateurs ! ]
 
 <details>
 <summary>&ensp; Sur l'outil timesheet (clockify ou excel ou autre), il faut être capable de visualiser facilement : </summary><br>
@@ -70,11 +70,11 @@
 <hr>
 </details>
 
-- [ ] 8. Avoir le fonctionnement de la méthodologie Agile / Scrum en tête. (Revoir dans le cours de Mr Thiry, dans le document fourni sur le Moodle ([[ici|https://moodle.ephec.be/pluginfile.php/305348/mod_resource/content/1/integration_intro_a_scrum.pdf]] --> aller le lire!), sur internet, ...)
- - [ ] 9. *bonus* - Décrire les choix techniques réalisés.
- - [ ] 10. *bonus* - Préparer une liste des tâches techniques à réaliser, ainsi que de tâches non techniques.
+- [X] 8. Avoir le fonctionnement de la méthodologie Agile / Scrum en tête. (Revoir dans le cours de Mr Thiry, dans le document fourni sur le Moodle ([[ici|https://moodle.ephec.be/pluginfile.php/305348/mod_resource/content/1/integration_intro_a_scrum.pdf]] --> aller le lire!), sur internet, ...)
+ - [X] 9. *bonus* - Décrire les choix techniques réalisés.
+ - [X] 10. *bonus* - Préparer une liste des tâches techniques à réaliser, ainsi que de tâches non techniques.
  - [ ] 11. *bonus* - Rédiger les schémas, récupérer du matériel, installer des logiciel, préparer les serveurs, débuter le dev, etc...
- - [ ] 12. *à discuter* - Devoir créer sur le wiki :
+ - [X] 12. *à discuter* - Devoir créer sur le wiki :
 
 <details>
 <summary>&ensp; Pages</summary><br>
