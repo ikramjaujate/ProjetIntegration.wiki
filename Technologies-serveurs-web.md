@@ -22,7 +22,7 @@ Apache offre également un support d'hébergement virtuel qui vous permet d'héb
 3. Reconnaître et désactiver les services et modules indésirables car les laisser en place peut entraîner de graves menaces.
 4. La création d'un protocole personnalisé signifie que de nouveaux bogues seront également créés. D'où le besoin de débogueurs.
 
-<u>```Sources```</u> : (1)(2)(3)
+<u>```Sources```</u> : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[2|https://serverguy.com/servers/what-is-apache-web-server/]])([[3|https://apachebooster.com/blog/about-apache-web-server-its-advantages-and-disadvantages/]])
 
 
 ### Nginx
@@ -46,7 +46,7 @@ Actuellement, Nginx détient une part de marché de 31 % de tous les sites Web h
 3. Limité sur le support de Windows
 4. Moins de support communautaire que les autres serveurs web
 
-<u>```Sources```</u> : (1)(4)
+<u>```Sources```</u> : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[4|https://alterwebhost.com/nginx-web-server-guide/]])
 
 
 ### Caddy
@@ -65,4 +65,4 @@ Caddy a une très petite part de marché et selon W3techs, il ne représente que
 <u>```Inconvénients```</u> : 
 1. Ne convient pas aux projets complexes qui nécessitent d'autres paramètres que ceux par défaut
 
-<u>```Sources```</u> : (1)(5)
+<u>```Sources```</u> : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[5|https://bigstep.com/blog/top-linux-web-servers-pros-and-cons]])
