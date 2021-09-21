@@ -1,4 +1,4 @@
-### React (1)(7)(8)(11)(12)(13)
+### React
 
 <u>```Langage```</u> : JSX
 
@@ -22,9 +22,10 @@ React est connu pour son efficacité dans le développement d'applications web, 
 3. Demande du temps pour l’apprendre jusqu’au bout
 4. Le rythme de développement élevé demande de réapprendre régulièrement les nouvelles façons de faire les choses
 
+<u>```Sources```</u> : (1)(2)(3)(5)(6)(7)
 
 
-### Vue.js (1)(14)(15)(16)
+### Vue.js
 
 <u>```Langage```</u> : JavaScript
 
@@ -47,8 +48,10 @@ Et pour finir, il traite les liaisons de données réactives bidirectionnelles e
 3. Manque de support pour les projets à grande échelle (Vue.js est un framework encore jeune)
 4. Pas autant de plugins supportés par Vue.js comparé à d’autres frameworks
 
+<u>```Sources```</u> : (1)(8)(9)(10)
 
-### Angular (1)(17)(18)(19)
+
+### Angular
 
 <u>```Langage```</u> : TypeScript (compilé en JavaScript)
 
@@ -73,7 +76,10 @@ Angular s’appuie sur des modules pour que chaque membre de l'équipe puisse tr
 3. La documentation du CLI est mal décrite
 4. Nombre limité d'options de référencement et la faible accessibilité pour les robots d'exploration des moteurs de recherche
 
-### Flutter (1)(9)(20)(21)(22)
+<u>```Sources```</u> : (1)(11)(12)(13)
+
+
+### Flutter
 
 <u>```Langage```</u> : Dart (langage de programmation unique)
 
@@ -90,9 +96,10 @@ Pour développer avec Flutter, il faut utiliser langage de programmation appelé
 5. Tous les 3 mois environ, une nouvelle version stable de Flutter est publiée - il s'améliore donc constamment pour répondre aux besoins des développeurs, mais reste stable tout de même 
 6. Flutter propose un vaste ensemble de widgets, qui correspondent étroitement à la spécification Material Design. Le catalogue de widgets de Flutter comprend également les widgets Cupertino, qui sont des répliques haute-fidélité de tous les composants d'interface utilisateur présents sur iOS. <br> Également possible de créer ses propres widgets, pour plus de personnalisation
 
-
 <u>```Inconvénients```</u> : 
 1. Nouveau donc peut être moins de features que les autres frameworks, pour l’instant
 2. Apprendre un nouveau langage - Dart 
 3. Certains composants ne sont disponibles que pour iOS ou Android mais pas pour les 2
 4. Toujours en développement et mises à jour continues
+
+<u>```Sources```</u> : (1)(4)(14)(15)(16)
