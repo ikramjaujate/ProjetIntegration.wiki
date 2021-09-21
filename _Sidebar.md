@@ -40,8 +40,8 @@
 
 <h1>RSE</h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/D%C3%A9ontologie-&-RSE">Déontologie et RSE</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/D%C3%A9ontologie-&-RSE">Analyse GreenIT</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Lien-projet-&-ODD">Lien projet & ODD</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GreenIT">Analyse GreenIT</a>
 
 
 <h1>Sources</h1>
