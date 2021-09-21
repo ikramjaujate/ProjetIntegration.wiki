@@ -4,6 +4,9 @@
 Apache est écrit en langage C et est un serveur web hautement personnalisable grâce à ses tonnes de modules qui étendent les fonctionnalités du serveur web. 
 Apache offre également un support d'hébergement virtuel qui vous permet d'héberger plusieurs domaines ou sites Web. En configurant des hôtes virtuels, un seul serveur peut héberger plusieurs domaines en toute simplicité et sans aucune complexité. Vous pouvez avoir exemple.com, exemple.edu, exemple.info et ainsi de suite.
 
+<details>
+<summary>Avantages et inconvénients</summary><br>
+
 <u>```Avantages```</u> : 
 1. serveur web hautement personnalisable grâce à ses tonnes de modules qui étendent les fonctionnalités du serveur web. (comme mod_file_cache pour la mise en cache, mod_ftp pour la prise en charge FTP des téléchargements de fichiers, mod_ssl pour la prise en charge des protocoles de cryptage SSL/TLS, …)
 2. grâce à son riche ensemble de modules, Apache offre une prise en charge multiprotocole, notamment IPv4 et IPv6, ainsi que les protocoles HTTP, HTTP/2 et HTTPS les plus courants.
@@ -22,7 +25,9 @@ Apache offre également un support d'hébergement virtuel qui vous permet d'héb
 3. Reconnaître et désactiver les services et modules indésirables car les laisser en place peut entraîner de graves menaces.
 4. La création d'un protocole personnalisé signifie que de nouveaux bogues seront également créés. D'où le besoin de débogueurs.
 
-<u>```Sources```</u> : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[2|https://serverguy.com/servers/what-is-apache-web-server/]])([[3|https://apachebooster.com/blog/about-apache-web-server-its-advantages-and-disadvantages/]])
+<h6>Sources : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[2|https://serverguy.com/servers/what-is-apache-web-server/]])([[3|https://apachebooster.com/blog/about-apache-web-server-its-advantages-and-disadvantages/]])</h6>
+
+</details>
 
 
 ### Nginx
@@ -31,6 +36,9 @@ Apache offre également un support d'hébergement virtuel qui vous permet d'héb
 Nginx est un serveur web opensource robuste et performant qui fait également office d'équilibreur de charge, de proxy inverse, de serveur proxy IMAP/POP3 et de passerelle API. Développé à l'origine par Igor Sysoev en 2004, Nginx a gagné en popularité pour dépasser ses rivaux et devenir l'un des serveurs Web les plus stables et les plus fiables.
 Nginx tire sa notoriété de sa faible utilisation des ressources, de son évolutivité et de son haut niveau de concurrence. C'est le serveur Web le plus idéal pour l'hébergement de sites Web à fort trafic.
 Actuellement, Nginx détient une part de marché de 31 % de tous les sites Web hébergés. 
+
+<details>
+<summary>Avantages et inconvénients</summary><br>
 
 <u>```Avantages```</u> : 
 1. Fait également office d'équilibreur de charge, de proxy inverse, de serveur proxy IMAP/POP3 et de passerelle API
@@ -46,7 +54,9 @@ Actuellement, Nginx détient une part de marché de 31 % de tous les sites Web h
 3. Limité sur le support de Windows
 4. Moins de support communautaire que les autres serveurs web
 
-<u>```Sources```</u> : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[4|https://alterwebhost.com/nginx-web-server-guide/]])
+<h6>Sources : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[4|https://alterwebhost.com/nginx-web-server-guide/]])</h6>
+
+</details>
 
 
 ### Caddy
@@ -54,6 +64,9 @@ Actuellement, Nginx détient une part de marché de 31 % de tous les sites Web h
 <u>```Description```</u> : Écrit en Go, Caddy est un serveur web multiplateforme rapide et puissant qui peut également faire office de proxy inverse, d'équilibreur de charge et de passerelle API. Tout est intégré sans aucune dépendance.
 C'est un serveur Web idéal pour exécuter des applications écrites en GO et il offre une prise en charge complète d'IPv6 et de HTTP/2 pour permettre des requêtes HTTP rapides.
 Caddy a une très petite part de marché et selon W3techs, il ne représente que 0,05% de la part de marché.
+
+<details>
+<summary>Avantages et inconvénients</summary><br>
 
 <u>```Avantages```</u> : 
 1. Prend en charge le protocole HTTPS (activé par défaut) et s'occupe facilement du renouvellement des certificats SSL/TLS (se fait automatiquement).
@@ -65,4 +78,8 @@ Caddy a une très petite part de marché et selon W3techs, il ne représente que
 <u>```Inconvénients```</u> : 
 1. Ne convient pas aux projets complexes qui nécessitent d'autres paramètres que ceux par défaut
 
-<u>```Sources```</u> : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[5|https://bigstep.com/blog/top-linux-web-servers-pros-and-cons]])
+<h6>Sources : ([[1|https://www.tecmint.com/best-open-source-web-servers/]])([[5|https://bigstep.com/blog/top-linux-web-servers-pros-and-cons]])</h6>
+
+</details>
+
+<h6>Toutes les sources utilisées sur cette page-ci peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-serveurs-web]].</h6>
