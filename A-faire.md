@@ -1,7 +1,7 @@
 ## A faire pour le 23/09/2021
 
 - [X] 1. Trouver un "client" (hors de votre équipe) pour votre projet
-- [ ] 2. Avoir discuté en équipe (et avec le client) pour bien définir les objectifs du projet choisi.
+- [ ] 2. Avoir discuté en équipe (et avec le [[client|]]) pour bien définir les objectifs du projet choisi.
 
 <details>
 <summary>&ensp; Piliers : </summary><br>
@@ -33,7 +33,7 @@
 </details>
 
 - [X] 4. Proposer quelques maquettes d'écran (ou autre) pour aider à comprendre (quelle que soit la technique. utilisée)
-- [ ] 5. Préparer une liste de user stories ORDONNEES par ordre de priorité pour le client. (pas forcément déjà détaillées à ce stade, même si c'est mieux et du temps gagné)
+- [ ] 5. Préparer une liste de user stories [[ORDONNEES|]] par ordre de priorité pour le client. (pas forcément déjà détaillées à ce stade, même si c'est mieux et du temps gagné)
 - [X] 6. Définir le rôle de chacun dans le groupe et le mode de fonctionnement
 
 <details>
