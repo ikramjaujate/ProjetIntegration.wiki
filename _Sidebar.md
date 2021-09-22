@@ -17,8 +17,7 @@
 
 <h1>Projet</h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-produit"> Description du produit </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Objectifs-et-valeur-ajout%C3%A9e">  Objectifs et valeur ajoutée du projet</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-projet"> Description du projet </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-du-produit"> Analyse du produit</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-choix-techniques"> Analyse des choix techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9"> Analyse des aspects de sécurité </a>
