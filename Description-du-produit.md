@@ -2,7 +2,8 @@
 Notre client est Martin Michotte, ancien étudiant de l'EPHEC en TI. Il travaille actuellement en tant que technical engineer .
  
 Notre client travaille actuellement sur un projet au sein de son entreprise et, afin d'éviter tout contact physiques à cause du Covid-19, il souhaite développer un système de reconnaissance faciale qui permettrait d’ouvrir les portes automatiquement.
-Ici, dans le but du prototype, nous nous contenterons d'une reconnaissance faciale avec une camera qui déverrouillera un loquet. A terme, nous souhaitons  connecter cette technologie à des portes qui s’ouvriront automatiquement et qui permettrait également de sécuriser certains lieux car lesp ersonnes souhaitant passer la porte seront authentifiées auparavant. 
+ 
+Ici, dans le but du prototype, nous nous contenterons d'une reconnaissance faciale avec une camera qui déverrouillera un loquet. A terme, nous souhaitons  connecter cette technologie à des portes qui s’ouvriront automatiquement et qui permettront également de sécuriser certains lieux car les personnes souhaitant passer la porte seront authentifiées auparavant. 
 
 ## Utilisateurs cible
 Au niveau de notre cible, nous souhaiterions toucher, dans un premier temps, les personnes se trouvant dans le domaine de la santé au sens large, aussi bien pour le personnel soignant que les bénéficiaires - les patients.<br>
