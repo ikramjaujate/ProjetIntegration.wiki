@@ -14,4 +14,18 @@ Le PO doit <u>connaître et utiliser quotidiennement le produit</u> afin d’avo
 Le PO est responsable du <u>**PRODUIT**</u>.
 
 
+## Rôle Scrum Master
+
+Le rôle du Scrum Master est <u>d'aider l’équipe à appliquer Scrum</u> et <u>à l’adapter au contexte</u>. Il joue un rôle de facilitateur et influence la façon de travailler. <br>
+
+Responsabilités : 
+1. Veiller à la mise en application de Scrum en organisant les différentes réunions et en s’assurant qu’elles se déroulent dans le respect des règles établies conjointement par l’équipe. 
+2. Encourager l’équipe à apprendre et à progresser 
+3. Faire en sorte d’éliminer ou de prévenir les obstacles qui pourraient freiner l’avancement (ex : un développeur malade, un serveur Git en panne, …) 
+4. Inciter l’équipe à devenir autonome.
+
+
+Le Scrum Master est responsable du <u>**PROCESSUS**</u>.
+
+
 <h6>Sources : [[Introduction à Scrum|https://moodle.ephec.be/pluginfile.php/305348/mod_resource/content/1/integration_intro_a_scrum.pdf]]</h6>
