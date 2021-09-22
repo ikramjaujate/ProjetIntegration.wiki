@@ -175,12 +175,16 @@ Ici la fonctionnalité de base est le déverrouillage de l'alarme si la personne
 Donc**la grande différence** de notre produit par rapport aux sonnettes connecté c'est qu'il permet l'ouverture d'une porte si vous êtes reconnu.
 
 ### Solution personnalisé  
+
 ```
 > https://www.pathpartnertech.com/product/facial-recognition-technology/ 
 Application en surcouche à des caméra déjà existantes 
 Pour des utilisations diverses et variés
 N'ouvre pas les portes mais peut servir de sécurité en plus en cas d'intrusion non autorisé
 Peut-être utilisé dans les hopitaux, la rue, .. 
+```
+
+***
 
 ```
 > https://www.vivotek.com/solutions/facial-recognition 
@@ -189,12 +193,17 @@ Pour des utilisations diverses et variés
 N'ouvre pas les portes mais peut servir de sécurité en plus en cas d'intrusion non autorisé
 Solution proposé pour les usine, campus, hopital, budling, bureaux,.. 
 ```
+***
+```
 > https://www.tryopendoor.com/ 
 Système de caméra qui se rajoute sur la porte et qui ouvre la porte si vous êtes reconnu 
 prix : 250$ 
 Application centralisée
 Possibilité de rajouter des personnes dans la bdd via l'app 
 ```
+
+***
+
 ```
 > https://www.swiftlane.com/blog/face-recognition-door-access-control/ 
 Prix : 1500$ à 10000$ par porte 
