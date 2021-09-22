@@ -1,6 +1,7 @@
-<h1>Organisation</h1>
+<h1>Organisation - Méthodologie</h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/A-faire">A faire</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Roles">Rôle Product Owner et Scrum Master</a>
 
 
 <h1>Product Owner</h1>
