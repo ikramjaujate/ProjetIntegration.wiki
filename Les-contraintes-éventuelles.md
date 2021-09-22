@@ -1,6 +1,6 @@
 Dans un projet il existe toujours des contraintes, elles doivent être surmonté pour mené à bien la réalisation du projet. 
 
-Voici un liste des différentes contraintes : 
+Voici une liste des différentes contraintes : 
 
 ## Frontend
 > 
