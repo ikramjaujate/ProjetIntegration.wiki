@@ -1,4 +1,4 @@
-Voici une liste des user stories du projet, elles sont reparti en 3 pilier principaux du projet : 
+Voici une liste des user stories du projet, elles sont repartie en 3 pilier principaux du projet : 
 
 ## Frontend
 
