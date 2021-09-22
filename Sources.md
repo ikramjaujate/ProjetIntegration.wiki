@@ -56,3 +56,34 @@
 * (5) https://bigstep.com/blog/top-linux-web-servers-pros-and-cons
 
 </details>
+
+### Sources backend
+
+<details>
+<summary>Voir plus</summary>
+
+* (1) https://les-enovateurs.com/next-js-un-framework-reactjs-performant-adore-par-les-robots-google/
+* (2) https://leandrom-36593.medium.com/por-qué-usar-next-js-en-2021-d324278856fc
+* (3) https://stackshare.io/stackups/next-js-vs-nodejs
+* (4) https://ichi.pro/es/15-razones-para-considerar-el-uso-de-next-js-para-su-proyecto-231225372357561
+* (5) https://www.section.io/engineering-education/node-versus-next-react-approach/
+* (6) https://nodejs.org/es/
+* (7) https://www.w3schools.com/nodejs/nodejs_intro.asp
+
+</details>
+
+### Sources électronique
+
+<details>
+<summary>Voir plus</summary>
+
+* (1) https://www.xataka.com/basics/arduino-raspberry-pi-que-cuales-sus-diferencias
+* (2) https://kolwidi.com/blogs/blog-kolwidi/arduino-vs-raspberry-pi
+* (3) https://www.xataka.com/basics/que-arduino-como-funciona-que-puedes-hacer-uno
+* (4) https://arduino.cl/que-es-arduino/
+* (5) https://www.electronicshub.org/raspberry-pi-vs-arduino/
+* (6) https://www.raspberrypi.org
+* (7) https://hardzone.es/reportajes/comparativas/raspberry-pi-vs-arduino/
+
+</details>
+
