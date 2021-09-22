@@ -152,11 +152,12 @@ Voici une liste des différentes contraintes :
  
 ## Solutions existantes sur le marché et différences
 
-La reconnaissance faciale est actuellement un milieu en plein expansion, les ordinateurs sont de plus en plus puissant et la reconnaissance faciale de plus en plus précise et efficace. 
+La reconnaissance faciale est actuellement un milieu en pleine expansion, les ordinateurs sont de plus en plus puissant et la reconnaissance faciale de plus en plus précise et efficace. 
 Par exemple pour déverrouiller les téléphone, reconnaître les intrus lors de braquage,.. 
-Mais nous proposons quelque chose de différent, une reconnaissance faciale qui permet de faire l'un des choses les plus simple : l'ouverture d'une porte. 
-Et c'est la que nous sommes différent car pour sécurisé une porte le plus commun est de donné la clé à la personne qui en a besoin. Mais dans notre cas VOUS êtes la clé pour ouvrir ou non cette porte. 
-Les solutions existante sur le marché son le plus souvent des sonnettes de portes connecté et muni de la reconnaissance faciale pour retirer l'alarme mais il existe aussi des entreprise créant des solutions personnalisé et en tout genre pour des particulier .
+Mais nous proposons quelque chose de différent, une reconnaissance faciale qui permet de faire l'une des choses les plus simple : l'ouverture d'une porte. 
+Et c'est la que nous sommes différent car pour sécurisé une porte le plus commun est de donné la clé à la personne qui en a besoin. Mais dans notre cas VOUS êtes la clé pour ouvrir ou non cette porte. Il vous suffira d'ajouter votre amis à la base de donnée de l'application et la porte ou les portes s'ouvriront à lui ! 
+Les solutions existante sur le marché sont le plus souvent des sonnettes de portes connecté muni de la reconnaissance faciale, elles ne permettent que de désactivé l'alarme de la maison et non de l'ouvrir.
+Il existe aussi des entreprise spécialisés créant des solutions personnalisées et en tout genre pour des particulier .
 
 ### Les sonnettes connecté 
 
