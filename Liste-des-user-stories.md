@@ -2,7 +2,7 @@ Voici une liste des user stories du projet, elles sont repartie en 3 pilier prin
 
 ## Frontend
 
-
+``
 1. En tant qu’utilisateur, je souhaite voir ma caméra à distance.
 1. En tant qu’utilisateur, je souhaite pouvoir capturer en photo ma caméra à l’état actuel.
 1. En tant qu’utilisateur, je souhaite recevoir des photos des personnes se trouvant devant la caméra.
@@ -24,7 +24,7 @@ Voici une liste des user stories du projet, elles sont repartie en 3 pilier prin
 1. En tant qu’utilisateur, je souhaite pouvoir supprimer les vidéos et photos enregistrées.
 1. En tant qu’utilisateur, je souhaite pouvoir gérer plusieurs caméras indépendamment depuis un même compte.
 1. En tant qu’utilisateur, je souhaite pouvoir supprimer un profil de mon compte. 
-
+``
 
 ***
 
