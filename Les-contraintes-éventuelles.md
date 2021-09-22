@@ -4,10 +4,11 @@ Voici un liste des différentes contraintes :
 # Frontend
 
 # Backend 
-> La qualité des images prise par la caméra (qualité du matériel utilisé /// solution : rendre la reconnaissance efficace sur la plus petite résolution : 16x16)
-> Le stockage des vidéo/image de haute qualité (haute résolution = gros poids /// solution : image thermique ? )
-> Rapidité de la reconnaissance (rapidité diminuée si on veut scanner chaque frame d’une vidéo)
 > 
+* La qualité des images prise par la caméra (qualité du matériel utilisé /// solution : rendre la reconnaissance efficace sur la plus petite résolution : 16x16)
+* Le stockage des vidéo/image de haute qualité (haute résolution = gros poids /// solution : image thermique ? )
+* Rapidité de la reconnaissance (rapidité diminuée si on veut scanner chaque frame d’une vidéo)
+
 
 
 	La qualité des images prise par la caméra (qualité du matériel utilisé /// solution : rendre la reconnaissance efficace sur la plus petite résolution : 16x16)
