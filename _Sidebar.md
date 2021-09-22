@@ -27,7 +27,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-des-user-stories"> Liste des user stories </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
-
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Tâches techniques </a>
 
 <h1>Technologies</h1>
 
