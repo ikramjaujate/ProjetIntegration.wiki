@@ -1,7 +1,7 @@
 # Voici une liste des user stories du projet : 
 Elles sont reparti en 3 pilier principaux du projet : 
 
-### Frontend
+## Frontend
 
 1. En tant qu’utilisateur, je souhaite voir ma caméra à distance.
 1. En tant qu’utilisateur, je souhaite pouvoir capturer en photo ma caméra à l’état actuel.
@@ -27,7 +27,7 @@ Elles sont reparti en 3 pilier principaux du projet :
 
 
 
-### Backend
+## Backend
 
 1. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément.
 1. En tant qu’administrateur, je souhaite pouvoir ajouter des utilisateurs à la base de données via une caméra.
@@ -37,7 +37,7 @@ Elles sont reparti en 3 pilier principaux du projet :
 1. En tant qu’utilisateur, je souhaite que ma caméra reconnaisse les personnes recherché par l’INTERPOL
 
 
-### Elec
+## Electricité
 
 1.  En tant qu'utilisateur je souhaite pouvoir connecter le Raspberry au réseau privé.
 1.  En tant qu’utilisateur je souhaite pouvoir connecter la/les caméra.s au Raspberry.
