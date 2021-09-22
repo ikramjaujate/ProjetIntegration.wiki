@@ -17,7 +17,8 @@ Les solutions existante sur le marché son le plus souvent des sonnettes de port
 
 ## Solution personnalisé  
 
-https://www.pathpartnertech.com/product/facial-recognition-technology/ 
-https://www.vivotek.com/solutions/facial-recognition 
+> https://www.pathpartnertech.com/product/facial-recognition-technology/ 
+
+> https://www.vivotek.com/solutions/facial-recognition 
 
 
