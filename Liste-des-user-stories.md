@@ -1,27 +1,40 @@
 # Voici une liste des user stories du projet : 
-
+Elles sont reparti en 3 pilier principaux du projet : 
 
 ### Frontend
 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. En tant qu’utilisateur, je souhaite voir ma caméra à distance.
+1. En tant qu’utilisateur, je souhaite pouvoir capturer en photo ma caméra à l’état actuel.
+1. En tant qu’utilisateur, je souhaite recevoir des photos des personnes se trouvant devant la caméra.
+1. En tant qu’utilisateur, je souhaite connaître rapidement l’état de ma caméra à distance afin de savoir si elle est fonctionnelle.
+1. En tant qu’utilisateur je souhaite pouvoir éteindre ma caméra à distance.
+1. En tant qu’utilisateur, je souhaite pouvoir allumer ma caméra à distance.
+1. En tant qu’utilisateur, je souhaite être informé lorsque ma caméra s’éteint.
+1. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes.
+1. En tant qu’utilisateur, je souhaite recevoir une notification si quelqu’un tente de débloquer la serrure.
+1. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel.
+1. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles.
+1. En tant qu’utilisateur, je souhaite pouvoir gérer mes données personnelles.
+1. En tant qu’utilisateur, je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle.
+1. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique.
+1. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié.
+1. En tant qu’administrateur, je souhaite être informé si une caméra repère une personne recherchée afin de pouvoir réagir au potentiel danger.
+1. En tant qu’utilisateur, je souhaite pouvoir décider de la qualité des vidéos et des photos.
+1. En tant qu’utilisateur, je souhaite que les vidéos contenant un mouvement détecté soient supprimées automatiquement au bout de 7 jours.
+1. En tant qu’utilisateur, je souhaite pouvoir supprimer les vidéos et photos enregistrées.
+1. En tant qu’utilisateur, je souhaite pouvoir gérer plusieurs caméras indépendamment depuis un même compte.
+1. En tant qu’utilisateur, je souhaite pouvoir supprimer un profil de mon compte. 
 
 
 
 ### Backend
 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément.
+1. En tant qu’administrateur, je souhaite pouvoir ajouter des utilisateurs à la base de données via une caméra.
+1. En tant qu'administrateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche de la maison afin que je puisse identifier chaque personne qui sont passées.
+1. En tant qu'administrateur, je souhaite pouvoir modifier les autorisations.
+1. En tant qu’administrateur, je voudrais pouvoir régler la qualité de la vidéo surveillance.
+1. En tant qu’utilisateur, je souhaite que ma caméra reconnaisse les personnes recherché par l’INTERPOL
 
 
 ### Elec
