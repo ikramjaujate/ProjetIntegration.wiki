@@ -1,5 +1,4 @@
-Voici une liste des user stories du projet : 
-Elles sont reparti en 3 pilier principaux du projet : 
+Voici une liste des user stories du projet, elles sont reparti en 3 pilier principaux du projet : 
 
 ## Frontend
 
@@ -10,7 +9,7 @@ Elles sont reparti en 3 pilier principaux du projet :
 1. En tant qu’utilisateur je souhaite pouvoir éteindre ma caméra à distance.
 1. En tant qu’utilisateur, je souhaite pouvoir allumer ma caméra à distance.
 1. En tant qu’utilisateur, je souhaite être informé lorsque ma caméra s’éteint.
-1. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes.
+1. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plate-forme.
 1. En tant qu’utilisateur, je souhaite recevoir une notification si quelqu’un tente de débloquer la serrure.
 1. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel.
 1. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles.
