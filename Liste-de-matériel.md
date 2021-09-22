@@ -1,4 +1,7 @@
+
 ### Matériel 
+
+Voici la liste du matériel nécéssaire à la construction de notre prototype
 
 * Raspberry Pi
 * Cables
