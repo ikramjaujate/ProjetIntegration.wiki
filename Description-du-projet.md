@@ -22,8 +22,8 @@ Un exemple concret serait les personnes atteintes d’Alzheimer dans une maison 
 La surveillance de ce genre de personne demande énormément d'attention.<br>
 Il serait alors intéressant de pouvoir bloquer l'accès à ces personnes vulnérables pour certains endroits, et ce, simplement via des caméras qui seraient placées près des portes nécessaires. <br>
 Cela permettrait de soulager l’équipe médicale d’un certains poids.<br><br>
-De l'autre part, notre projet se penche également sur le personnel médical, qui permettrait de donner des droits d'accès à certains endroits à ces personnes, sans nécessité de badge - carte magnétique.<br>
 Au delà d’encadrer ces personnes sans défense, notre produit pourrait également protéger ces dernières, en détectant des visages recherchés et en bloquant l’accès à ceux-ci, et même de prévenir les autorités nécessaires.<br>
+De l'autre part, notre projet se penche également sur le personnel médical, qui permettrait de donner des droits d'accès à certains endroits à ces personnes, sans nécessité de badge - carte magnétique.<br>
 
 ## Demande du client 
 Notre client souhaite obtenir une manière de déverrouiller une porte grâce à la reconnaissance faciale, il souhaite pouvoir ajouter des utilisateur via un site sur lequel il pourra également contrôler la caméra (voir qui essaye de rentrer, prendre une photo à l'instant présent, allumer/éteindre la caméra, ...).
