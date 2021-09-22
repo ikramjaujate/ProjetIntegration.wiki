@@ -2,6 +2,7 @@ Voici une liste des user stories du projet, elles sont repartie en 3 pilier prin
 
 ## Frontend
 
+`
 1. En tant qu’utilisateur, je souhaite voir ma caméra à distance.
 1. En tant qu’utilisateur, je souhaite pouvoir capturer en photo ma caméra à l’état actuel.
 1. En tant qu’utilisateur, je souhaite recevoir des photos des personnes se trouvant devant la caméra.
@@ -23,26 +24,26 @@ Voici une liste des user stories du projet, elles sont repartie en 3 pilier prin
 1. En tant qu’utilisateur, je souhaite pouvoir supprimer les vidéos et photos enregistrées.
 1. En tant qu’utilisateur, je souhaite pouvoir gérer plusieurs caméras indépendamment depuis un même compte.
 1. En tant qu’utilisateur, je souhaite pouvoir supprimer un profil de mon compte. 
-
+`
 
 ***
 
 
 ## Backend
-
+`
 1. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément.
 1. En tant qu’administrateur, je souhaite pouvoir ajouter des utilisateurs à la base de données via une caméra.
 1. En tant qu'administrateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche de la maison afin que je puisse identifier chaque personne qui sont passées.
 1. En tant qu'administrateur, je souhaite pouvoir modifier les autorisations.
 1. En tant qu’administrateur, je voudrais pouvoir régler la qualité de la vidéo surveillance.
 1. En tant qu’utilisateur, je souhaite que ma caméra reconnaisse les personnes recherché par l’INTERPOL
-
+`
 
 ***
 
 
 ## Electricité
-
+`
 1.  En tant qu'utilisateur je souhaite pouvoir connecter le Raspberry au réseau privé.
 1.  En tant qu’utilisateur je souhaite pouvoir connecter la/les caméra.s au Raspberry.
 1.  En tant qu’utilisateur, je souhaite que la serrure se déverrouille automatiquement si j’ai le bon grade.
@@ -58,3 +59,4 @@ Voici une liste des user stories du projet, elles sont repartie en 3 pilier prin
 1. En tant qu'utilisateur, je souhaite avoir un retour visuel afin de savoir si je suis accepté dans l'établissement.
 1. En tant qu’utilisateur, je souhaite que la porte s’ouvre automatiquement.
 1. En tant qu’utilisateur, je souhaite que la caméra s’adapte à la position où je me trouve.
+`
