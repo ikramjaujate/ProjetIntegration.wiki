@@ -2,13 +2,13 @@ Dans un projet il existe toujours des contraintes, elles doivent être surmonté
 
 Voici une liste des différentes contraintes : 
 
-## Frontend
+### Frontend
 > 
 * Lien rapide entre l’application, le site web , le système de reconnaissance et la db (le client ne doit pas attendre 3H devant sa porte)
 * Les différentes lois sur la reconnaissance faciale en fonction des pays de résidence
 
 
-## Backend 
+### Backend 
 > 
 * La qualité des images prise par la caméra (qualité du matériel utilisé /// solution : rendre la reconnaissance efficace sur la plus petite résolution : 16x16)
 * Le stockage des vidéo/image de haute qualité (haute résolution = gros poids /// solution : image thermique ? )
