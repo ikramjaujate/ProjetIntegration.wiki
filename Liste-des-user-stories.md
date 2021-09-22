@@ -1,4 +1,4 @@
-# Voici une liste des user stories du projet : 
+Voici une liste des user stories du projet : 
 Elles sont reparti en 3 pilier principaux du projet : 
 
 ## Frontend
@@ -26,6 +26,8 @@ Elles sont reparti en 3 pilier principaux du projet :
 1. En tant qu’utilisateur, je souhaite pouvoir supprimer un profil de mon compte. 
 
 
+***
+
 
 ## Backend
 
@@ -35,6 +37,9 @@ Elles sont reparti en 3 pilier principaux du projet :
 1. En tant qu'administrateur, je souhaite pouvoir modifier les autorisations.
 1. En tant qu’administrateur, je voudrais pouvoir régler la qualité de la vidéo surveillance.
 1. En tant qu’utilisateur, je souhaite que ma caméra reconnaisse les personnes recherché par l’INTERPOL
+
+
+***
 
 
 ## Electricité
