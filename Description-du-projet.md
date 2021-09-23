@@ -100,17 +100,6 @@ Il permet également de contribuer à un classement Google efficace étant donn�
 
 </details>
 
-### Base de données : PostgresSQL
-
-<details><summary>Description</summary><br>
-
-En ce qui concerne la base de données, nous souhaitons premièrement nous diriger vers une base de données X. <br>
-Et plus précisément, nous voulons utiliser la base de données PostgresSQL. <br>
-Postgres est ?
-
-<h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-base-de-donn%C3%A9es]].</h6>
-
-</details>
 
 ### Electronique : Raspberry PI
 
