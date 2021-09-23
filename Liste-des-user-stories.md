@@ -1,6 +1,8 @@
 Voici une liste des user stories du projet, elles sont repartie en 3 pilier principaux du projet : 
 
-## Frontend
+## Dev
+
+### Frontend
 
 
 1. En tant qu’utilisateur, je souhaite voir ma caméra à distance.
@@ -10,26 +12,37 @@ Voici une liste des user stories du projet, elles sont repartie en 3 pilier prin
 1. En tant qu’utilisateur je souhaite pouvoir éteindre ma caméra à distance.
 1. En tant qu’utilisateur, je souhaite pouvoir allumer ma caméra à distance.
 1. En tant qu’utilisateur, je souhaite être informé lorsque ma caméra s’éteint.
+1. En tant qu'utilisateur, je souhaite voir combien de caméra j'ai
+1. En tant qu'utilisateur, je souhaite pouvoir choisir la caméra à voir en live 
+1. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs.
+1. En tant qu'utilisateur, je souhaite pouvoir créer des grades 
+1. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade 
+1. En tant qu'utilisateur, je souhaite pouvoir assigner un rôle à un utilisateur 
 1. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plate-forme.
 1. En tant qu’utilisateur, je souhaite recevoir une notification si quelqu’un tente de débloquer la serrure.
 1. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel.
 1. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles.
 1. En tant qu’utilisateur, je souhaite pouvoir gérer mes données personnelles.
+1. En tant qu'utilisateur, je souhaite pouvoir ajouter une caméra à la zone 
 1. En tant qu’utilisateur, je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle.
 1. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique.
 1. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié.
 1. En tant qu’administrateur, je souhaite être informé si une caméra repère une personne recherchée afin de pouvoir réagir au potentiel danger.
+1. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas censée être là
 1. En tant qu’utilisateur, je souhaite pouvoir décider de la qualité des vidéos et des photos.
 1. En tant qu’utilisateur, je souhaite que les vidéos contenant un mouvement détecté soient supprimées automatiquement au bout de 7 jours.
 1. En tant qu’utilisateur, je souhaite pouvoir supprimer les vidéos et photos enregistrées.
 1. En tant qu’utilisateur, je souhaite pouvoir gérer plusieurs caméras indépendamment depuis un même compte.
-1. En tant qu’utilisateur, je souhaite pouvoir supprimer un profil de mon compte. 
+1. En tant qu'utilisateur, je souhaite pouvoir supprimer des grades 
+1. En tant qu'utilisateur, je souhaite pouvoir supprimer des utilisateurs 
+1. En tant qu'utilisateur, je souhaite pouvoir supprimer une caméra à la zone 
+
 
 
 ***
 
 
-## Backend
+### Backend
 
 
 1. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément.
