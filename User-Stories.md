@@ -1,3 +1,4 @@
+Vous retrouverez ci-dessous la liste des User Stories triées de deux manières différentes : 
 * [[Liste US intégrale|https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-des-user-stories/_edit#liste-us-int%C3%A9grale]]
 * [[Liste US par pilier|https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-des-user-stories/_edit#liste-us-par-pilier]]
 
