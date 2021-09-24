@@ -24,7 +24,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-de-la-mise-en-pratique-de-Scrum-et-du-travail-d'%C3%A9quipe"> Analyse de la mise en pratique de Scrum et du travail d'équipe </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Bilan-des-points-forts-et-am%C3%A9liorations"> Bilan des points forts et améliorations </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-des-user-stories"> Liste des user stories </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
 
