@@ -10,6 +10,7 @@ Voici la liste des user stories intégrale :
 
 * ```Durée estimée``` : 2h
 * ```Description``` :  
+* ```Tâches techniques et non techniques``` :  
 * ```Critère d'acceptation``` : 
 * ```Responsable(s)``` :
 * ```Autre chose?``` : 
@@ -20,6 +21,7 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 1h
 * ```Description``` :  
+* ```Tâches techniques et non techniques``` : 
 * ```Critère d'acceptation``` : 
 * ```Responsable(s)``` :
 * ```Autre chose?``` :
@@ -30,6 +32,7 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 40h
 * ```Description``` :  
+* ```Tâches techniques et non techniques``` : 
 * ```Critère d'acceptation``` : 
 * ```Responsable(s)``` :
 * ```Autre chose?``` :
@@ -40,6 +43,7 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 10h
 * ```Description``` :  
+* ```Tâches techniques et non techniques``` : 
 * ```Critère d'acceptation``` : 
 * ```Responsable(s)``` :
 * ```Autre chose?``` :
@@ -50,6 +54,7 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 5h
 * ```Description``` :  
+* ```Tâches techniques et non techniques``` : 
 * ```Critère d'acceptation``` : 
 * ```Responsable(s)``` :
 * ```Autre chose?``` :
@@ -60,6 +65,7 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 10h
 * ```Description``` :  
+* ```Tâches techniques et non techniques``` : 
 * ```Critère d'acceptation``` : 
 * ```Responsable(s)``` :
 * ```Autre chose?``` :
