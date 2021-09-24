@@ -1,0 +1,1 @@
+Noter ici les ressources utiles à la compréhension de certaines éléménents (site web, livre, vidéo, ...)
