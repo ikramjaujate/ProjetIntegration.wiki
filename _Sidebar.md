@@ -28,6 +28,9 @@
 <h1> Sécurité </h1>
 <h1> Devops </h1>
 <h1> GDPR </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Les-r%C3%A9flexions-et-les-mesures-mises-en-place-dans-le-contexte-du-GDPR">Les réflexions et les mesures mises en place dans le contexte du GDPR</a>
+
 <h1> RSE </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Lien-projet-&-ODD">Lien projet & ODD</a>
