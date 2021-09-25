@@ -7,7 +7,11 @@
 <h1> Sprints </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Mode-d'emploi-Sprint">Mode d'emploi Sprint</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*">Sprint 1</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-1">Sprint 1</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-2">Sprint 2</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-3">Sprint 3</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-4">Sprint 4</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-5">Sprint 5</a>
 
 <h1> Technologies </h1>
 <h1> Architecture et schémas </h1>
