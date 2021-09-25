@@ -20,7 +20,7 @@ Voici la liste des user stories intégrale :
 
        Récupèrer un raspberry ainsi qu'une carte micro SD
        Installer Linux
-       Connecter les caméra via un câble USB
+       Connecter les caméras via un câble USB
 * ```Critère d'acceptation``` : 
 
       Linux est installé sur le raspberry
@@ -37,9 +37,17 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 1h
 * ```Description``` :  
+      En tant qu'utilisateur je souhaite que mon raspberry soit sur mon réseau privé.
+
+      Afin davoir plus facile, je souhaite également que celui-ci puisse fonctionner sans écran ni clavier. 
 * ```Tâches techniques et non techniques``` : 
+      Récupèrer le nom et mot de passe du wifi
+      Indiquer les bon paramètre à mon raspberry
 * ```Critère d'acceptation``` : 
+      Le raspberry est visible sur mon réseau privé
+      Mon raspberry est accèssible en ssh ainsi qu'en bureau à distance
 * ```Responsable(s)``` :
+      Corentin
 * ```Autre chose?``` :
 <hr></details>
 
