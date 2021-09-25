@@ -1,27 +1,37 @@
-## Lien vers la release
+**Etudiant responsable du sprint : **
 
-## Rapport 
+## Spring Planning Meeting : _responsable_
 
-### Avancement technique
+### US choisies & heures totales
 
-### Méthodologie et gestion de l'équipe 
+### Aspects intéressant du déroulement
 
-### Analyse du fonctionnement de l'équipe 
+## Daily Scrum Meeting : _responsable_
 
-### Remarques
+### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors 
 
-## Récapitulatif des objectifs du sprint
+### Avez-vous eu l'occasion d'oRganiser parfois des Daily Scrum Mettings ? Alternatives ?
 
-### User stories prévues et finies
+## Sprint Review : _responsable_
 
-## Timesheet
+### Comment s'est passé la démo
 
-## Schémas/analyses réalisés 
+### Impact sur le projet et avis du client
 
-## Tests réalisés
+## Sprint Retrospective : _responsable_
 
-## Estimation de la vélocité de l'équipe
+### Comment le sprint s'est-il déroulé ?
 
-## Forces et faiblesses du sprint précédent + mesures 
+### Qu'est-ce qui s'est bien passé
 
-## Objectifs du prochain sprint 
+### Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
+
+### Que pensez-vous ...
+
+#### Des résultats obtenus ?
+
+#### De l'efficacité de l'équipe ? Des relations dans l'équipe ?
+
+#### De vos méthodes de travail ? Des outils que vous utilisez ?
+
+#### De ce que vous pourriez faire pour améliorer votre productivité ?
