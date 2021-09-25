@@ -3,7 +3,6 @@
 <h1> Projet </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-projet"> Description du projet </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-du-produit"> Analyse du produit</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Contraintes-techniques-et-solutions-existantes"> Contraintes techniques et solutions existantes </a>
 
 <h1> Client </h1>
