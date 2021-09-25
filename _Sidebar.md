@@ -8,6 +8,9 @@
 <h1> Client </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Client"> Description et demande du client </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Utilisateurs-cibles"> Utilisateurs cibles </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Utilisateurs-cibles"> Réunions client </a>
+
 
 <h1> Backlog </h1>
 
