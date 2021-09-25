@@ -81,11 +81,6 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Roles">Rôle Product Owner et Scrum Master</a>
 
 
-<h1>Product Owner</h1>
- 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Product-Owner">Notes</a>
-
-
 <h1>Projet</h1>
 
 
