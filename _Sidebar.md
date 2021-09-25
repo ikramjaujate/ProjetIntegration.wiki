@@ -14,6 +14,15 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-5">Sprint 5</a>
 
 <h1> Technologies </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-backend">Technologies backend</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-base-de-donn%C3%A9es">Technologies base de données</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-électronique">Technologies électronique</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frameworks-CSS">Technologies frameworks css</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frontend">Technologies frontend</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs-web">Technologies serveurs web</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GitFlow">Technologie GitFlow</a>
+
 <h1> Architecture et schémas </h1>
 <h1> Testing </h1>
 <h1> Sécurité </h1>
@@ -48,17 +57,6 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
-
-<h1>Technologies</h1>
-
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-backend">Technologies backend</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-base-de-donn%C3%A9es">Technologies base de données</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-électronique">Technologies électronique</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frameworks-CSS">Technologies frameworks css</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frontend">Technologies frontend</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs-web">Technologies serveurs web</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GitFlow">Technologie GitFlow</a>
-
 
 <h1>RSE</h1>
 
