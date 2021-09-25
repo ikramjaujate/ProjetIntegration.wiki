@@ -29,9 +29,17 @@
 <h1> Devops </h1>
 <h1> GDPR </h1>
 <h1> RSE </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Lien-projet-&-ODD">Lien projet & ODD</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GreenIT">Analyse GreenIT</a>
+
 <h1> A mettre en avant </h1>
 <h1> Manuel d'installation </h1>
 <h1> Ressources </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources">Sources</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources">Ressources utiles</a>
+
 <h1> Résumés personnels </h1>
 
 <h1>Organisation - Méthodologie</h1>
@@ -57,14 +65,3 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
-
-<h1>RSE</h1>
-
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Lien-projet-&-ODD">Lien projet & ODD</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GreenIT">Analyse GreenIT</a>
-
-
-<h1>Sources</h1>
-
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources">Sources</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources">Ressources utiles</a>
