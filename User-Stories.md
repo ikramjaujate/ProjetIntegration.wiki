@@ -9,11 +9,27 @@ Voici la liste des user stories intégrale :
 <details><summary>&ensp; Description</summary><br>
 
 * ```Durée estimée``` : 2h
-* ```Description``` :  
+* ```Description``` : 
+ 
+      En tant qu'utilisateur je veux pouvoir avoir accès à mes caméra sur mon raspberry. 
+
+      Je souhaite pouvoir avoir une interface afin de les visualisée facilement.
+
+      Celles-ci sont connectées directement en USB.
 * ```Tâches techniques et non techniques``` :  
+
+       Récupèrer un raspberry ainsi qu'une carte micro SD
+       Installer Linux
+       Connecter les caméra via un câble USB
 * ```Critère d'acceptation``` : 
+
+      Linux est installé sur le raspberry
+      Ma/Mes caméras sont connectées en USB
+      Ma/Mes caméras sont visible sur l'interface
 * ```Responsable(s)``` :
+     Corentin
 * ```Autre chose?``` : 
+     
 <hr></details>
 
 2. En tant qu'utilisateur je souhaite pouvoir connecter le Raspberry au réseau privé. 1h
