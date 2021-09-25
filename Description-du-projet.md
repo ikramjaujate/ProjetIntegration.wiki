@@ -94,7 +94,4 @@ Le Raspberry PI possède une connectivité WiFi et Ethernet intégrée à la car
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-%C3%A9lectronique]].</h6>
 
 </details>
-
-
-## Maquettes
-
+ 
