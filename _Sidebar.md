@@ -1,3 +1,22 @@
+
+<h1> Liens </h1>
+<h1> Projet </h1>
+<h1> Client </h1>
+<h1> Backlog </h1>
+<h1> Intégration </h1>
+<h1> Sprints </h1>
+<h1> Technologies </h1>
+<h1> Architecture et schémas </h1>
+<h1> Testing </h1>
+<h1> Sécurité </h1>
+<h1> Devops </h1>
+<h1> GDPR </h1>
+<h1> RSE </h1>
+<h1> A mettre en avant </h1>
+<h1> Manuel d'installation </h1>
+<h1> Ressources </h1>
+<h1> Résumés personnels </h1>
+
 <h1>Organisation - Méthodologie</h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/A-faire">A faire</a>
