@@ -80,8 +80,6 @@
 
 <h1>Projet</h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-choix-techniques"> Analyse des choix techniques </a>
-
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
