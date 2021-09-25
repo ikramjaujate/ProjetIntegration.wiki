@@ -6,6 +6,9 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-du-produit"> Analyse du produit</a>
 
 <h1> Client </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Client"> Description et demande du client </a>
+
 <h1> Backlog </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
