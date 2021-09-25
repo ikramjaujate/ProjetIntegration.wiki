@@ -18,6 +18,9 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
 
 <h1> Intégration </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Aspects-d'int%C3%A9gration-du-projet">Aspects d'intégration du projet</a>
+
 <h1> Sprints </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Mode-d'emploi-Sprint">Mode d'emploi Sprint</a>
@@ -38,7 +41,9 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GitFlow">Technologie GitFlow</a>
 
 <h1> Architecture et schémas </h1>
+
 <h1> Testing </h1>
+
 <h1> Sécurité </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9"> Analyse des aspects de sécurité </a>
