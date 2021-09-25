@@ -5,6 +5,10 @@
 <h1> Backlog </h1>
 <h1> Intégration </h1>
 <h1> Sprints </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Mode-d'emploi-Sprint">Mode d'emploi Sprint</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*">Sprint 1</a>
+
 <h1> Technologies </h1>
 <h1> Architecture et schémas </h1>
 <h1> Testing </h1>
@@ -26,12 +30,6 @@
 <h1>Product Owner</h1>
  
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Product-Owner">Notes</a>
-
-
-<h1>Rapports des Sprints</h1>
-
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Mode-d'emploi-Sprint">Mode d'emploi Sprint</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-du-*date*">Sprint du </a>
 
 
 <h1>Projet</h1>
