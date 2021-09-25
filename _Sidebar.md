@@ -1,8 +1,15 @@
 
 <h1> Liens </h1>
 <h1> Projet </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-projet"> Description du projet </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-du-produit"> Analyse du produit</a>
+
 <h1> Client </h1>
 <h1> Backlog </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
+
 <h1> Intégration </h1>
 <h1> Sprints </h1>
 
@@ -26,7 +33,13 @@
 <h1> Architecture et schémas </h1>
 <h1> Testing </h1>
 <h1> Sécurité </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9"> Analyse des aspects de sécurité </a>
+
 <h1> Devops </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-de-la-mise-en-pratique-de-Scrum-et-du-travail-d'%C3%A9quipe"> Analyse de la mise en pratique de Scrum et du travail d'équipe </a>
+
 <h1> GDPR </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Les-r%C3%A9flexions-et-les-mesures-mises-en-place-dans-le-contexte-du-GDPR">Les réflexions et les mesures mises en place dans le contexte du GDPR</a>
@@ -37,6 +50,9 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GreenIT">Analyse GreenIT</a>
 
 <h1> A mettre en avant </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Bilan-des-points-forts-et-am%C3%A9liorations"> Bilan des points forts et améliorations </a>
+
 <h1> Manuel d'installation </h1>
 <h1> Ressources </h1>
 
@@ -58,13 +74,9 @@
 
 <h1>Projet</h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-projet"> Description du projet </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-du-produit"> Analyse du produit</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-choix-techniques"> Analyse des choix techniques </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9"> Analyse des aspects de sécurité </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-de-la-mise-en-pratique-de-Scrum-et-du-travail-d'%C3%A9quipe"> Analyse de la mise en pratique de Scrum et du travail d'équipe </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Bilan-des-points-forts-et-am%C3%A9liorations"> Bilan des points forts et améliorations </a>
+
+
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
