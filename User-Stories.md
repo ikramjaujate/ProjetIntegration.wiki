@@ -113,6 +113,7 @@ Voici la liste des user stories intégrale :
 18. En tant qu'administrateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment afin que je puisse identifier chaque personne qui sont passées. 30h
 19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle. 5h
 20. En tant qu'utilisateur, je souhaite pouvoir créer des grades afin de donner des droits à certains utilisateurs pour certaines portes. 4h
+21. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles. 10h
 21. En tant qu’utilisateur, je souhaite avoir un indicateur après ma reconnaissance faciale afin de savoir si l’opération est un succès ou non. 2h
 22. En tant qu'utilisateur je souhaite avoir un indicateur représentant la connexion de ma caméra afin de m'assurer qu’elle est prête à fonctionner. 2h
 23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin. 3h
@@ -121,7 +122,6 @@ Voici la liste des user stories intégrale :
 26. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je vais. 25h
 27. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi. 4h
 28. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel afin de garder une trace de ce qu'il se passe. 10h
-29. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles. 10h
 30. En tant qu’utilisateur, je souhaite pouvoir gérer mes données personnelles afin de modifier celles-ci ou non. 5h
 31. En tant qu'utilisateur, je souhaite pouvoir ajouter une caméra à la zone afin d'avoir une zone plus sécurisée. 8h
 32. En tant qu’utilisateur, je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle afin de garder une trace indéfiniment localement. 2h
