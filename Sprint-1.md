@@ -1,12 +1,12 @@
-**Etudiant responsable du sprint : **
+Etudiant responsable du sprint : Aurélien Brille 
 
-## Spring Planning Meeting : _responsable_
+## Sprint Planning Meeting : 
 
 ### US choisies & heures totales
 
 ### Aspects intéressant du déroulement
 
-## Daily Scrum Meeting : _responsable_
+## Daily Scrum Meeting: 
 
 ### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors 
 
