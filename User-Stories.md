@@ -27,7 +27,7 @@ Voici la liste des user stories intégrale :
       Ma/Mes caméras sont connectées en USB
       Ma/Mes caméras sont visible sur l'interface
 * ```Responsable(s)``` :
-     Corentin
+     Corentin et Ikram
 * ```Autre chose?``` : 
      
 <hr></details>
