@@ -131,8 +131,8 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
   - En tant qu'utilisateur, je m’attends à ce que lorsque j'ajoute un grade, le grade s'ajoute à la liste de grades 
   déjà existant.
   - En tant qu'utilisateur, je m’attends à ce que lorsque je crée un grade, je puisse choisir son nom et sa couleur.
-  - En tant qu'utilisateur, je m’attends à ce que lorsque je crée un grade, la liste des caméras et leur autorisation 
-  soient toutes interdites par défaut.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je crée un grade, la liste des caméras et leur 
+  autorisation soient toutes interdites par défaut.
   - En tant qu'utilisateur, je m’attends à ce que lorsque je clique sur un grade, la liste des caméras et leur 
   autorisation apparaissent.
   - En tant qu'utilisateur, je m’attends à ce que lorsque je regarde un grade, le nombre de personne ayant ce grade 
