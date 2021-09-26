@@ -71,9 +71,30 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 10h
 * ```Description``` :  
+
+      À l'aide d'une page web, permet à l'administrateur du site d'ajouter des utilisateurs dans la base de données afin qu'ils puissent se faire 
+      reconnaître par  la reconnaissance faciale et ainsi déverrouiller certaines portes.
+      Pour ajouter un utilisateur, il faudra lui donner :
+
+      - Nom
+      - Prénom
+      - Grade (parmis ceux existant => US5)
+      - Photo de son visage
+
 * ```Tâches techniques et non techniques``` : 
+
+      - Implémenter une page qui permet d'ajouter un utilisateur via le site web
+      - Implémenter la BDD et créer une table avec les utilisateurs
+      - Lier le Raspberry Pi avec la communauté afin que la caméra reconnaisse les utilisateurs enregistrés      
+
 * ```Critère d'acceptation``` : 
+
+      - En tant qu'administrateur, je m'attends à pouvoir ajouter un nouvel utilisateur lorsque j'appuye sur le bouton "ajouter"
+      - En tant qu'administrateur, je m'attends à retrouver l'utilisateur que j'ai créé lorsque je vais dans l'onglet de la communauté
+      - En tant qu'utilisateur, je m'attends à être reconnu par la caméra de surveillance lorsque je suis dans une zone qui m'est autorisée
+
 * ```Responsable(s)``` :
+      Aurélien
 * ```Autre chose?``` :
 <hr></details>
 
