@@ -103,9 +103,35 @@ Voici la liste des user stories intégrale :
  
 * ```Durée estimée``` : 5h
 * ```Description``` :  
+
+Système qui permet de créer des grades afin de regrouper les membres ayant les mêmes permissions.
+Cela permettrait de donner accès à certaines portes et en interdire d'autres selon le grade.
+Cette fonctionnalité doit donc se réaliser via une page web. La page doit permettre de : <br>
+&ensp; -créer un grade en lui spécifiant un nom et une couleur<br>
+&ensp; -pour chaque grade, gérer toutes les caméras existantes en précisant si l'accès est autorisé ou non <br>
+&ensp; -permette de placer des notifications pour une certaine caméra pour un certain grade<br>
+&ensp; -voir rapidement le nombre de caméra autorisée et refusée par grade<br>
+
 * ```Tâches techniques et non techniques``` : 
-* ```Critère d'acceptation``` : 
-* ```Responsable(s)``` :
+
+  - implémenter la page web
+  - implémenter la DB
+  - mettre en place une page responsive
+  - DB : créer les grades, lier une action à chaque caméra par grade
+  - (système de notification via l'application) --> pas encore ici ?
+
+* ```Critère d'acceptation``` :
+
+  - En tant qu'utilisateur, je m’attends à ce que lorsque j'ajoute un grade, le grade s'ajoute à la liste de grades déjà existant.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je crée un grade, je puisse choisir son nom et sa couleur.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je crée un grade, la liste des caméras et leur autorisation soient toutes interdites par 
+défaut.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je clique sur un grade, la liste des caméras et leur autorisation apparaissent.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je regarde un grade, le nombre de personne ayant ce grade apparaisse.
+  - En tant qu'utilisateur, je m'attends à pouvoir placer une notification sur certaines caméras pour certains grades
+  - En tant qu'utilisateur, je m'attends à voir le nombre de caméra autorisée et refusée par grade
+ 
+* ```Responsable(s)``` : Analyste *Clémentine* - Principal *X*
 * ```Autre chose?``` :
 <hr></details>
 
