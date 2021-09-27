@@ -66,7 +66,7 @@ Voici la liste des user stories intégrale :
 * ```Autre chose?``` :
 <hr></details>
 
-4. En tant qu’administrateur, je souhaite pouvoir ajouter/créer des utilisateurs via une caméra. 10h
+4. En tant qu’utilisateur, je souhaite pouvoir ajouter/créer des utilisateurs via une caméra. 10h
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 10h
@@ -168,24 +168,24 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
 15. En tant qu’utilisateur je souhaite que l’accès physique à la caméra soit sécurisé afin  d’empêcher tout le monde d’y avoir accès. 3h
 16. En tant qu'utilisateur, je souhaite voir combien de caméra j'ai afin de pouvoir choisir laquelle utiliser. 5h
 17. En tant qu'utilisateur, je souhaite pouvoir choisir la caméra à voir en live afin de voir ce qu'il se passe. 2h
-18. En tant qu'administrateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment afin que je puisse identifier chaque personne qui sont passées. 30h
+18. En tant qu’utilisateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment afin que je puisse identifier chaque personne qui sont passées. 30h
 19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle. 5h
-21. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles. 10h
+20. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles. 10h
 21. En tant qu’utilisateur, je souhaite avoir un indicateur après ma reconnaissance faciale afin de savoir si l’opération est un succès ou non. 2h
 22. En tant qu'utilisateur je souhaite avoir un indicateur représentant la connexion de ma caméra afin de m'assurer qu’elle est prête à fonctionner. 2h
 23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin. 3h
 24. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs. 5h
-24. En tant qu'utilisateur, je souhaite pouvoir assigner un rôle à un utilisateur afin de donner des droits à certains utilisateurs pour certaines portes. 3h
-25. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur.  3h
-26. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je vais. 25h
-27. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi. 4h
-28. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel afin de garder une trace de ce qu'il se passe. 10h
+25. En tant qu'utilisateur, je souhaite pouvoir assigner un rôle à un utilisateur afin de donner des droits à certains utilisateurs pour certaines portes. 3h
+26. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur.  3h
+27. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je vais. 25h
+28. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi. 4h
+29. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel afin de garder une trace de ce qu'il se passe. 10h
 30. En tant qu’utilisateur, je souhaite pouvoir gérer mes données personnelles afin de modifier celles-ci ou non. 5h
 31. En tant qu'utilisateur, je souhaite pouvoir ajouter une caméra à la zone afin d'avoir une zone plus sécurisée. 8h
 32. En tant qu’utilisateur, je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle afin de garder une trace indéfiniment localement. 2h
-33. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique afin de garder une trace indéfiniment sur mon compte. 6h
+33. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique afin de garder une trace sur mon compte. 6h
 34. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non. 6h
-35. En tant qu’administrateur, je souhaite être informé si une caméra repère une personne recherchée afin de pouvoir réagir au potentiel danger. 10h
+35. En tant qu’utilisateur, je souhaite être informé si une caméra repère une personne recherchée afin de pouvoir réagir au potentiel danger. 10h
 36. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas censée être là. 6h
 37. En tant qu’utilisateur, je souhaite pouvoir décider de la qualité des vidéos et des photos afin de mieux gérer ma bande passante. 4h
 38. En tant qu’utilisateur, je souhaite que les vidéos contenant un mouvement détecté soient supprimées automatiquement au bout de 7 jours. 5h
