@@ -3,7 +3,7 @@
 ### Sources frontend
 
 <details>
-<summary>Voir plus</summary>
+<summary>&ensp; Voir plus</summary>
 
 * (1) https://existek.com/blog/top-front-end-frameworks-2021/#most_popular_frontend_frameworks
 * (2) https://www.koombea.com/blog/react-pros-and-cons-what-are-the-advantages-and-disadvantages-of-reactjs/
@@ -28,7 +28,7 @@
 ### Sources frameworks css
 
 <details>
-<summary>Voir plus</summary>
+<summary>&ensp; Voir plus</summary>
 
 * (1) https://www.mockplus.com/blog/post/css-framework
 * (2) https://www.hostinger.com/tutorials/what-is-bootstrap/
@@ -40,6 +40,7 @@
 * (8) https://www.freecodecamp.org/news/why-should-you-start-using-chakraui/
 * (9) https://www.vafion.com/blog/chakra-ui-tailwind-css-faster-front-end-development/
 * (10) https://isamatov.com/chakra-ui-react/
+* (11) https://www.beauxthemes.com/pourquoi-utiliser-bootstrap/
 
 </details>
 
@@ -47,7 +48,7 @@
 ### Sources serveurs web
 
 <details>
-<summary>Voir plus</summary>
+<summary>&ensp; Voir plus</summary>
 
 * (1) https://www.tecmint.com/best-open-source-web-servers/
 * (2) https://serverguy.com/servers/what-is-apache-web-server/
@@ -60,7 +61,7 @@
 ### Sources backend
 
 <details>
-<summary>Voir plus</summary>
+<summary>&ensp; Voir plus</summary>
 
 * (1) https://les-enovateurs.com/next-js-un-framework-reactjs-performant-adore-par-les-robots-google/
 * (2) https://leandrom-36593.medium.com/por-qué-usar-next-js-en-2021-d324278856fc
@@ -69,13 +70,15 @@
 * (5) https://www.section.io/engineering-education/node-versus-next-react-approach/
 * (6) https://nodejs.org/es/
 * (7) https://www.w3schools.com/nodejs/nodejs_intro.asp
+* (8) https://www.universia.net/es/actualidad/habilidades/10-motivos-usar-nodejs-desarrollar-aplicaciones-web-1154033.html
+* (9) https://alphaefficiency.com/why-use-node-js#what_is
 
 </details>
 
 ### Sources électronique
 
 <details>
-<summary>Voir plus</summary>
+<summary>&ensp; Voir plus</summary>
 
 * (1) https://www.xataka.com/basics/arduino-raspberry-pi-que-cuales-sus-diferencias
 * (2) https://kolwidi.com/blogs/blog-kolwidi/arduino-vs-raspberry-pi
@@ -86,4 +89,3 @@
 * (7) https://hardzone.es/reportajes/comparativas/raspberry-pi-vs-arduino/
 
 </details>
-
