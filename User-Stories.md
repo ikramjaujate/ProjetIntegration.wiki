@@ -5,7 +5,7 @@ Vous retrouverez ci-dessous la liste des User Stories triées de deux manières 
 # Liste US intégrale
 Voici la liste des user stories intégrale :
 
-1. En tant qu’utilisateur je souhaite pouvoir connecter la/les caméra(s) au Raspberry. 
+1. En tant qu’utilisateur je souhaite pouvoir connecter la/les caméra(s) au Raspberry afin d'avoir accès au système de reconnaissance faciale. 
 <details><summary>&ensp; Description</summary><br>
 
 * ```Durée estimée``` : 2h
@@ -32,7 +32,7 @@ Voici la liste des user stories intégrale :
      
 <hr></details>
 
-2. En tant qu'utilisateur je souhaite pouvoir connecter le Raspberry au réseau privé. 1h
+2. En tant qu'utilisateur je souhaite pouvoir connecter le Raspberry au réseau privé afin d'avoir une connexion sécurisée. 1h
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 1h
@@ -55,7 +55,7 @@ Voici la liste des user stories intégrale :
 * ```Autre chose?``` :
 <hr></details>
 
-3. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément. 40h 
+3. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément afin de déverrouiller la porte. 40h 
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 40h
@@ -77,7 +77,7 @@ Voici la liste des user stories intégrale :
 - Nom de l'utilisateur affiché ("Inconnu" si la personne n'est pas reconnue)
 <hr></details>
 
-4. En tant qu’utilisateur, je souhaite pouvoir ajouter/créer des utilisateurs via une caméra. 10h
+4. En tant qu’utilisateur, je souhaite pouvoir ajouter/créer des utilisateurs via une caméra afin de leur permettre de déverrouiller la porte. 10h
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 10h
@@ -157,7 +157,7 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
 * ```Autre chose?``` :
 <hr></details>
 
-6. En tant qu’utilisateur, je souhaite avoir une interface web 
+6. En tant qu’utilisateur, je souhaite avoir une interface web afin de pouvoir gérer les caméras/utilisateur facilement.
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 10h
@@ -168,27 +168,27 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
 * ```Autre chose?``` :
 <hr></details>
 
-7. En tant qu’utilisateur, je souhaite que la serrure se déverrouille automatiquement si j’ai le bon grade. 30h
+7. En tant qu’utilisateur, je souhaite que la serrure se déverrouille automatiquement si j’ai le bon grade afin d'accéder à l'établissement. 30h
 8. En tant qu’utilisateur, je souhaite voir ma caméra à distance afin de voir ce qu'il se passe devant la porte. 17h
 9. En tant qu’utilisateur, je souhaite pouvoir capturer en photo ma caméra à l’état actuel afin de garder une trace. 3h
 10. En tant qu’utilisateur, je souhaite recevoir des photos des personnes se trouvant devant la caméra afin de savoir qui essaye de rentrer dans l'établissement. 4h30
 11. En tant qu’utilisateur, je souhaite connaître rapidement l’état de ma caméra à distance afin de savoir si elle est fonctionnelle. 3h
-12. En tant qu’utilisateur je souhaite pouvoir éteindre ma caméra à distance afin d'éviter les. 2h
-13. En tant qu’utilisateur, je souhaite pouvoir allumer ma caméra à distance . 2h
+12. En tant qu’utilisateur je souhaite pouvoir éteindre ma caméra à distance afin d'économiser de l'énergie. 2h
+13. En tant qu’utilisateur, je souhaite pouvoir allumer ma caméra à distance afin de permettre aux utilisateurs acceptés de rentrer dans l'établissement. 2h
 14. En tant qu’utilisateur, je souhaite être informé lorsque ma caméra s’éteint afin de pouvoir la réactiver. 3h
 15. En tant qu’utilisateur je souhaite que l’accès physique à la caméra soit sécurisé afin  d’empêcher tout le monde d’y avoir accès. 3h
 16. En tant qu'utilisateur, je souhaite voir combien de caméra j'ai afin de pouvoir choisir laquelle utiliser. 5h
-17. En tant qu'utilisateur, je souhaite pouvoir choisir la caméra à voir en live afin de voir ce qu'il se passe. 2h
-18. En tant qu’utilisateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment afin que je puisse identifier chaque personne qui sont passées. 30h
-19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle. 5h
+17. En tant qu'utilisateur, je souhaite pouvoir choisir la caméra à voir en live afin de voir ce qu'il se passe devant l'entrée. 2h
+18. En tant qu’utilisateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment afin que je puisse identifier chaque personne qui passe. 30h
+19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle afin de pouvoir reconnaître les éventuelles personnes qui souhaiteraient rentrer. 5h
 20. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles. 10h
 21. En tant qu’utilisateur, je souhaite avoir un indicateur après ma reconnaissance faciale afin de savoir si l’opération est un succès ou non. 2h
-22. En tant qu'utilisateur je souhaite avoir un indicateur représentant la connexion de ma caméra afin de m'assurer qu’elle est prête à fonctionner. 2h
-23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin. 3h
-24. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs. 5h
+22. En tant qu'utilisateur, je souhaite avoir un indicateur représentant la connexion de ma caméra afin de m'assurer qu’elle soit prête à fonctionner. 2h
+23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin . 3h
+24. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs afin qu'ils puissent avoir accès ou non à l'établissement. 5h
 25. En tant qu'utilisateur, je souhaite pouvoir assigner un rôle à un utilisateur afin de donner des droits à certains utilisateurs pour certaines portes. 3h
-26. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur.  3h
-27. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je vais. 25h
+26. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin de .  3h
+27. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je suis. 25h
 28. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi. 4h
 29. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel afin de garder une trace de ce qu'il se passe. 10h
 30. En tant qu’utilisateur, je souhaite pouvoir gérer mes données personnelles afin de modifier celles-ci ou non. 5h
@@ -197,14 +197,14 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
 33. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique afin de garder une trace sur mon compte. 6h
 34. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non. 6h
 35. En tant qu’utilisateur, je souhaite être informé si une caméra repère une personne recherchée afin de pouvoir réagir au potentiel danger. 10h
-36. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas censée être là. 6h
+36. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas supposée être là. 6h
 37. En tant qu’utilisateur, je souhaite pouvoir décider de la qualité des vidéos et des photos afin de mieux gérer ma bande passante. 4h
-38. En tant qu’utilisateur, je souhaite que les vidéos contenant un mouvement détecté soient supprimées automatiquement au bout de 7 jours. 5h
-39. En tant qu’utilisateur, je souhaite pouvoir supprimer les vidéos et photos enregistrées. 3h
-40. En tant qu’utilisateur, je souhaite pouvoir gérer plusieurs caméras indépendamment depuis un même compte. 6h
-41. En tant qu'utilisateur, je souhaite pouvoir supprimer une caméra à la zone. 2h
-42. En tant qu’utilisateur, je souhaite pouvoir déclencher l’alarme si je vois une personne mal intentionnée afin de la dissuader de forcer la porte. 5h
-43. En tant qu’utilisateur, je souhaite que la porte s’ouvre et se ferme automatiquement. 10h
+38. En tant qu’utilisateur, je souhaite que les vidéos contenant un mouvement détecté soient supprimées automatiquement au bout de 7 jours afin d'économiser de l'espace de stockage. 5h
+39. En tant qu’utilisateur, je souhaite pouvoir supprimer les vidéos et photos enregistrées afin d'économiser de l'espace de stockage. 3h
+40. En tant qu’utilisateur, je souhaite pouvoir gérer plusieurs caméras indépendamment depuis un même compte afin d'avoir une vision sur les différentes entrées de l'établissement. 6h
+41. En tant qu'utilisateur, je souhaite pouvoir supprimer une caméra à la zone afin de . 2h
+42. En tant qu’utilisateur, je souhaite pouvoir déclencher une alarme si je vois une personne mal intentionnée afin de la dissuader de forcer la porte. 5h
+43. En tant qu’utilisateur, je souhaite que la porte s’ouvre et se ferme automatiquement afin d'empêcher d'autres personnes de rentrer/sortir de l'établissement. 10h
 
 
 # Liste US par pilier
