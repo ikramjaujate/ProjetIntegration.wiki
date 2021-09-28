@@ -59,11 +59,22 @@ Voici la liste des user stories intégrale :
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 40h
-* ```Description``` :  
-* ```Tâches techniques et non techniques``` : 
-* ```Critère d'acceptation``` : 
-* ```Responsable(s)``` :
-* ```Autre chose?``` :
+> L'utilisateur pourra être reconnu instantanément grâce à la caméra située à l'entrée de l'établissement.
+
+
+ 📌 Préconditions :
+
+- **Techniques:**
+  
+  - Il faut que la caméra soit connectée au Raspberry et à un réseau privé
+  - Il faut que le visage soit enregistré au préalable dans la base de données
+
+ 🔍 Critère de validation :
+
+- Implémentation de l'interface
+- La caméra reconnait le visage 
+- Implémentation d'un carré autour du visage de l'utilisateur
+- Nom de l'utilisateur affiché ("Inconnu" si la personne n'est pas reconnue)
 <hr></details>
 
 4. En tant qu’utilisateur, je souhaite pouvoir ajouter/créer des utilisateurs via une caméra. 10h
