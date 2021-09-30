@@ -16,6 +16,9 @@
 <h1> Backlog </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-19"> US personnelle 19 </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23"> US personnelle 23 </a>
+
 
 <h1> Intégration </h1>
 
