@@ -18,9 +18,9 @@ Si la personne est reconnue, la porte s'ouvre en conséquence . Néanmoins si el
 
 ## Exemple générique : 
 
-En tant que membre du personnel de l'établissement
-Je veux que la caméra s'allume 
-Afin de me reconnaître 
+* En tant que membre du personnel de l'établissement
+* Je veux que la caméra s'allume 
+* Afin de me reconnaître 
 
 
 Scénario 1 : Le capteur détecte un mouvement d'une personne reconnue (scénario générique)
