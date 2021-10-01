@@ -16,9 +16,9 @@
 <h1> Backlog </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-19"> US personnelle 19 </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23"> US personnelle 23 </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25"> US personnelle 25 </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-19"> US personnelle 19 - *Alexandre* </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23"> US personnelle 23 - *Clémentine* </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25"> US personnelle 25 - *Ikram* </a>
 
 <h1> Intégration </h1>
 
