@@ -1,5 +1,5 @@
-## US 25
-En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur. 
+
+#### En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur. 
 
 ### 📃 Description
 
