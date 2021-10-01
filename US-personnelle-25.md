@@ -22,6 +22,7 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
   
   - La table ` User` doit exister dans la DB.
   - La table `Grades` doit exister dans la DB.
+  - La table `Photo` doit exister dans la DB.
 
 - **Logique:**
   - Pour pouvoir accéder à cette fonctionnalité, la page `Communauté` doit exister auparavant.
@@ -96,8 +97,6 @@ Si nous souhaitons modifier l'un de ces éléments, nous devons cliquer sur le *
 ![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Membre3.png)
 
 > #### ⚠️ **Si lors d'une modification, un message d'erreur s'affiche en haut à droite de l'écran, cela veut dire que le changement n'a pas été réalisé !**
-
-<br/>
 
 
 ### Suppression d'un utilisateur
