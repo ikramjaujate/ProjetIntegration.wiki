@@ -1,14 +1,19 @@
 
 #### En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur. 
 
+### 🙋🏽‍♀️ Responsable
+
+Le responsable de cette tache est **Ikram**. <br/>
+Personne en charge de la vérification : **Mathis**<br/>
+Durée : 10 H<br/>
+
 ### 📃 Description
 
 > L’administrateur peut modifier le grade de cette personne afin d'éviter que cette dernière puisse passer par des endroits non autorisés.  Il peut également mettre à jour les photos d’identité ainsi que le nom si nécessaire.
 De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus partie de l'équipe ou n'a plus accès au bâtiment.
 
 ## 📌 Preconditions :
-----
- --- 
+
 
 - **Technical:**
   
@@ -98,9 +103,4 @@ Une fois que nous avons cliqué sur cette icône, une fenêtre pop-up s'ouvrira 
 
 Si vous cliquez sur `j'accepte`, l'utilisateur sera complètement **supprimé**.  
 
-### Responsable
-
-Le responsable de cette tache est **Ikram**. <br/>
-Personne en charge de la vérification : **Mathis**<br/>
-Durée : 10 H<br/>
 
