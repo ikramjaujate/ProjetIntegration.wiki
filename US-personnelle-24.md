@@ -28,39 +28,39 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
 - Bouton “Valider”
 
 
-## Exemple générique
+### Exemple générique
 En tant qu’administrateur, 
 je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin d’éviter que une personne ait accès à une zone interdite. 
 
-## Scénario 1 : L’utilisateur modifie son grade
-Étant donné un **utilisateur qui n’a plus le bon grade**
-Lorsque l’administrateur **appuie sur modifier le grade**
-Et que, après modification, **il appuie sur le bouton valider**
-Alors **un message de validation s’afficher en haut à droite de la page**
-Et l’utilisateur **n’a plus les permissions qu’avant**
+### Différents scénarios
+> <u>Scénario 1</u> : L’utilisateur modifie son grade<br/>
+Étant donné un **utilisateur qui n’a plus le bon grade**<br/>
+Lorsque l’administrateur **appuie sur modifier le grade**<br/>
+Et que, après modification, **il appuie sur le bouton valider**<br/>
+Alors **un message de validation s’afficher en haut à droite de la page**<br/>
+Et l’utilisateur **n’a plus les permissions qu’avant**<br/>
 Et **les données sont enregistrés dans la DB**
 
 
-## Scénario 2 :  L’utilisateur change de nom/prénom
-Étant donnée un **utilisateur qui a changé de nom**
-Lorsque l’administrateur **appuie sur modifier le nom**
-Et que, après modification, **il appuie sur le bouton valider**
-Alors **un message de validation s’afficher en haut à droite de la page**
-Et **les nouvelles données sont enregistrés dans la DB**
+> <u>Scénario 2</u> : L’utilisateur change de nom/prénom<br/>
+Étant donnée un **utilisateur qui a changé de nom**<br/>
+Lorsque l’administrateur **appuie sur modifier le nom**<br/>
+Et que, après modification, **il appuie sur le bouton valider**<br/>
+Alors **un message de validation s’afficher en haut à droite de la page**<br/>
+Et **les nouvelles données sont enregistrés dans la DB**<br/>
 
-## Scénario 3 : Toutes les données sont valides
+> <u>Scénario 3</u> : Toutes les données sont valides<br/>
+Etant donné que **les données sont valides**<br/>
+Lorsque **l’administrateur appuie sur valider**<br/>
+Alors **un message de validation s'affiche en haut à droite de la page**<br/>
+Et **les données ne sont pas enregistrés dans la DB**<br/>
 
-Etant donné que **les données sont valides**
-Lorsque **l’administrateur appuie sur valider**
-Alors **un message de validation s'affiche en haut à droite de la page**
-Et **les données ne sont pas enregistrés dans la DB**
+> <u>Scénario 4</u> :Les données sont invalide ou vide<br/>
 
-## Scénario 4 : Les données sont invalide ou vide
-
-Etant donné que **Les données sont invalide ou vide**
-Lorsque **le administrateur appuie sur envoyer**
-Alors **un message d'erreur s'affiche à ‘la page**
-Et **les données ne sont pas enregistrés dans la DB**
+Etant donné que **Les données sont invalide ou vide**<br/>
+Lorsque **le administrateur appuie sur envoyer**<br/>
+Alors **un message d'erreur s'affiche à ‘la page**<br/>
+Et **les données ne sont pas enregistrés dans la DB**<br/>
 
 
 
