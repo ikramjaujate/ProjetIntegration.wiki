@@ -45,7 +45,7 @@ En tant qu’administrateur,
 je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin d’éviter qu'une personne ait accès à une zone interdite. 
 
 ## 🎥 Différents scénarios
-> <u>Scénario 1</u> : L’utilisateur modifie son grade<br/>
+> <u>Scénario 1</u> : L’utilisateur n'a plus le bon grade<br/>
 Étant donné un **utilisateur qui n’a plus le bon grade**<br/>
 Lorsque l’administrateur **appuie sur modifier le grade**<br/>
 Et que, après modification, **il appuie sur le bouton valider**<br/>
