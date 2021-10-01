@@ -41,7 +41,6 @@ Alors **un message de validation s’afficher en haut à droite de la page**<br/
 Et l’utilisateur **n’a plus les permissions qu’avant**<br/>
 Et **les données sont enregistrés dans la DB**
 
-
 > <u>Scénario 2</u> : L’utilisateur change de nom/prénom<br/>
 Étant donnée un **utilisateur qui a changé de nom**<br/>
 Lorsque l’administrateur **appuie sur modifier le nom**<br/>
@@ -63,7 +62,42 @@ Et **les données ne sont pas enregistrés dans la DB**<br/>
 
 ### 🖼 Maquette
 
-[]!(https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Membre2.png)
+#### Modification des données d'un utilisateur
+
+Dans cette maquette, vous pouvez voir que nous avons tous les employés/personnel qui travailleraient dans le bâtiment. Nous constatons également qu'il existe différentes couleurs et que chaque couleur représente un grade.
+
+Exemple de **grade** dans la maquette : 
+🔵 ` Bénéficiaire` 
+🪀 ` Directeur` 
+👛 ` Personnel` 
+
+![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Membre2.png)
+
+> ### ⚠️ **La couleur des grades est à définir lors de la création de ces derniers !**
+
+<br/>
+
+Lorsque vous sélectionnez un employé, une fenêtre pop-up s'ouvre avec le profil de l'employé. Nous pouvons voir qu'il contient : 
+- un champ `Nom`
+- une `Photo`
+- un `Grade` (représenté par la couleur).
+
+Si nous voulons modifier l'un de ces éléments, nous devons cliquer sur le **crayon** correspondant au **champ** que nous voulons modifier.
+
+![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Membre3.png)
+
+> ### ⚠️ **Si lors d'une modification, un message d'erreur s'affiche en haut à droite de l'écran, cela veut dire que le changement n'a pas été réalisé !**
+
+<br/>
+
+#### Suppression d'un utilisateur
+
+Si vous souhaitez supprimer complètement un utilisateur, cliquez sur l'icône de la corbeille située sur le tableau de l'utilisateur.
+
+Une fois que nous avons cliqué sur cette icône, une fenêtre pop-up s'ouvrira pour nous demander si nous voulons supprimer l'utilisateur de manière définitive ou non. 
+
+Si vous cliquez sur `j'accepte`, l'utilisateur sera complètement **supprimé**.  
+
 ### Responsable
 
 Le responsable de cette tache est **Ikram**. <br/>
