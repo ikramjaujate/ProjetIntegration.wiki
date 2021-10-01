@@ -40,6 +40,11 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
 - [ ] En tant qu'administrateur, je m’attends à pouvoir éliminer des photos de l'utilisateur.
 - [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône 🗑, je puisse éliminer définitivement un utilisateur.
 
+#### ℹ️ Informations supplémentaires
+
+- [ ] Le visuel est identique à la maquette
+- [ ] La page est basée sur la même template que les autres
+
 ## 📷 Exemple générique
 En tant qu’administrateur, 
 je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin d’éviter qu'une personne ait accès à une zone interdite. 
