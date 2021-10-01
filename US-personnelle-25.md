@@ -1,13 +1,13 @@
 
-#### En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur. 
+### En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur. 
 
-### 🙋🏽‍♀️ Responsable
+## 🙋🏽‍♀️ Responsable
 
 Le responsable de cette tache est **Ikram**. <br/>
 Personne en charge de la vérification : **Mathis**<br/>
 Durée : 10 H<br/>
 
-### 📃 Description
+## 📃 Description
 
 > L’administrateur peut modifier le grade de cette personne afin d'éviter que cette dernière puisse passer par des endroits non autorisés.  Il peut également mettre à jour les photos d’identité ainsi que le nom si nécessaire.
 De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus partie de l'équipe ou n'a plus accès au bâtiment.
@@ -33,11 +33,11 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
 - Bouton ` Valider` 
 
 
-### Exemple générique
+## Exemple générique
 En tant qu’administrateur, 
 je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin d’éviter que une personne ait accès à une zone interdite. 
 
-### 🎥 Différents scénarios
+## 🎥 Différents scénarios
 > <u>Scénario 1</u> : L’utilisateur modifie son grade<br/>
 Étant donné un **utilisateur qui n’a plus le bon grade**<br/>
 Lorsque l’administrateur **appuie sur modifier le grade**<br/>
@@ -65,9 +65,9 @@ Lorsque **le administrateur appuie sur envoyer**<br/>
 Alors **un message d'erreur s'affiche en haut à gauche de la page**<br/>
 Et **les données ne sont pas enregistrés dans la DB**<br/>
 
-### 🖼 Maquette
+## 🖼 Maquette
 
-#### Modification des données d'un utilisateur
+### Modification des données d'un utilisateur
 
 Dans cette maquette, vous pouvez voir que nous avons tous les employés/personnel qui travailleraient dans le bâtiment. Nous constatons également qu'il existe différentes couleurs et que chaque couleur représente un grade.
 
@@ -95,7 +95,7 @@ Si nous voulons modifier l'un de ces éléments, nous devons cliquer sur le **cr
 
 <br/>
 
-#### Suppression d'un utilisateur
+### Suppression d'un utilisateur
 
 Si vous souhaitez supprimer complètement un utilisateur, cliquez sur l'icône de la corbeille située sur le tableau de l'utilisateur.
 
