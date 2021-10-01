@@ -32,7 +32,7 @@ Voici la liste des user stories intégrale :
      
 <hr></details>
 
-2. En tant qu'utilisateur je souhaite pouvoir connecter le Raspberry au réseau privé afin d'avoir une connexion sécurisée. 1h
+2. En tant qu'utilisateur je souhaite pouvoir connecter le Raspberry au réseau privé afin d'avoir une connexion sécurisée.
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 1h
@@ -55,7 +55,7 @@ Voici la liste des user stories intégrale :
 * ```Autre chose?``` :
 <hr></details>
 
-3. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément afin de déverrouiller la porte. 40h 
+3. En tant qu’utilisateur, je veux que la caméra me reconnaisse instantanément afin de déverrouiller la porte.
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 40h
@@ -77,7 +77,7 @@ Voici la liste des user stories intégrale :
 - Nom de l'utilisateur affiché ("Inconnu" si la personne n'est pas reconnue)
 <hr></details>
 
-4. En tant qu’utilisateur, je souhaite pouvoir ajouter/créer des utilisateurs via une caméra afin de leur permettre de déverrouiller la porte. 10h
+4. En tant qu’utilisateur, je souhaite pouvoir ajouter/créer des utilisateurs via une caméra afin de leur permettre de déverrouiller la porte.
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 10h
@@ -109,7 +109,7 @@ Voici la liste des user stories intégrale :
 * ```Autre chose?``` :
 <hr></details>
 
-5. En tant qu'utilisateur, je souhaite pouvoir créer des grades afin de donner des droits à certains utilisateurs pour certaines portes. 5h 
+5. En tant qu'utilisateur, je souhaite pouvoir créer des grades afin de donner des droits à certains utilisateurs pour certaines portes.
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 5h
@@ -180,13 +180,19 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
 16. En tant qu'utilisateur, je souhaite voir combien de caméra j'ai afin de pouvoir choisir laquelle utiliser. 5h
 17. En tant qu'utilisateur, je souhaite pouvoir choisir la caméra à voir en live afin de voir ce qu'il se passe devant l'entrée. 2h
 18. En tant qu’utilisateur, je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment afin que je puisse identifier chaque personne qui passe. 30h
-19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle afin de pouvoir reconnaître les éventuelles personnes qui souhaiteraient rentrer. 5h
+19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle afin de pouvoir reconnaître les éventuelles personnes qui souhaiteraient rentrer.
+> US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-19]]
+
 20. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles. 10h
 21. En tant qu’utilisateur, je souhaite avoir un indicateur après ma reconnaissance faciale afin de savoir si l’opération est un succès ou non. 2h
 22. En tant qu'utilisateur, je souhaite avoir un indicateur représentant la connexion de ma caméra afin de m'assurer qu’elle soit prête à fonctionner. 2h
-23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin . 3h
+23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin .
+> US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23]]
+
 24. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs afin qu'ils puissent avoir accès ou non à l'établissement. 5h
-25. En tant qu'utilisateur, je souhaite pouvoir assigner un rôle à un utilisateur afin de donner des droits à certains utilisateurs pour certaines portes. 3h
+25. En tant qu'utilisateur, je souhaite pouvoir assigner un rôle à un utilisateur afin de donner des droits à certains utilisateurs pour certaines portes.
+> US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25]]
+
 26. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur.  10h
 27. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je suis. 25h
 28. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi. 4h
