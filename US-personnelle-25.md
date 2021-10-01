@@ -28,7 +28,7 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
 - **Logique:**
   - Pour pouvoir accéder à cette fonctionnalité, la page `Communauté` doit exister auparavant.
   - L'utilisateur doit exister et avoir un grade.
-  - Implémenter le `mode édition` representé par un ✏️ dans la carte de l'utilisateur. 
+  - Implémenter un mode `éditer` representé par un ✏️ dans la carte de l'utilisateur. 
  
 ## 🔓 Critères de validation 
 
