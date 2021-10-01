@@ -26,8 +26,8 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
  
 ## 🔓 Critère de validation 
 
-- Carte utilisateur
-- Champ ` Nom, prénom` 
+- En tant qu'administrateur, je m’attends à ce que lorsque je modifie le grade de l'utilisateur, je puisse choisir un autre grade en fonction de la couleur.
+- En tant qu'administrateur, je m’attends à ce que lorsque je modifie le nom de l'utilisateur, je puisse ajouté un nouveau nom à ce dernier
 - Champ ` Photo` 
 - Champ ` Grade` 
 - Bouton ` Valider` 
