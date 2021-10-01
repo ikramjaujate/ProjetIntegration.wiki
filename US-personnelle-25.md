@@ -128,7 +128,7 @@ url     : /api/user/:id
 ```
 
 Récupération de toutes les informations personnelles de l'utilisateur ayant l'id `X` tel que: `photo`, `nom`, `prénom` et `grade`. 
-> ⏲ En attendant les données, un spider est affiché.
+> ⏲ En attendant les données, un spinner est affiché.
 
 ✅ Si la requête est correcte, alors les données seront affichés dans le pop-up.<br/>
 ❌ Si la requête est erronée, alors un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
@@ -146,7 +146,7 @@ url     : /api/user/:id/name
 > ⚠️ Le paramètres pouvant être modifier sont : `Nom`, `Photo`, `Grade`.
 
 La requête vérifiera si le nom est valide et s'il s'est bien modifié dans la base de données. <br/>
-> ⏲ En attendant les données, un spider est affiché.
+> ⏲ En attendant les données, un spinner est affiché.
 
 ✅ Si la requête est correcte, alors les nouvelles données seront affichés dans le pop-up et un message de validation sera affiché en haut à droite de la page<br/>
 ❌ Si la requête est erronée, la nouvelle donnée ne sera pas ajoutée dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
@@ -161,7 +161,7 @@ url     : /api/user/:id
 ```
 
 La requête recherchera l'id de l'utilisateur dans la base de données. <br/>
-> ⏲ En attendant les données, un spider est affiché.
+> ⏲ En attendant les données, un spinner est affiché.
 
 ✅ Si la requête est correcte, l'utilisateur ainsi que toutes les données en lien avec ce dernier seront éliminés définitivement de la base de donnée et un message de validation sera affiché en haut à droite de la page<br/>
 ❌ Si la requête est erronée, l'utilisateur ne sera pas supprimé dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
