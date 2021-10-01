@@ -187,7 +187,7 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
 23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin . 3h
 24. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs afin qu'ils puissent avoir accès ou non à l'établissement. 5h
 25. En tant qu'utilisateur, je souhaite pouvoir assigner un rôle à un utilisateur afin de donner des droits à certains utilisateurs pour certaines portes. 3h
-26. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin de .  3h
+26. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur.  10h
 27. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je suis. 25h
 28. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi. 4h
 29. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel afin de garder une trace de ce qu'il se passe. 10h
