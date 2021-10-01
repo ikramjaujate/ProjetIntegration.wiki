@@ -56,7 +56,6 @@ Alors **un message de validation s'affiche en haut à droite de la page**<br/>
 Et **les données ne sont pas enregistrés dans la DB**<br/>
 
 > <u>Scénario 4</u> :Les données sont invalide ou vide<br/>
-
 Etant donné que **Les données sont invalide ou vide**<br/>
 Lorsque **le administrateur appuie sur envoyer**<br/>
 Alors **un message d'erreur s'affiche à ‘la page**<br/>
