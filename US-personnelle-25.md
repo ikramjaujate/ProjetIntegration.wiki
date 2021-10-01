@@ -3,9 +3,12 @@
 
 ## 🙋🏽‍♀️ Responsable
 
-Le responsable de cette tache est **Ikram**. <br/>
-Personne en charge de la vérification : **Mathis**<br/>
-Durée : 10 H<br/>
+Le responsable de cette tache est **Ikram Jaujate** <br/>
+Personne en charge de la vérification : **Mathis Dory**<br/>
+
+## ⏰ Durées
+Durée estimée par le responsable : 5 heures <br>
+Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
 
 ## 📃 Description
 
@@ -21,19 +24,19 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
   - La table `Grades` doit exister dans la DB.
 
 - **Logique:**
-  - Pour pouvoir accéder à cette fonctionnalité, la page “Communauté” doit exister auparavant.
+  - Pour pouvoir accéder à cette fonctionnalité, la page `Communauté` doit exister auparavant.
   - L'utilisateur doit exister et avoir un grade.
+  - Implémenter le `mode édition` du profil. 
  
 ## 🔓 Critère de validation 
 
-- En tant qu'administrateur, je m’attends à ce que lorsque je modifie le grade de l'utilisateur, je puisse choisir un autre grade en fonction de la couleur.
-- En tant qu'administrateur, je m’attends à ce que lorsque je modifie le nom de l'utilisateur, je puisse ajouté un nouveau nom à ce dernier
-- Champ ` Photo` 
-- Champ ` Grade` 
-- Bouton ` Valider` 
+- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je modifie le grade de l'utilisateur, je puisse choisir un autre grade.
+- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je modifie le nom de l'utilisateur, je puisse attribuer un nouveau nom à ce dernier.
+- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je modifie la photo de l'utilisateur, je puisse choisir une nouvelle ou aucune à ce dernier.
+- [ ] En tant qu'administrateur, je m’attends à pouvoir ajouter des nouvelles photos à l'utilisateur.
+- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je click sur l'icône 🗑, je puisse éliminer définitivement un utilisateur.
 
-
-## Exemple générique
+## 📷 Exemple générique
 En tant qu’administrateur, 
 je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin d’éviter que une personne ait accès à une zone interdite. 
 
@@ -65,6 +68,7 @@ Lorsque **le administrateur appuie sur envoyer**<br/>
 Alors **un message d'erreur s'affiche en haut à gauche de la page**<br/>
 Et **les données ne sont pas enregistrés dans la DB**<br/>
 
+
 ## 🖼 Maquette
 
 ### Modification des données d'un utilisateur
@@ -95,9 +99,25 @@ Si nous voulons modifier l'un de ces éléments, nous devons cliquer sur le **cr
 
 <br/>
 
+#### 📤 API
+
+Quand l'administrateur clique sur la carte de l'utilisateur à modifier, une requête GET est envoyée à l'API afin de récupérer les informations nécessaires sur celui-ci. <br/>
+
+```
+method  : GET
+url     : /api/user/:id
+```
+Récupération de toutes les informations personnelles de l'utilisateur ayant l'id X tel que: `photo`, `nom`, `prénom` et `grade`. 
+
+:warning: En attendant les données du serveur, un spinnerest affiché.
+
+
+
+
+
 ### Suppression d'un utilisateur
 
-Si vous souhaitez supprimer complètement un utilisateur, cliquez sur l'icône de la corbeille située sur le tableau de l'utilisateur.
+Si vous souhaitez supprimer complètement un utilisateur, cliquez sur l'icône 🗑 située sur la carte de l'utilisateur.
 
 Une fois que nous avons cliqué sur cette icône, une fenêtre pop-up s'ouvrira pour nous demander si nous voulons supprimer l'utilisateur de manière définitive ou non. 
 
