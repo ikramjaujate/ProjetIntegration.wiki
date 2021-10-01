@@ -10,7 +10,7 @@ Personne en charge de la vérification : **Mathis Dory**<br/>
 Durée estimée par le responsable : **5 heures** <br>
 Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
 
-## 📃 Description
+## 📃 Déscription
 
 > L’administrateur peut modifier le grade de cette personne afin d'éviter que cette dernière puisse passer par des endroits non autorisés.  Il peut également mettre à jour les photos d’identité ainsi que le nom si nécessaire.
 De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus partie de l'équipe ou n'a plus accès au bâtiment.
