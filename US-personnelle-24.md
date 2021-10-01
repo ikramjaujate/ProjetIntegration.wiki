@@ -63,7 +63,7 @@ Et **les données ne sont pas enregistrés dans la DB**<br/>
 
 ### 🖼 Maquette
 
-
+[]!(https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Membre2.png)
 ### Responsable
 
 Le responsable de cette tache est **Ikram**. <br/>
