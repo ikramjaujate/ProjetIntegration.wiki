@@ -1,5 +1,5 @@
 
-### En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur. 
+### En tant qu'administrateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur. 
 
 
 ## 🙋🏽‍♀️ Responsable
