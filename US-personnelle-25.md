@@ -7,7 +7,7 @@ Le responsable de cette tache est **Ikram Jaujate** <br/>
 Personne en charge de la vérification : **Mathis Dory**<br/>
 
 ## ⏰ Durées
-Durée estimée par le responsable : 5 heures <br>
+Durée estimée par le responsable : **5 heures** <br>
 Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
 
 ## 📃 Description
