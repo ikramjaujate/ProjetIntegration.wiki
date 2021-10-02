@@ -39,7 +39,7 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
 - [ ] En tant qu'administrateur, je m’attends à ce que lorsque je scroll vers le bas dans la carte de l'utilisateur, je puisse voir toutes les photos lui appartenant.
 - [ ] En tant qu'administrateur, je m’attends à pouvoir ajouter des nouvelles photos à l'utilisateur.
 - [ ] En tant qu'administrateur, je m’attends à pouvoir éliminer des photos de l'utilisateur.
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône 🗑, je puisse éliminer définitivement un utilisateur.
+- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône 🗑 situé dans la carte de l'utilisateur, je puisse éliminer définitivement ce dernier.
 
 #### ℹ️ Informations supplémentaires
 
