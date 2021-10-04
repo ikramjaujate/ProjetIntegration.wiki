@@ -37,4 +37,4 @@ Critères de validation:
 
 Maquette:
 ---
-https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Accueil2.png
+![Accueil](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Accueil2.png)
