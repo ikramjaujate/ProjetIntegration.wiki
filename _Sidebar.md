@@ -19,6 +19,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-19"> US personnelle 19 - *Alexandre* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23"> US personnelle 23 - *Clémentine* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25"> US personnelle 25 - *Ikram* </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36"> US personnelle 36 - *Julie*
 
 <h1> Intégration </h1>
 
