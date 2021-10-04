@@ -27,6 +27,14 @@ Responsable et estimation de temps:
 La responsable de cette tâche est Julie, cette US a été vérifiée par Geoffrey Brogniet
 L'estimation de temps est de **10 heures**
 
+Critères de validation:
+---
+- [] La caméra reconnait le visage
+- [] L'accès est vérifié selon le grade de la personne
+- [] Une notification est envoyée à l'administrateur sur l'application web indiquant que le membre avec tel grade a tenté de rentrer 
+- [] Un sms est envoyé à l'administrateur indiquant que le membre avec tel grade a tenté de rentrer
+
+
 Maquette:
 ---
 https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Accueil2.png
