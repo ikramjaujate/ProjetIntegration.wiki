@@ -41,6 +41,11 @@ Lorsque **l'administrateur clique sur la notification**
 
 Alors **Tout le personnel reçoit un SMS d'alerte**
 
+# Critères de validation 
+
+* Un sms est envoyé a l'administrateur
+* Une notification est envoyée sur l'application web
+* La notification permet de prévenir le personnel par sms d'une menace potentielle
 
 # Responsable
 
