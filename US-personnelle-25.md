@@ -16,6 +16,15 @@ Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
 > L’administrateur peut modifier le grade de cette personne afin d'éviter que cette dernière puisse passer par des endroits non autorisés.  Il peut également mettre à jour les photos d’identité ainsi que le nom si nécessaire.
 De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus partie de l'équipe ou n'a plus accès au bâtiment.
 
+## 👥 Définition des utilisateurs
+
+- personne : toute personne n'étant pas enregistré dans le système et qui, par conséquent, n'a `aucun accès`.
+
+- utilisateur : par défault, un utilisateur normal est bien enregistré dans le système et qui possède un `certain grade` et qui, grâce à ce dernier, il a des `accès spécifiques`.
+
+- administrateur : un utilisateur ayant `tous les droits` sur tous les utilisateur du batiment. Il peut ajouter des nouveaux utilisateur, changer le grade des utilisateurs et supprimer.
+
+
 ## 📌 Preconditions :
 
 
