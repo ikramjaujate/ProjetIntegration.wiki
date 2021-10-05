@@ -1,6 +1,6 @@
 ### 28. En tant qu’administrateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi.
 
-## 🙋🏽‍♀️ Responsable
+## 🧔🏽 Responsable
 
 Le responsable de cette tache est **Corentin Dallenogare**. <br/>
 La personne en charge de la valider est **François Charlier**.<br/>
