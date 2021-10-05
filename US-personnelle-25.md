@@ -18,11 +18,11 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
 
 ## 👥 Définition des utilisateurs
 
-- personne : toute personne n'étant pas enregistré dans le système et qui, par conséquent, n'a `aucun accès`.
+- **Personne** : toute personne n'étant pas enregistré dans le système et qui, par conséquent, n'a `aucun accès`.
 
-- utilisateur : par défault, un utilisateur normal est bien enregistré dans le système et qui possède un `certain grade` et qui, grâce à ce dernier, il a des `accès spécifiques`.
+- **Utilisateur** : par défault, un utilisateur normal est bien enregistré dans le système et qui possède un `certain grade` et qui, grâce à ce dernier, il a des `accès spécifiques`.
 
-- administrateur : un utilisateur ayant `tous les droits` sur tous les utilisateur du batiment. Il peut ajouter des nouveaux utilisateur, changer le grade des utilisateurs et supprimer.
+- **Administrateur** : un utilisateur ayant `tous les droits` sur tous les utilisateur du batiment. Il peut ajouter des nouveaux utilisateur, changer le grade des utilisateurs et supprimer.
 
 
 ## 📌 Preconditions :
