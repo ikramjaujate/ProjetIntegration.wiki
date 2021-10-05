@@ -10,34 +10,44 @@ Je souhaite également recevoir une notification sur l'application web me permet
 # Exemple générique :
 
 En tant qu'   **un membre essaye d'accèder a une porte ou il n'est pas autorisé**
+
 Je veux          **reçevoir une notification**
+
 Afin de          ** savoir qui essaye de rentrer**
 
 
 ## Scénario 1 : Un membre a le droit de rentrer
 
 Etant donné que **le membre a le droit de rentrer**
+
 Lorsque **il passe devant la caméra**
+
 Alors **la porte s'ouvre**
 
 
 ## Scénario 2 : Un membre n'a pas le droit de rentrer
 
 Etant donné que **le membre n'a pas le droit de rentrer**
+
 Lorsque **il passe devant la caméra**
+
 Alors **la porte ne s'ouvrepas et une notification est envoyée à l'administrateur**
 
 ## Scénario 3 : L'administrateur clique sur la notification
 
 Etant donné que **le membre n'a pas le droit de rentrer**
+
 Lorsque **l'administrateur clique sur la notification**
+
 Alors **Tout le personnel reçoit un SMS d'alerte**
 
 
 # Responsable
 
 Le responsable de cette tache est Corentin. 
+
 La personne en charge de la valider est xxxxxxxxx
+
 Durée : 12 H
 
 
