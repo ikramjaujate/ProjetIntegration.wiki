@@ -161,16 +161,24 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
 <details><summary>&ensp; Description</summary><br>
  
 * ```Durée estimée``` : 10h
-* ```Description``` : Lorsque l'admin se connecte sur le compte Admin, la page d'acceuil doit contenir les vidéos live des caméra actives afin de pouvoir surveiller les portes. Lors du visionnage, l'admin est libre de prendre des photo screenshot ainsi que de courtes videos afin de garder une trace. 
+* ```Description``` : 
+```
+Lorsque l'admin se connecte sur le compte Admin, la page d'acceuil doit contenir les vidéos live des caméra actives afin de pouvoir surveiller les portes. <br> Lors du visionnage, l'admin est libre de prendre des photo screenshot ainsi que de courtes videos afin de garder une trace. 
+```
 * ```Tâches techniques et non techniques``` : 
+```
 Installer une base de donner 
 Lier une base de donnée au frontend 
 Récupérer l'adresse d'hébergement du raspberry 
 Récupérer les infos des caméra dans la base de donnée
-* ```Critère d'acceptation``` : En tant qu'Admin, je m'attends à ce que lorsque je me connecte sur mon compte, je tombe directement sur la page contenant le live des caméras. 
+```
+* ```Critère d'acceptation``` : 
+```
+En tant qu'Admin, je m'attends à ce que lorsque je me connecte sur mon compte, je tombe directement sur la page contenant le live des caméras. 
 En tant qu'Admin, je m'attends à ce que lorsque je change de caméra, je change de vue live en fonction de la vue sélectioné
 En tant qu'Admin, je m'attends à ce que lorsque je clique sur le bouton Appareil Photo la photo soit enregistré dans la galerie de l'application. 
 En tant qu'Admin, je m'attends à ce que lorsque je clique sur le bouton Caméra la vidéo soit enregistré dans la galerie de l'application. 
+```
 
 * ```Responsable(s)``` : Cécile Bonnet *(Redactrice)*
 * ```Autre chose?``` :
