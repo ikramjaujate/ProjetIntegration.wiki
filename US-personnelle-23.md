@@ -116,7 +116,8 @@ Et lorsqu'on clique sur le bouton modifier ci-dessus (✏️), il est possible d
 ![grades 3](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquettes/Grades4.png)
 <br><br> ```➝ cette 3e maquette est donc ce qui doit être réalisé pour cette US, les 2 maquettes précédentes devant donc exister préalablement.```
 
-> Il faut essayer de se conformer au mieux à la maquette, mais il est possible de l'adapter dans le cas où certains éléments seraient manquants.
+> Il faut essayer de se conformer au mieux à la maquette, mais il est possible de l'adapter dans le cas où certains éléments seraient manquants. <br>
+> C'est la structure de la maquette qui est à suivre, le code couleur en revanche n'est pas le bon.
 
 
 ## 📤 API
