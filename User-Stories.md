@@ -211,15 +211,21 @@ En tant qu'Admin, je m'attends à ce que lorsque je clique sur le bouton Caméra
 
 26. En tant qu'utilisateur, je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur.  10h
 27. En tant qu’utilisateur, je souhaite pouvoir utiliser l’application sur différentes plateformes afin de pouvoir utiliser l'application partout où je suis. 25h
-28. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi. 4h
+28. En tant qu’utilisateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi.
+> US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personelle-Corentin]]
+
 29. En tant qu’utilisateur, je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel afin de garder une trace de ce qu'il se passe. 10h
 30. En tant qu’utilisateur, je souhaite pouvoir gérer mes données personnelles afin de modifier celles-ci ou non. 5h
 31. En tant qu'utilisateur, je souhaite pouvoir ajouter une caméra à la zone afin d'avoir une zone plus sécurisée. 8h
-32. En tant qu’utilisateur, je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle afin de garder une trace indéfiniment localement. 2h
+32. En tant qu’utilisateur, je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle afin de garder une trace indéfiniment localement. 
+> US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32]]
+
 33. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique afin de garder une trace sur mon compte. 6h
 34. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non. 6h
 35. En tant qu’utilisateur, je souhaite être informé si une caméra repère une personne recherchée afin de pouvoir réagir au potentiel danger. 10h
-36. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas supposée être là. 6h
+36. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas supposée être là.
+> US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36]]
+
 37. En tant qu’utilisateur, je souhaite pouvoir décider de la qualité des vidéos et des photos afin de mieux gérer ma bande passante. 4h
 38. En tant qu’utilisateur, je souhaite que les vidéos contenant un mouvement détecté soient supprimées automatiquement au bout de 7 jours afin d'économiser de l'espace de stockage. 5h
 39. En tant qu’utilisateur, je souhaite pouvoir supprimer les vidéos et photos enregistrées afin d'économiser de l'espace de stockage. 3h
