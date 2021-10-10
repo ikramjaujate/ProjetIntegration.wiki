@@ -12,7 +12,6 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Utilisateurs-cibles"> Utilisateurs cibles </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client"> Réunions client </a>
 
-
 <h1> Backlog </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories"> User Stories </a>
@@ -20,9 +19,8 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23"> US personnelle 23 - *Clémentine* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25"> US personnelle 25 - *Ikram* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personelle-Corentin"> US personnelle 28 - *Corentin* </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36"> US personnelle 36 - *Julie* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32"> US personnelle 32 - *Cécile* </a>
-
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36"> US personnelle 36 - *Julie* </a>
 
 <h1> Intégration </h1>
 
@@ -38,7 +36,6 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-5">Sprint 5</a>
 
 <h1> Technologies </h1>
-
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Choix-des-technologies-int%C3%A9gr%C3%A9es">Choix des technologies intégrées</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-backend">Technologies backend</a>
