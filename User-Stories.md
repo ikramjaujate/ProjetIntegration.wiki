@@ -124,7 +124,6 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
   - implémenter la DB
   - mettre en place une page responsive
   - DB : créer les grades, lier une action à chaque caméra par grade
-  - (système de notification via l'application) --> pas encore ici ?
 ```
 
 * ```Critère d'acceptation``` :
@@ -139,8 +138,6 @@ Cette fonctionnalité doit donc se réaliser via une page web. La page doit perm
   autorisation apparaissent.
   - En tant qu'utilisateur, je m’attends à ce que lorsque je regarde un grade, le nombre de personne ayant ce grade 
   apparaisse.
-  - En tant qu'utilisateur, je m'attends à pouvoir placer une notification sur certaines caméras pour certains 
-  grades
   - En tant qu'utilisateur, je m'attends à voir le nombre de caméra autorisée et refusée par grade
  ```
 
