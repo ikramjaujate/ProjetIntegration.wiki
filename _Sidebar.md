@@ -26,6 +26,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personelle-Corentin"> US personnelle 28 - *Corentin* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32"> US personnelle 32 - *Cécile* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36"> US personnelle 36 - *Julie* </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
 
 <h1> Intégration </h1>
 
@@ -39,6 +40,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-3">Sprint 3</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-4">Sprint 4</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sprint-5">Sprint 5</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Roles">Rôles Product Owner et Scrum Master</a>
 
 <h1> Technologies </h1>
 
@@ -58,6 +60,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Conception-DB"> Conception DB </a>  
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> API </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
 
 <h1> Testing </h1>
 
@@ -90,14 +93,6 @@
 
 <h1> Résumés personnels </h1>
 
-<h1>Organisation - Méthodologie</h1>
+<h1>Autre - à revoir</h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/A-faire">A faire</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Roles">Rôle Product Owner et Scrum Master</a>
-
-
-<h1>Projet</h1>
-
-
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
