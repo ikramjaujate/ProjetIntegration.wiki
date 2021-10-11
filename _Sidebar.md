@@ -1,5 +1,9 @@
 
 <h1> Liens </h1>
+
+* <a href="https://trello.com/b/pb6Ctg5a/projet-dint%C3%A9gration"> Gestionnaire de tâches </a>
+* <a href="https://clockify.me/dashboard"> Gestionnaire de temps </a>
+
 <h1> Projet </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-projet"> Description du projet </a>
@@ -49,6 +53,12 @@
 
 <h1> Architecture et schémas </h1>
 
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Bonnes-pratiques"> Bonnes pratiques </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Structure-Backend"> Structure Backend </a>  
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Conception-DB"> Conception DB </a>  
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> API </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
+
 <h1> Testing </h1>
 
 <h1> Sécurité </h1>
@@ -89,6 +99,5 @@
 <h1>Projet</h1>
 
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
