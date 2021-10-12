@@ -65,7 +65,7 @@
 
 <h1> Testing </h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> Testing </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Testing"> Testing </a>
 
 <h1> Sécurité </h1>
 
