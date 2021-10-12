@@ -65,6 +65,8 @@
 
 <h1> Testing </h1>
 
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> Testing </a>
+
 <h1> Sécurité </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9"> Analyse des aspects de sécurité </a>
@@ -87,6 +89,9 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Bilan-des-points-forts-et-am%C3%A9liorations"> Bilan des points forts et améliorations </a>
 
 <h1> Manuel d'installation </h1>
+
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> Manuel d'installation</a>
+
 <h1> Ressources </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources">Sources</a>
