@@ -90,7 +90,7 @@
 
 <h1> Manuel d'installation </h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> Manuel d'installation</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Manuel-d'installation"> Manuel d'installation</a>
 
 <h1> Ressources </h1>
 
