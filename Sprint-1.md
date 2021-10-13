@@ -47,6 +47,7 @@ Nous n'avons pas pu réaliser un Daily Scrum Meeting quotidien par manque de dis
 
 Cette Alternative à permis au Scrum Master d'avoir une vue d'ensemble des deux groupes séparément ainsi que leur état d'avancement afin de présenter un topo global lors du jeudi avec tout le groupe réuni et de discuter des problèmes si besoin. 
 Le Daily Scrum du dimanche et du mardi prenait en moyenne 12 minutes et celui du jeudi environ 20 minutes.
+En conclusion, le Daily Scrum à démontrer que chacun savait son rôle et son objectif pour la fin du sprint, l'équipe avançait très bien par elle-même et une cohésion d'équipe était bien présente.
 
 
 
