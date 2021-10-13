@@ -21,11 +21,17 @@ Node.js permet un développement multiplateforme qui est axé sur tous les types
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-backend]].</h6>
 
 
-## Base de données : [[?|]]
+## Base de données : [[SQL - PostgreSQL|]]
 
-BDD
+Notre choix au niveau de la base de données s'est porté sur du SQL, car celui-ci semble plus adapté à notre projet.
+D'une première part car, dans une base de données SQL, les données sont structurées et que leurs relations sont fondamentales. Cela va donc être notre cas, étant donné qu'un membre possédera un grade, et que ce grade possèdera des permissions pour chacune des caméras existantes. Nous aurons donc besoin de créer des relations entre ces différentes tables. <br>
+De plus, nos données peuvent tout à fait changer avec le temps, lorsqu'on modifie des utilisateurs, des grades, des caméras, ou encore des informations personnelles, et cela qui est contraire aux bases de données NoSQL, où les données ne sont pas structurées ou changent avec le temps. <br>
+Nous prévoyons également de faire pas mal d'écriture dans la base de données, or le NoSQL est plus adapté pour des applications qui effectue plus de lecture que d'écriture, ce qui n'est donc pas notre cas. <br>
+Et enfin, le SQL permet de faire des recherches complexes sur les tables, ce qui nous aidera certainement durant notre projet.
 
-<h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-base-de-donn%C3%A9es]].</h6>
+A présent que nous partons sur une base de données SQL, il nous faut choisir une base de données. Notre choix s'est porté sur PostgreSQL, tout simplement car il jouit d'une solide réputation en matière de fiabilité, de robustesse des fonctionnalités et de performances.
+
+<h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-base-de-donn%C3%A9es]].</h6>
 
 
 ## Framework CSS : [[Boostrap et autres|]]
