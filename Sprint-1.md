@@ -44,9 +44,12 @@ Nous risquons donc d'avoir plus d'US pour les autres sprints, mais ce premier sp
 
 ## Sprint Retrospective - _Julie Fino_ :
 
+Dans son ensemble, le premier sprint s'est très bien passé, beaucoup de travail a été fourni de la part des différents membres du groupe. La grande majorité des US prévues pour ce sprint ont été réalisées et terminées. Durant ce sprint nous avons réalisé quelques Daily Scrum Meeting qui nous ont permis de voir l'avancement du projet. 
+Nous sommes fières des résultats obtenus après le premier sprint et cela nous motive d'autant plus à nous investir dans ce projet. 
+Nous nous sommes également rendu compte qu'il était mieux de ne pas être trop de personnes à s'investir sur la même US 
 ### Comment le sprint s'est-il déroulé ?
 
-### Qu'est-ce qui s'est bien passé
+### Qu'est-ce qui s'est bien passé ? 
 
 ### Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
 
