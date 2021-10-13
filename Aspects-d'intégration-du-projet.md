@@ -15,4 +15,4 @@ Pour l'application web nous avons décidé d'utiliser React, Bootstrap, Node.js,
 Durant tout le déroulement de ce projet, notre équipe va suivre la méthodologie Scrum. En effet, nous aurons 5 sprints de 2 semaines pour réaliser notre projet. Pour chaque sprint, un nouveau Scrum Master sera choisi. 
 
 ## Electronique
-Pour la réalisation de notre projet, nous utiliserons une caméra qui sera liée à un Raspberri Pi. Ce dernier nous permettra d'activer le déverrouillage/verrouillage de la porte.
+Pour la réalisation de notre projet, nous utiliserons une caméra qui sera liée à un Raspberri Pi. Ce dernier nous permettra d'activer le déverrouillage/verrouillage de la porte. Nous utilisons également la librairie OpenCV qui permet la reconnaissance faciale.
