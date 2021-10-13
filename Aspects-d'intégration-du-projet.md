@@ -16,7 +16,7 @@ Le Raspberry sera connecté sur le réseau local qui communiquera via Internet a
 Concernant la sécurité ;
 * Notre base de données stockera le mot de passe de l'administrateur et de la secrétaire en crypté.
 * Le port ouvert de la base de données ne sera pas le port par défaut afin d'éviter les attaques de masses sans cible spécifique (sur le port 8080).
-* Les informations de connexion à la base de données et de choix de port seront mis dans le fichier de configuration du serveur via des variables qui seront définies dans un fichier .env et qui sera ajouter dans le .gitignore afin de ne pas être publié sur le Github en ligne.
+* Les informations de connexion à la base de données et le choix de port seront mis dans le fichier de configuration du serveur via des variables qui seront définies dans un fichier .env et qui sera ajouter dans le .gitignore afin de ne pas être publié sur le Github en ligne.
 * Le Raspberry se verra implémenter un Pare-Feu afin d'éviter les attaques sur celui-ci.
 * Notre VPS se verra également implémenter un système de sécurité 
 * Les photos stockées des utilisateurs seront cryptées afin que toutes personnes mal intentionnées tombant sur celles-ci ne puissent pas en voir le contenu et le dossier contenant ces photos se verra restreindre par des accès stricts.
