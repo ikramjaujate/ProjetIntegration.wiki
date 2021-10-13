@@ -22,6 +22,8 @@ Concernant la sécurité ;
 * Les photos stockées des utilisateurs seront cryptées afin que toutes personnes mal intentionnées tombant sur celles-ci ne puissent pas en voir le contenu et le dossier contenant ces photos se verra restreindre par des accès stricts.
 * La base de données se verra attribuées un utilisateur admin afin d'en limiter son accès aux personnes qui n'ont pas ce rôle.
 
+Une analyse approfondie de la sécurité est disponible [ici](https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9).
+
 ## Méthodologie 
 
 Durant tout le déroulement de ce projet, notre équipe va suivre la méthodologie Scrum. En effet, nous aurons 5 sprints de 2 semaines pour réaliser notre projet. Pour chaque sprint, un nouveau Scrum Master sera choisi. 
