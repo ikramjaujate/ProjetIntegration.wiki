@@ -6,7 +6,13 @@ Les données des utilisateurs se trouveront dans une base de données sécurisé
  
 Pour l'application web nous avons décidé d'utiliser React, Bootstrap, Node.js, Postgres, ... Les descriptions de nos choix de technologies se situent [ici](https://github.com/ikramjaujate/ProjetIntegration/wiki/Choix-des-technologies-int%C3%A9gr%C3%A9es).
 
-## aspect infrastructure réseaux
-## Une analyse de sécurité et la mise en place de contre-mesures ad-hoc
-## Une méthodologie de validation structurée et un souci qualitatif important (TDD, documentation, code propre, mode d’emploi clair et précis, …)
+## Infrastructure réseaux
+
+## Analyse de sécurité et la mise en place de contre-mesures ad-hoc
+
+## Méthodologie 
+
+Durant tout le déroulement de ce projet, notre équipe va suivre la méthodologie Scrum. En effet, nous aurons 5 sprints de 2 semaines pour réaliser notre projet. Pour chaque sprint, un nouveau Scrum Master sera choisi. 
+
 ## Electronique
+Pour la réalisation de notre projet, nous utiliserons une caméra qui sera liée à un Raspberri Pi. Ce dernier nous permettra d'activer le déverrouillage/verrouillage de la porte.
