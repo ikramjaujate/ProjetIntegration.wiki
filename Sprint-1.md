@@ -32,9 +32,23 @@ Nous risquons donc d'avoir plus d'US pour les autres sprints, mais ce premier sp
 
 ## Daily Scrum Meeting - _Aurélien Brille_ : 
 
-### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors 
+### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le Daily Scrum et en dehors .
 
-### Avez-vous eu l'occasion d'oRganiser parfois des Daily Scrum Mettings ? Alternatives ?
+Nous avons principalement communiqué en ligne. Nous avons utilisé Messenger et Discord pour organiser nos réunions et planifier les deux semaines du sprint a venir. Pour le travail en équipe sur Discord, nous avions un groupe pour le frontend/backend de l'application web (composé de Cécile, Clémentine et Aurélien) et un second groupe pour l'électronique/backend (composé de Corentin, Alexandre, Ikram et Julie). En plus de cette organisation en ligne, nous avions une réunion en présentiel tous ensemble le jeudi matin. Le premier jeudi à servi à déterminer les objectifs du sprint. Le 2e a servi de Daily Scrum et de mise au point pour tout le groupe et le 3e à servi de présentation du sprint.
+À part pour le Daily Scrum, nous n'avions pas de dates fixes quand à nos réunions de travail, nous les organisions en général plusieurs jours à l'avance, en fonction du besoin et des disponibilités surtout.
+
+### Avez-vous eu l'occasion d'Organiser parfois des Daily Scrum Meetings ? Alternatives ?
+
+Nous n'avons pas pu réaliser un Daily Scrum Meeting quotidien par manque de disponibilité de chacun. Le Scrum Master à donc décider de réaliser 3 "Daily" Scrum par semaine ;
+
+1. Le dimanche à 18h en live avec Ikram, Corentin, Alexandre et Aurélien (Scrum Master)
+1. Le mardi après midi en live avec Clémentine, Julie, Cécile et Aurélien (Scrum Master)
+1. Le jeudi matin avec l'ensemble du groupe en présentiel à l'EPHEC
+
+Cette Alternative à permis au Scrum Master d'avoir une vue d'ensemble des deux groupes séparément ainsi que leur état d'avancement afin de présenter un topo global lors du jeudi avec tout le groupe réuni et de discuter des problèmes si besoin. 
+Le Daily Scrum du dimanche et du mardi prenait en moyenne 12 minutes et celui du jeudi environ 20 minutes.
+
+
 
 ## Sprint Review - _Ikram Jaujate_ :
 
