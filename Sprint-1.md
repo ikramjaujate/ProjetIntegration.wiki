@@ -55,7 +55,32 @@ En conclusion, le Daily Scrum à démontrer que chacun savait son rôle et son o
 
 ### Comment s'est passé la démo
 
+La démonstration s'est bien déroulée. Nous avons pu montrer les différents US qui ont été réalisés dans ce premier sprint. 
+La ```reconnaissance facial``` est entièrement fonctionnelle et certaines des pages comme ```Grades```, ```Cameras``` et la ```barre de navigation``` fonctionnent également. Ensuite, quelques questions et conseils des enseignants nous ont permis de fixer certaines priorités et de modifier des éléments du projet qui n'étaient pas clairs ou simplement inutiles.
+
+En plus de cela, nous avons pu montrer au client l'avancement de notre projet.
+
+
 ### Impact sur le projet et avis du client
+Le client est tout à fait satisfait de la démonstration du projet.
+Mais il a également réalisé quelques remarques et conseils dont nous tiendrons compte.
+<br/>
+Les voici :<br/>
+
+
+❓Peut on mettre un delay sur le temps de reconnaissance plutôt que sur la réouverture de la porte ? <br/>
+❓  La porte est elle automatiquement refermée (=> verrouillage de la porte automatique) ou  elle se déverrouille une fois et reste ouverte ? 
+<br/>
+⚠️ !! Attention pas de DB sur le raspberry !! Le déployer sur un vps plutôt !!
+<br/>
+❓ Comment gère-t-on  une société qui est implémentée dans deux endroits différents ? <br/>
+❓ Comment fait on pour que les employées puissent entrer dans les deux sociétés ? <br/>
+❓ Que fait on de la base de donnée ? Où stocke-t-on les images de reconnaissances faciale ?<br/>
+❓ Penser à une solution one drive ?<br/>
+❓ Penser à bien détailler dans le cdc les options possibles du projet dans d’autres domaines. <br/>
+❓Faire une infrastructure réseau avec plusieurs raspberry ? <br/>
+❓ Grades : Ne peut on pas faire un grade par pièce et non pas par rand dans la compagnie ? Ne peut on pas dans les grades par rangs ajouter des pièces manuellement ? 
+<br/>
 
 ## Sprint Retrospective - _Julie Fino_ :
 
