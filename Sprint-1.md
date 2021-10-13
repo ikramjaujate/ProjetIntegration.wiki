@@ -26,7 +26,8 @@ Scrum Master du Sprint : *Aurélien Brille*
 Le but de ce sprint est de lancer la base du projet et d'établir les éléments principaux du produit.<br>
 La reconnaissance faciale va être mise en place, élément central de notre projet.<br>
 La caméra contenant la reconnaissance faciale va être liée au Raspberry, ce qui va permettre de directement travailler sur le Raspberry, dès le début du projet.<br>
-En parallèle, les éléments principaux du site web seront implémentés, comme la page page permettant de créer des membres, ainsi qu'une page grades qui permet de préciser les autorisations d'un utilisateur face à une caméra, et enfin une page permettant de voir les différentes caméras à distance (à ce niveau ce n'est que du frontend, il faudra ensuite lié ce frontend à la caméra et interagir entre les deux).
+En parallèle, les éléments principaux du site web seront implémentés, comme la page page permettant de créer des membres, ainsi qu'une page grades qui permet de préciser les autorisations d'un utilisateur face à une caméra, et enfin une page permettant de voir les différentes caméras à distance (à ce niveau ce n'est que du frontend, il faudra ensuite lié ce frontend à la caméra et interagir entre les deux). <br>
+Nous risquons donc d'avoir plus d'US pour les autres sprints, mais ce premier sprint est capital pour lancer la base du projet, étant donné qu'il va permettre de lancer la plupart de nos piliers dès le début (application web, infrastructure réseau, électronique), et donc de s'occuper de toute la partie installation - formations pratiquement uniquement au début de notre projet, et de pouvoir donc poser nos questions dès le début pour pouvoir rebondir suffisamment tôt en cas de problème.
 
 
 ## Daily Scrum Meeting - _Aurélien Brille_ : 
