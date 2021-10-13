@@ -89,3 +89,14 @@
 * (7) https://hardzone.es/reportajes/comparativas/raspberry-pi-vs-arduino/
 
 </details>
+
+### Sources base de données
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* (1) https://geekflare.com/fr/sql-vs-nosql/
+* (2) https://www.saagie.com/fr/blog/sql-et-nosql-quelle-est-la-difference-et-lequel-choisir/
+* (3) https://www.percona.com/resources/white-papers/why-choose-postgresql
+
+</details>
