@@ -44,10 +44,15 @@ Nous risquons donc d'avoir plus d'US pour les autres sprints, mais ce premier sp
 
 ## Sprint Retrospective - _Julie Fino_ :
 
-Dans son ensemble, le premier sprint s'est très bien passé, beaucoup de travail a été fourni de la part des différents membres du groupe. La grande majorité des US prévues pour ce sprint ont été réalisées et terminées. Durant ce sprint nous avons réalisé quelques Daily Scrum Meeting qui nous ont permis de voir l'avancement du projet. 
+Dans son ensemble, le premier sprint s'est très bien passé, beaucoup de travail a été fourni de la part des différents membres de l'équipe. La grande majorité des US/TT prévues pour ce sprint ont été réalisées et terminées. Durant ce sprint nous avons réalisé quelques Daily Scrum Meeting qui nous ont permis de voir l'avancement du projet. 
+ 
 Nous sommes fières des résultats obtenus après le premier sprint et cela nous motive d'autant plus à nous investir dans ce projet. 
-Nous nous sommes également rendu compte qu'il était mieux de ne pas être trop de personnes à s'investir sur la même US 
-### Comment le sprint s'est-il déroulé ?
+ 
+Nous nous sommes également rendu compte qu'il était mieux de ne pas être trop de personnes à s'investir sur la même US car ????
+ 
+Quant à l'organisation du groupe, nous utilisons les outils tels que Trello, Clockify ainsi que Discord, ces outils nous permettent d'avoir une vision globale sur l'avancement du projet (voir quelles tâches sont en train d'être réalisées, quand programmer des réunions clients, ...). 
+
+### Comment le sprint s'est-il déroulé ? ok
 
 ### Qu'est-ce qui s'est bien passé ? 
 
@@ -55,10 +60,10 @@ Nous nous sommes également rendu compte qu'il était mieux de ne pas être trop
 
 ### Que pensez-vous ...
 
-#### Des résultats obtenus ?
+#### Des résultats obtenus ? ok
 
 #### De l'efficacité de l'équipe ? Des relations dans l'équipe ?
 
-#### De vos méthodes de travail ? Des outils que vous utilisez ?
+#### De vos méthodes de travail ? Des outils que vous utilisez ? ok 
 
 #### De ce que vous pourriez faire pour améliorer votre productivité ?
