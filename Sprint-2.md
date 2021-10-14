@@ -19,6 +19,7 @@
 ```Durée : 2h```
 14. En tant qu’utilisateur, je souhaite être informé lorsque ma caméra s’éteint afin de pouvoir la réactiver. <br>
 ```Durée : 3h```
+15. _None_ <br>
 16. En tant qu'utilisateur, je souhaite voir combien de caméra j'ai afin de pouvoir choisir laquelle utiliser. <br>
 ```Durée : 5h```
 17. En tant qu'utilisateur, je souhaite pouvoir choisir la caméra à voir en live afin de voir ce qu'il se passe devant l'entrée<br>
@@ -27,3 +28,10 @@
 ```Durée : 10h```
 23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin de pouvoir gérer les permissions qu'un grade peut avoir face à chacune des caméras.<br>
 ```Durée : 3h```
+
+## Aspects intéressants du déroulement
+
+Le but de ce sprint est de continuer les éléments principaux du projet comme la reconnaissance et la gestion des permissions<br>
+La création des utilisateurs est une étape indispensable pour la reconnaissance faciale et l'une des premières choses à mettre en place. <br>
+De plus, la gestion des cameras comme par exemple allumer, éteindre et gérer les accès des cameras sont à réaliser pour ce sprint. <br>
+
