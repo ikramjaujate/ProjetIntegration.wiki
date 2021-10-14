@@ -26,4 +26,4 @@
 20. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles.<br>
 ```Durée : 10h```
 23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin de pouvoir gérer les permissions qu'un grade peut avoir face à chacune des caméras.<br>
-```Durée : 5h```
+```Durée : 3h```
