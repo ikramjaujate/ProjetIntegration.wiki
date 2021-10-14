@@ -88,22 +88,10 @@ Dans son ensemble, le premier sprint s'est très bien passé, beaucoup de travai
  
 Nous sommes fières des résultats obtenus après le premier sprint et cela nous motive d'autant plus à nous investir dans ce projet. 
  
-Nous nous sommes également rendu compte qu'il était mieux de ne pas être trop de personnes à s'investir sur la même US car ????
+Nous nous sommes également rendu compte qu'il était mieux de ne pas être trop de personnes à s'investir sur la même US.
  
 Quant à l'organisation du groupe, nous utilisons les outils tels que Trello, Clockify ainsi que Discord, ces outils nous permettent d'avoir une vision globale sur l'avancement du projet (voir quelles tâches sont en train d'être réalisées, quand programmer des réunions clients, ...). 
 
-### Comment le sprint s'est-il déroulé ? ok
+Dans la globale, l'équipe est satisfaite du mode de travail utilisé, le projet avance très bien, l'entente du groupe est au beau fixe, tout se passe bien, nous n'avons pour l'instant, pas l'intention de changer notre mode de fonctionnement.
 
-### Qu'est-ce qui s'est bien passé ? 
-
-### Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
-
-### Que pensez-vous ...
-
-#### Des résultats obtenus ? ok
-
-#### De l'efficacité de l'équipe ? Des relations dans l'équipe ?
-
-#### De vos méthodes de travail ? Des outils que vous utilisez ? ok 
-
-#### De ce que vous pourriez faire pour améliorer votre productivité ?
+Avoir plus de Daily Scrum Meetings serait un plus, cependant, dans une équipe de 7 personnes, il est difficile de trouver un moment où tout le monde est présent. 
