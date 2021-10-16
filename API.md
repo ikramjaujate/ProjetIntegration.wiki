@@ -11,38 +11,45 @@ Différentes API à implémenter :
         <th>Output</th>
     </tr>
     <tr>
-        <th>Récupère les informations des différents grades existants</th>
-        <th>GET</th>
-        <th>/grades</th>
-        <th></th>
-        <th>nom, couleur associée, nombre de caméras autorisées et refusées</th>
+        <td>Récupère les informations des différents grades existants</td>
+        <td>GET</td>
+        <td>/grades</td>
+        <td></td>
+        <td>idGrade, nameGrade, color, allowedCamera, refusedCamera</td>
     </tr>
     <tr>
-        <th>Récupère le nombre de membres appartenant à un certain grade</th>
-        <th>GET</th>
-        <th>/grades/members</th>
-        <th></th>
-        <th>nombre membres</th>
+        <td>Récupère le nombre de membres appartenant à un certain grade</td>
+        <td>GET</td>
+        <td>/grades/members</td>
+        <td></th>
+        <td>idGrade, members</td>
     </tr>
     <tr>
-        <th>Récupère les actions de chacune des caméras pour un grade donné</th>
-        <th>GET</th>
-        <th>/grades/:idGrade/cameras</th>
-        <th></th>
-        <th>idAccess, idProfile, CA.name, allowed, notification</th>
+        <td>Récupère les actions de chacune des caméras pour un grade donné</td>
+        <td>GET</td>
+        <td>/grades/:idGrade/cameras</td>
+        <td>idGrade</td>
+        <td>idAccess, idProfile, nameCamera, allowed, notification</td>
     </tr>
     <tr>
-        <th>Crée un nouveau grade</th>
-        <th>PUT</th>
-        <th>/grades</th>
-        <th></th>
-        <th></th>
+        <td>Crée un nouveau grade</td>
+        <td>PUT</td>
+        <td>/grades</td>
+        <td>nameGrade, idColor</td>
+        <td></td>
     </tr>
     <tr>
-        <th>Récupère les différentes couleurs existantes pour la création/modification de grade</th>
-        <th>GET</th>
-        <th>/grades/colors</th>
-        <th></th>
-        <th>idcolor, codecolor</th>
+        <td>Récupère les différentes couleurs existantes pour la création/modification de grade</td>
+        <td>GET</td>
+        <td>/grades/colors</td>
+        <td></td>
+        <td>idColor, codeColor</td>
+    </tr>
+    <tr>
+        <td>Modifie les actions et notifications des caméras pour un grade donné</td>
+        <td>POST</td>
+        <td>/grades/:idGrade/acces</td>
+        <td>idGrade, actions, notifications</td>
+        <td></td>
     </tr>
 </table>
