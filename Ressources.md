@@ -4,3 +4,4 @@
 * https://therichpost.com/reactjs-bootstrap-5-popover-working-demo/ ➝ PopOver Bootstrap in React js
 * https://fkhadra.github.io/react-toastify/introduction/ ➝ React Toastify
 * https://expressjs.com/en/guide/error-handling.html ➝ try catch Express Node js
+* https://www.youtube.com/watch?v=qX6FFDENac0 ➝ Color picker dans React
