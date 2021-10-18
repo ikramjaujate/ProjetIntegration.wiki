@@ -24,7 +24,7 @@
 ```Durée : 5h```
 17. En tant qu'utilisateur, je souhaite pouvoir choisir la caméra à voir en live afin de voir ce qu'il se passe devant l'entrée<br>
 ```Durée : 2h```
-19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle afin de reconnaitre les éventuelles personnes qui souhaiteraient rentrer
+19. 19. En tant qu’utilisateur, je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle afin de reconnaitre les éventuelles personnes qui souhaiteraient rentrer
 ```Durée : 5h```
 20. En tant qu’utilisateur, je souhaite pouvoir m’identifier afin d’accéder à mes données personnelles.<br>
 ```Durée : 10h```
