@@ -14,8 +14,8 @@ React est connu pour son efficacité dans le développement d'applications web, 
 1. Le DOM virtuel améliore et l'expérience de l'utilisateur et le travail du développeur (aide à mettre à jour les changements de l'utilisateur sans l'interférence des autres parties en appliquant des composants isolés)
 2. React optimise la vitesse de chargement des pages ainsi que l'efficacité des applications monopages
 3. Les composants React disposent d'une large gamme de logiques et de contrôles qui peuvent être réutilisés, ce qui permet de développer les applications à un rythme rapide.
-4. Possède un frameworkn, React Native, qui aide à développer des applications mobiles
-5. Stabilité du code assurée par un flux de données unidirectionnel (=les données parentales ne peuvent pas être affectées par des changements dans les éléments enfants)  cela permet du coup un débogage plus rapide
+4. Possède un framework, React Native, qui aide à développer des applications mobiles
+5. Stabilité du code assurée par un flux de données unidirectionnel (=les données parentales ne peuvent pas être affectées par des changements dans les éléments enfants), cela permet du coup un débogage plus rapide
 6. Facilite la génération simple et rapide d'applications web dynamiques car nécessite moins de codage 
 7. Langage facile à intégrer
  
