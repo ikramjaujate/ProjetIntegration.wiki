@@ -1,4 +1,3 @@
-A CORRIGER ET DETAILLER
 
 D'une part on retrouve node.js qui gère l'aspect backend du site web, et qui contient donc les api. Il est constitué de différents fichiers de configurations.
 
@@ -12,8 +11,8 @@ D'autre part, nous utilisons flask, qui permet de s'occuper de la partie python 
 	    | _ Backend/
 
 	        | _ server.js
-                | _ package.json
-                | _ package-lock.json
+            | _ package.json
+            | _ package-lock.json
 
 	    | _ Reconaissance/
                 | _ app.py
