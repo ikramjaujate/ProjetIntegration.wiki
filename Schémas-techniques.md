@@ -13,3 +13,6 @@ Un Rasberry Pi comporte déjà de nombreux modules préinstallés. Comme le réc
 ![Network Schema](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Maquette_reseau_projet.png)
 
 Structure provisoire du réseau et du fonctionnement de la caméra de surveillance.
+
+# Schéma électronique du projet : 
+![Elec Schema](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/schema_elec.png)
