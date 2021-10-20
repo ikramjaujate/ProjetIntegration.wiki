@@ -2,10 +2,12 @@
 
 ## Frontend : [[React|]]
 
-Pour la technologie frontend, nous avons décidé d'utiliser le framework React qui est donc une bibliothèque JavaScript open-source, basée sur des composants, utilisée pour créer des interfaces ou des composants d'interface utilisateur rapides et interactifs pour les utilisateurs d'applications web et mobiles.
+Pour la technologie frontend, nous avons décidé d'utiliser React qui est donc une bibliothèque JavaScript open-source, basée sur des composants, utilisée pour créer des interfaces ou des composants d'interface utilisateur rapides et interactifs pour les utilisateurs d'applications web et mobiles.
 
-React va permettre nous permettre de faire des tâches plus facilement grâce au DOM virtuel et qui sont plus optimisées qu’avec le DOM classique. Cela va permettre des performances accrues de l'application. De plus, React possède également React Native, qui va permettre de développer des pages ultra-responsive, ce qui est dans nos objectifs étant donné que nous souhaitons pouvoir utiliser l'application sur différentes plateformes. <br>
-React a également une approche par composant, c'est à dire qu'il est possible de développer chaque partie du site indépendamment, donc si le projet nécessite de nouvelles pages, cela n'impactera pas les autres parties du site, et nous permet donc d'évoluer sans soucis.
+React va nous permettre de faire des tâches plus facilement grâce au DOM virtuel et qui sont plus optimisées qu’avec le DOM classique. Cela va permettre d'améliorer la performance de l'application, étant donné qu'un DOM virtuel est mis à jour plus rapidement qu'un DOM réel. <br>
+De plus, React a été créé dans l'objectif de créer des composants pour les applications web. Notre objectif étant de déployer notre produit en tant qu'application web, React semble donc se prêter aux conditions. <br>
+React utilise un flux de données unidirectionnel (=les données parentales ne peuvent pas être affectées par des changements dans les éléments enfants), ce qui permet du coup un débogage plus rapide, puisque on identifie plus rapidement l'emplacement exact de l'erreur. <br>
+Et pour finir, la plupart du groupe connait déjà le framework React, ce qui nous permet donc de partir sur un terrain connu.
 
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frontend]].</h6>
 
@@ -15,7 +17,6 @@ React a également une approche par composant, c'est à dire qu'il est possible 
 Au niveau du backend, nous allons utiliser Node.js. Node.js, est un environnement d'exécution pour la couche serveur (côté serveur) basé sur JavaScript. Il est open source et multiplateforme permettant de créer des applications rapides et évolutives côté serveur et réseau. Il fonctionne avec le moteur d'exécution JavaScript V8 et utilise une architecture d'E/S non bloquante et pilotée par les événements, ce qui le rend efficace et adapté aux applications en temps réel.
 
 Node.js est idéal pour gérer les applications à fort trafic d'utilisateurs et d'événements, ce qui correspond donc à notre projet étant donné que l'application prévoit d'avoir pas mal de trafic. <br>
-De plus, permettre aux développeurs d'écrire en JavaScript à la fois du côté serveur et du côté client (nous prévoyons d'utiliser React) accélère le transfert de données entre ces points et réduit donc les temps de travail, ce qui est donc très pratique pour les applications en temps réel. <br>
 Node.js permet un développement multiplateforme qui est axé sur tous les types d'appareils et de plateformes d'OS (iOS, Android, desktop et web). Le code est réutilisable et entièrement compatible avec tous les principaux systèmes d'exploitation, notamment Linux, Windows, ainsi que macOS, ce qui va nous permettre de rendre notre Web Application accessible depuis toutes les plateformes.
 
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-backend]].</h6>
@@ -54,7 +55,8 @@ Nginx est un serveur web opensource robuste et performant qui fait également of
 
 Dans un premier temps, étant donné que notre projet risque de générer beaucoup de trafic sur l'application, Nginx semble tout à fait correspondre à ce que nous cherchons. <br>
 De plus, il assure évidement SSL/TLS ainsi que l'authentification HTTPS, ce qui va nous être indispensable afin de protéger toutes les données qui voyageront. <br>
-Nginx permet une faible utilisation des ressources, étant donné qu'il peut gérer jusqu'à 500 000 demandes par seconde avec une faible utilisation du processeur. Cela est tout à fait bénéfique pour nous étant donné que le flux vidéo retransmis en live que nous prévoyons de mettre en place risque de demander beaucoup de ressources.
+Nginx permet une faible utilisation des ressources, étant donné qu'il peut gérer jusqu'à 500 000 demandes par seconde avec une faible utilisation du processeur. Cela est tout à fait bénéfique pour nous étant donné que le flux vidéo retransmis en live que nous prévoyons de mettre en place risque de demander des ressources. <br>
+Et pour finir, Nginx est open-source, avantage non-négligeable au vu de nos moyens actuels.
 
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs-web]].</h6>
 
