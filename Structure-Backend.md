@@ -19,3 +19,16 @@ D'autre part, nous utilisons flask, qui permet de s'occuper de la partie python 
                 | _ images
                      | _ personne1.jpg
                      | _ personne2.jpg
+	    | _ frontend/
+                | _ public/
+                     | _ index.html
+
+                | _ src/
+                     | _ component/
+                          | _ camera.js
+                          | _ navbar.js
+                     | _ css/
+                          | _ App.css
+                     | _ App.js
+                     | _ grades.js
+                     | _ index.js
