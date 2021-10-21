@@ -62,6 +62,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> API </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Schéma-réseau"> Schéma Réseau </a>
 
 <h1> Testing </h1>
 
