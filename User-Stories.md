@@ -467,3 +467,4 @@ Il doit être possible d'allumer sa caméra à distance en appuyant sur un bouto
 41. En tant qu'utilisateur, je souhaite pouvoir supprimer une caméra à la zone afin de . 2h
 42. En tant qu’utilisateur, je souhaite pouvoir déclencher une alarme si je vois une personne mal intentionnée afin de la dissuader de forcer la porte. 5h
 43. En tant qu’utilisateur, je souhaite que la porte s’ouvre et se ferme automatiquement afin d'empêcher d'autres personnes de rentrer/sortir de l'établissement. 10h
+44. En tant qu'utilisateur, je souhaite que la porte ne se referme pas sur moi lorsque je la traverse, afin de ne pas me blesser. 5h
