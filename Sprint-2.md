@@ -31,9 +31,38 @@
 23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin de pouvoir gérer les permissions qu'un grade peut avoir face à chacune des caméras.<br>
 ```Durée : 3h```
 
-## Aspects intéressants du déroulement
+### Aspects intéressants du déroulement
 
-Le but de ce sprint est de continuer les éléments principaux du projet comme la reconnaissance et la gestion des permissions<br>
+Le but de ce sprint est de continuer les éléments principaux du projet comme la reconnaissance et la gestion des permissions.<br>
 La création des utilisateurs est une étape indispensable pour la reconnaissance faciale et l'une des premières choses à mettre en place. <br>
 De plus, la gestion des cameras comme par exemple allumer, éteindre et gérer les accès des cameras sont à réaliser pour ce sprint. <br>
 
+## Daily Scrum - *Julie Fino* : 
+
+## Sprint Review - *Aurélien Brille* :
+
+
+## Sprint Rétrospective - *Clémentine Sacré* : 
+
+### Ce qui a bien/mal fonctionné durant le Sprint
+
+🟢 La ```COMMUNICATION``` est très bonne au sein de notre groupe, nous mettons souvent en commun nos idées et nos questions ; nous nous entendons très bien, ce qui fait que nous sommes amenés à discuter très souvent, et que nous n'hésitons par à partager nos incertitudes. La plupart des US sont réalisées à plusieurs, et souvent à chaque fois avec des personnes différentes, ce qui permet à chacun de toucher un peu à tout et de se mettre au courant sur la plupart du projet.
+
+🟢 Le ```NOMBRE DE PERSONNES TRAVAILLANT SUR UNE US``` est très bien, il varie entre 1 et 3, nous essayons d'éviter de faire plus sauf cas contraire, et cette organisation nous va très bien.
+
+🔴 Un point qui s'est moins bien passé, c'est la ```VERIFICATION DES BRANCHES SUR GITHUB```. Nous essayons de mettre en place le review des différentes branches, mais c'est encore nouveau pour nous, pour l'instant nous avons encore le réflexe de merge sans forcément attendre le retour de quelqu'un. Etant donné que nous travaillons généralement à plusieurs sur une US, nous sommes déjà plusieurs à passer sur le code inconsciemment, ce qui nous tente à ne pas faire vérifier le code.
+
+🔴 De plus, nous avons fait des ```MERGES LA VEILLE DU SPRINT REVIEW```, ce qui est une très mauvaise idée, car nous avons dû régler des problèmes de dernière minute. Ce n'était pas catastrophique non plus, mais suffisant pour nous motiver à revoir cette partie.
+
+
+### Idées d’amélioration
+
+Notre groupe ayant déjà trouvé une bonne méthode de travail, nous n'avons par énormément de points à améliorer ;
+
+Afin d'essayer de régler le problème de review, nous avons décidé de choisir le ```VERIFICATEUR DE CHAQUE US DES LE DEBUT DU SPRINT```, ce qui permettra au groupe qui implémente l'US de prévenir le vérificateur lorsque la branche est prête à être mergée, et de lui laisser quelques heures afin de review la branche, avant de finalement merge. 
+
+Pour éviter le second problème de merge trop tard, nous nous sommes mis l'objectif d'```APPLIQUER LES MERGES AU MAXIMUM LE MARDI SOIR``` avant le Sprint Review du jeudi. Cela permettra d'avoir le temps de régler les soucis dû au merge, et de laisser chaque membre du site repasser sur son code afin de vérifier que tout agit toujours comme attendu.
+
+Comme cité ci-dessus, la plupart de nos US sont réalisées à plusieurs, or une seule personne commit les changements appliqués. Pour régler ce soucis, nous avons décidé de mettre en place un élément conseillé par Monsieur Castiaux, et c'est le fait de noter ```"Co-Authored-By" DANS LE BODY DU COMMIT```, suivi du nom et de l'adresse du co-responsable de l'US. Cela permet de voir de manière plus précise tous les participants aux différents commits.
+
+Un point qui pourrait également être amélioré est la présence de ```DAILY SCRUM MEETING```, qui est dure à maintenir étant donné que c'est compliqué de trouver des heures où nous sommes tous les 7 présents, et de plus le concept de Daily Scrum est quelque peu obsolète dans notre cas, étant donné que nous ne travaillons pas ce cours tous les jours, et que nous n'avons donc rien à montrer forcément.
