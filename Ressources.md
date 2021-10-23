@@ -28,3 +28,7 @@
 * https://www.w3schools.com/cssref/css_selectors.asp ➝ CSS selecteurs
 * https://stackoverflow.com/questions/38093760/how-to-access-a-dom-element-in-react-what-is-the-equilvalent-of-document-getele ➝ Accéder au DOM de React
 * https://stackoverflow.com/questions/4678862/joining-results-from-two-separate-databases ➝ Pointer vers une autre DB
+* https://stackoverflow.com/questions/52019021/how-to-import-and-export-files-in-nodejs ➝ Importer fichier contenant API dans node.js
+* https://docs.docker.com/compose/env-file/ ➝ Variable environnement .env
+* https://www.atlassian.com/es/git/tutorials/saving-changes/git-commit ➝ Git commit structure
+* https://gitlab.com/gitlab-org/gitlab-foss/-/issues/31640 ➝ Co-Authored git
