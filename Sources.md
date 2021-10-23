@@ -1,4 +1,4 @@
-## Sources technologies
+## ```Sources technologies```
 
 ### Sources frontend
 
@@ -101,3 +101,19 @@
 * (3) https://www.percona.com/resources/white-papers/why-choose-postgresql
 
 </details>
+
+## ```Sources GDPR```
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* https://thenextweb.com/news/heres-how-face-recognition-tech-can-be-gdpr-compliant
+* https://www.d-id.com/the-eu-general-data-protection-regulation-gdpr-and-facial-recognition/
+* https://protecture.org.uk/facial-recognition-gdpr/
+* https://www.europeanbusinessreview.com/facial-recognition-and-gdpr-how-to-stay-compliant/
+* https://ipvm.com/reports/gdpr-guide
+* https://www.axis.com/blog/secure-insights/video-surveillance-gdpr-guest/
+* https://docs.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/gdpr-compliance?view=o365-worldwide
+
+</details>
+
