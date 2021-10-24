@@ -67,7 +67,7 @@ Afin d'avoir plus facile, je souhaite également que celui-ci puisse fonctionner
 * 👥 ```Responsables``` : Analyse *Corentin* - Principal *Corentin* - Vérificateur *Julie*
 <hr></details>
 
-### 3. Reconnaissance immédiate via la caméra
+### 3. Reconnaissance faciale via la caméra
 > En tant qu’utilisateur, <br>
 je veux que la caméra me reconnaisse instantanément <br>
 > afin de déverrouiller la porte.
@@ -100,7 +100,7 @@ L'utilisateur pourra être reconnu instantanément grâce à la caméra située 
 * 👥 ```Responsables``` : Analyse *Ikram, Corentin, Alexandre, Julie* - Principal *Ikram, Corentin, Alexandre, Julie* - Vérificateur *Clémentine*
 <hr></details>
 
-### 4. Création d'utilisateur via la caméra
+### 4. Création de membres
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir ajouter/créer des utilisateurs via une caméra <br>
 > afin de leur permettre de déverrouiller la porte.
@@ -223,7 +223,7 @@ Lors du visionnage, l'admin est libre de prendre des photos screenshot ainsi que
 * 👥 ```Responsables``` : Analyste *Cécile* - Principal *Cécile* - Vérificateur *Julie*
 <hr></details>
 
-### 7. Déverrouiller la serrure avec le bon grade
+### 7. Déverrouillage serrure selon le grade
 > En tant qu’utilisateur, <br>
 je souhaite que la serrure se déverrouille automatiquement si j’ai le bon grade <br>
 > afin d'accéder à l'établissement.
@@ -262,7 +262,7 @@ remise à 0 du bras du servomoteur.
 * 👥 ```Responsables``` : Analyste *Ikram, Corentin, Cécile* - Principal *Ikram, Corentin, Cécile* - Vérificateur *Clémentine*
 <hr></details>
 
-### 8. Voir la caméra à distance
+### 8. Visionnage de la caméra à distance
 > En tant qu’utilisateur, <br>
 je souhaite voir ma caméra à distance <br>
 > afin de voir ce qu'il se passe devant la porte.
@@ -293,7 +293,7 @@ visualiser en temps réel ce qu'il se passe devant la caméra.
 * 👥 ```Responsables``` : Analyste *Ikram, Corentin, Cécile* - Principal *Ikram, Corentin, Cécile* - Vérificateur */*
 <hr></details>
 
-### 9. Capturer une photo de la caméra
+### 9. Capture photo de la caméra
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir capturer en photo ma caméra à l’état actuel <br>
 > afin de garder une trace.
@@ -322,21 +322,21 @@ je souhaite pouvoir capturer en photo ma caméra à l’état actuel <br>
 * 👥 ```Responsables``` : Analyste */* - Principal *Ikram, Corentin* - Vérificateur *Alexandre*
 <hr></details>
 
-### 10. Recevoir des photos de personnes devant la caméra
+### 10. Réception images des personnes devant la caméra
 > En tant qu’utilisateur, <br>
 je souhaite recevoir des photos des personnes se trouvant devant la caméra <br>
 > afin de savoir qui essaye de rentrer dans l'établissement. 4h30
 
 <br>```AFAIRE```
 
-### 11. Connaitre l'état de la caméra
+### 11. Connaissance état caméra
 > En tant qu’utilisateur, <br>
 je souhaite connaître rapidement l’état de ma caméra à distance <br>
 > afin de savoir si elle est fonctionnelle. 3h
 
 <br>```AFAIRE```
 
-### 12. Eteindre la caméra à distance
+### 12. Extinction caméra à distance
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir éteindre ma caméra à distance <br>
 > afin d'économiser de l'énergie.
@@ -370,7 +370,7 @@ Il doit être possible d'éteindre sa caméra à distance en appuyant sur un bou
 * 👥 ```Responsables``` : Analyste *Ikram, Clémentine* - Principal *Ikram, Clémentine, Corentin* - Vérificateur */*
 <hr></details>
 
-### 13. Allumer la caméra à distance
+### 13. Activation caméra à distance
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir allumer ma caméra à distance <br>
 > afin de permettre aux utilisateurs acceptés de rentrer dans l'établissement.
@@ -404,7 +404,7 @@ Il doit être possible d'allumer sa caméra à distance en appuyant sur un bouto
 * 👥 ```Responsables``` : Analyste *Ikram, Clémentine* - Principal *Ikram, Clémentine, Corentin* - Vérificateur */*
 <hr></details>
 
-### 14. Etre informer lorsque la caméra s'éteint
+### 14. Notification lorsque la caméra s'éteint
 > En tant qu’utilisateur, <br>
 je souhaite être informé lorsque ma caméra s’éteint <br>
 > afin de pouvoir la réactiver. 3h
@@ -416,7 +416,7 @@ je souhaite être informé lorsque ma caméra s’éteint <br>
 > je souhaite que l’accès physique à la caméra soit sécurisé <br>
 > afin d’empêcher tout le monde d’y avoir accès. 3h
 
-### 16. Visualiser nombre caméra
+### 16. Visualisation du nombre caméra
 > En tant qu'utilisateur, <br>
 je souhaite voir combien de caméra j'ai <br>
 > afin de pouvoir choisir laquelle utiliser.
@@ -445,7 +445,7 @@ je souhaite voir combien de caméra j'ai <br>
 * 👥 ```Responsables``` : Analyste */* - Principal *Aurélien, Cécile* - Vérificateur *Corentin*
 <hr></details>
 
-### 17. Choisir caméra à voir en live
+### 17. Choix caméra à voir en live
 > En tant qu'utilisateur, <br>
 je souhaite pouvoir choisir la caméra à voir en live <br>
 > afin de voir ce qu'il se passe devant l'entrée. 2h
@@ -457,12 +457,12 @@ je souhaite pouvoir choisir la caméra à voir en live <br>
 je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment <br>
 > afin que je puisse identifier chaque personne qui passe. 30h
 
-### 19. Caméra allumée lors de mouvement
+### 19. Activation caméra lors de mouvement
 > En tant qu’utilisateur, <br>
 je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle <br> 
 > afin de pouvoir reconnaître les éventuelles personnes qui souhaiteraient rentrer.
 
-<br> &ensp; <u>US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-19]].</u>
+&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-19]].
 
 ### 20. Identification compte personnel
 > En tant qu’utilisateur, <br>
@@ -490,14 +490,14 @@ je souhaite avoir un indicateur représentant la connexion de ma caméra <br>
 je souhaite pouvoir assigner l'action des caméras pour chaque grade <br>
 > afin de pouvoir gérer les permissions qu'un grade peut avoir face à chacune des caméras.
 
-<br> &ensp; <u>US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23]].</u>
+&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23]].
 
 ### 24. Création membres
 > En tant qu'utilisateur, <br>
 je souhaite pouvoir créer des utilisateurs <br>
 > afin qu'ils puissent avoir accès ou non à l'établissement.
 
-<br> &ensp; <u>US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-24]].</u>
+&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-24]].
 
 ### 25. Assignation grade aux membres
 > En tant qu'utilisateur, <br>
@@ -511,7 +511,7 @@ je souhaite pouvoir assigner un rôle à un utilisateur <br>
 je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur<br>
 > afin de ?.
 
-<br> &ensp; <u>US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25]].</u>
+&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25]].
 
 ### 27. Application multiplateformes 
 > En tant qu’utilisateur, <br>
@@ -525,9 +525,9 @@ je souhaite pouvoir utiliser l’application sur différentes plateformes <br>
 je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat <br>
 > afin d'être alerté si quelqu'un tente de rentrer chez moi.
 
-<br> &ensp; <u>US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personelle-Corentin]].</u>
+&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personelle-Corentin]].
 
-### 29. Enregistrement vidéo
+### 29. Enregistrement manuel de vidéo
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel <br>
 > afin de garder une trace de ce qu'il se passe.
@@ -568,12 +568,12 @@ je souhaite pouvoir gérer mes données personnelles <br>
 je souhaite pouvoir ajouter une caméra à la zone <br>
 > afin d'avoir une zone plus sécurisée. 8h
 
-### 32. 
+### 32. Téléchargement vidéos et photos
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle <br>
 > afin de garder une trace indéfiniment localement. 
 
-<br> &ensp; <u>US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32]].</u>
+&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32]].
 
 ### 33. Dossier vidéos enregistrées automatiquement
 > En tant qu’utilisateur, <br>
@@ -587,7 +587,7 @@ je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvem
 je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié <br>
 > afin de choisir si je garde celles-ci ou non. 6h
 
-### 35. Détection personne recherchée
+### 35. Notification personne recherchée
 > En tant qu’utilisateur, <br>
 je souhaite être informé si une caméra repère une personne recherchée <br>
 > afin de pouvoir réagir au potentiel danger. 10h
@@ -597,9 +597,9 @@ je souhaite être informé si une caméra repère une personne recherchée <br>
 je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra <br>
 > afin de savoir que cette personne n'est pas supposée être là.
 
-<br> &ensp; <u>US personnelle détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36]].</u>
+&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36]].
 
-### 37. Qualité vidéo et photo
+### 37. Choix qualité vidéo et photo
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir décider de la qualité des vidéos et des photos <br>
 > afin de mieux gérer ma bande passante. 4h
@@ -634,7 +634,7 @@ je souhaite pouvoir déclencher une alarme si je vois une personne mal intention
 je souhaite que la porte s’ouvre et se ferme automatiquement <br>
 > afin d'empêcher d'autres personnes de rentrer/sortir de l'établissement. 10h
 
-### 44. Sécurité physique membres
+### 44. Sécurité physique des membres
 > En tant qu'utilisateur, <br>
 je souhaite que la porte ne se referme pas sur moi lorsque je la traverse, <br>
 > afin de ne pas me blesser. 5h
