@@ -38,11 +38,12 @@ Le client nous a fait plusieurs remarques concernant le projet :
 * On retrouve 2 styles différents de bordures sur la page d'accueil, cela n'est pas très esthétique.
 * Il est mieux d'éviter de cliquer sur la page d’accueil pour les états, les voir directement .
 * Afficher dans quelle onglet dans la barre de navigation on se trouve.
-* Pouvoir rechercher une camera lorsqu’on veut modifier son état dans les grades. * * * Pouvoir trier l’ordre des caméras lorsqu’on veut les modifier (selon leur nom, leur état, leur notification, intéressant de proposer le tri lorsqu’on propose des listes). 
+* Pouvoir rechercher une camera lorsqu’on veut modifier son état dans les grades.
+* Pouvoir trier l’ordre des caméras lorsqu’on veut les modifier (selon leur nom, leur état, leur notification, intéressant de proposer le tri lorsqu’on propose des listes). 
 * Tout activer et désactiver lors de la modification des grades.
-* Standardiser les images pour chacune des images (le format, compresser) pour que chacune des caméras puisse les lire (+ Green IT pour la compression).
-* Conseil : exporter les images depuis un serveur (AmazonS3) c’est plus propre que les images en local (on peut partir là dessus au début, mais faudra peut être modifier). 
+* _Conseil_ : standardiser les images pour chacune des images (le format, compresser) pour que chacune des caméras puisse les lire (+ Green IT pour la compression).
+* _Conseil_ : exporter les images depuis un serveur (AmazonS3) c’est plus propre que les images en local (on peut partir là dessus au début, mais faudra peut être modifier). 
 * Revoir le système de reconnaissance qui charge TOUTES les photos dès le début, ça risque de prendre bcp de ressources.
-* Conseil : lancer le déploiement le plus rapidement possible (avoir le temps de gérer le backend-frontend parce que ça va être être différent depuis un VPS).
-* Conseil : faire du lintage (linter) et automatiser ce linter, histoire qu’il corrige tout lui même automatiquement des qu’on push dans GitHub et qui permettent de faire un rapport sur ce qu’il s’est passé au niveau du code.
-* Conseil : ne pas push les données privés (.env) et ne pas partager les mots de passe.
+* _Conseil_ : lancer le déploiement le plus rapidement possible (avoir le temps de gérer le backend-frontend parce que ça va être être différent depuis un VPS).
+* _Conseil_ : faire du lintage (linter) et automatiser ce linter, histoire qu’il corrige tout lui même automatiquement des qu’on push dans GitHub et qui permettent de faire un rapport sur ce qu’il s’est passé au niveau du code.
+* _Conseil_ : ne pas push les données privés (.env) et ne pas partager les mots de passe.
