@@ -325,9 +325,33 @@ je souhaite pouvoir capturer en photo ma caméra à l’état actuel <br>
 ### 10. Réception images des personnes devant la caméra
 > En tant qu’utilisateur, <br>
 je souhaite recevoir des photos des personnes se trouvant devant la caméra <br>
-> afin de savoir qui essaye de rentrer dans l'établissement. 4h30
+> afin de savoir qui essaye de rentrer dans l'établissement.
 
-<br>```AFAIRE```
+<details><summary>Détails de la user story</summary><hr>
+ 
+* ⏰ ```Durée estimée``` : 4h30
+* 📃 ```Description``` :  
+
+```
+Système permettant de recevoir des photos des personnes qui se trouvent devant la caméra, de 
+manière automatique.
+```
+
+* 📌 ```Tâches techniques et non techniques``` : 
+
+```
+  - Prendre une photo de la caméra
+```
+
+* 🔓 ```Critères d'acceptation``` :
+
+```
+  - En tant qu'utilisateur, je m’attends à ce que lorsque une personne passe devant la caméra, 
+   je reçoive une photo de cette personne.
+```
+
+* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Ikram, Clémentine* - Vérificateur */*
+<hr></details>
 
 ### 11. Connaissance état caméra
 > En tant qu’utilisateur, <br>
@@ -347,7 +371,8 @@ je souhaite pouvoir éteindre ma caméra à distance <br>
 * 📃 ```Description``` : 
 
 ```
-Il doit être possible d'éteindre sa caméra à distance en appuyant sur un bouton. Cela signifie qu'il ne doit plus être possible de visionner la vidéo en live d'une camera depuis le site web.
+Il doit être possible d'éteindre sa caméra à distance en appuyant sur un bouton. Cela signifie 
+qu'il ne doit plus être possible de visionner la vidéo en live d'une camera depuis le site web.
 ```
 
 * 📌 ```Tâches techniques et non techniques``` : 
@@ -474,16 +499,86 @@ je souhaite pouvoir m’identifier <br>
 ### 21. Indicateur reconnaissance faciale
 > En tant qu’utilisateur, <br>
 je souhaite avoir un indicateur après ma reconnaissance faciale <br>
-> afin de savoir si l’opération est un succès ou non. 2h
+> afin de savoir si l’opération est un succès ou non.
 
-<br>```AFAIRE```
+<details><summary>Détails de la user story</summary><hr>
+
+* ⏰ ```Durée estimée``` : 2h
+* 📃 ```Description``` : 
+
+```
+Système permettant d'avoir un retour concernant la reconnaissance faciale, afin de savoir si 
+celle-ci a échoué, si celle-ci a réussi et si je suis autorisé ou non à passer dans le cas où la 
+reconnaissance réussi.
+Il existe donc 3 résultat possible.
+Ce retour se fera, pour l'instant, par des LEDs de couleur, et selon le résultat de la 
+reconnaissance faciale, la LED avec la couleur adéquate s'allume.
+```
+
+* 📌 ```Tâches techniques et non techniques``` : 
+
+```
+  - Lier le Raspberry à une LED verte
+  - Lier le Raspberry à une LED rouge
+  - Lier le Raspberry à une LED bleu
+  - Faire un lien entre le backend et les LED pour activer la LED adéquate selon le résultat
+```
+
+* 🔓 ```Critères d'acceptation``` :
+
+```
+  - En tant qu'utilisateur, je m’attends à ce que lorsque la caméra me reconnaisse et que je suis 
+  autorisé, la LED verte s'allume.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque la caméra me reconnaisse et que je suis 
+  refusé, la LED rouge s'allume.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque la caméra ne me reconnaisse pas, la LED 
+  bleu s'allume.
+```
+
+* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Corentin, Ikram, Clémentine*  - Vérificateur  */*
+<hr></details>
 
 ### 22. Indicateur état caméra
 > En tant qu'utilisateur, <br>
 je souhaite avoir un indicateur représentant la connexion de ma caméra <br>
-> afin de m'assurer qu’elle soit prête à fonctionner. 2h
+> afin de m'assurer qu’elle soit prête à fonctionner.
 
-<br>```AFAIRE```
+<details><summary>Détails de la user story</summary><hr>
+
+* ⏰ ```Durée estimée``` : 2h
+* 📃 ```Description``` : 
+
+```
+Système permettant de connaitre l'état de chacune des caméras liée à l'application. Il existe 3 états possible :
+  - connectée et active 
+  - connectée et désactivée
+  - déconnectée 
+Selon l'état, une couleur apparait à côté de la caméra en question sur l'application web, pour préciser son état.
+Vert = connectée et activée
+Orange = connectée et désactivée
+Rouge = déconnectée
+```
+
+* 📌 ```Tâches techniques et non techniques``` : 
+
+```
+  - Détecter l'état de la caméra (connectée ; active ou désactive, et deconnectée)
+  - Implémenter une page reprenant le statut des caméras
+  - Lier à la DB
+      - table caméra
+  - Rafraichir les états de temps à autre sans avoir à rafraichir la page 
+```
+
+* 🔓 ```Critères d'acceptation``` :
+
+```
+  - En tant qu'utilisateur, je m’attends à ce que lorsqu'il y a un indicateur vert à côte de ma caméra, celle-ci soit connectée et active.
+  - En tant qu'utilisateur, je m’attends à ce que lorsqu'il y a un indicateur orange à côte de ma caméra, celle-ci soit connectée et désactivée.
+  - En tant qu'utilisateur, je m’attends à ce que lorsqu'il y a un indicateur rouge à côte de ma caméra, celle-ci soit déconnectée.
+```
+
+* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Corentin, Ikram, Clémentine* - Vérificateur */*
+<hr></details>
 
 ### 23. Assignation actions des caméras aux grades
 > En tant qu'utilisateur, <br>
@@ -559,9 +654,46 @@ je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’ét
 ### 30. Modification données personnelles
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir gérer mes données personnelles <br>
-> afin de modifier celles-ci ou non. 5h
+> afin de modifier celles-ci ou non.
 
-<br>```AFAIRE```
+<details><summary>Détails de la user story</summary><hr>
+
+* ⏰ ```Durée estimée``` : 5h
+* 📃 ```Description``` : 
+
+```
+Système permettant de mofidier ses données personnelles, telles que :
+  - modification du mot de passe
+  - activation/désaction d'un mode de couleur sombre
+  - activation/désaction d'un mode de couleur adapté aux daltoniens
+  - notification
+```
+
+* 📌 ```Tâches techniques et non techniques``` : 
+
+```
+  - Implémenter la page web reprenant les différentes modifications possibles du profil utilisateur 
+  - permettre la modification du mot de passe (se change dans la DB)
+  - Système de notification par mail lorsque le mot de passe change
+```
+
+* 🔓 ```Critères d'acceptation``` :
+
+```
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je change mon mot de passe, celui-ci soit 
+  changé dans la base de données et la prochaine fois que je me connecte, mon nouveau mot de passe 
+  soit demandé.
+  - En tant qu'utilisateur, je m'attends à ce que lorsque je change mon mot de passe, je sois informé 
+  par mail.
+  - En tant qu'utilisateur, je m'attends à ce que lorsque je reçoive un mail m'informant que mon 
+  mot de passe a changé, je puisse appeler de l'aide dans le cas où ce n'est pas moi qui ai modifié 
+  mon mot de passe.
+  - En tant qu'utilisateur, je m'attends à ce que lorsque je modifie le thème du site, les couleurs 
+  du site s'adaptent.
+```
+
+* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Alexandre, Clémentine* - Vérificateur */*
+<hr></details>
 
 ### 31. Ajout caméra
 > En tant qu'utilisateur, <br>
