@@ -1,7 +1,7 @@
 # Liste US triées par ordre de priorité
 
 ### 1. Connexion caméra au Raspberry
-> En tant qu’utilisateur <br>
+> En tant qu’utilisateur, <br>
 je souhaite pouvoir connecter la/les caméra(s) au Raspberry <br>
 >afin d'avoir accès au système de reconnaissance faciale. 
 
@@ -36,7 +36,7 @@ Celles-ci sont connectées directement en USB.
 <hr></details>
 
 ### 2. Connexion Raspberry au réseau privé
-> En tant qu'utilisateur <br>
+> En tant qu'utilisateur, <br>
 je souhaite pouvoir connecter le Raspberry au réseau privé <br> 
 > afin d'avoir une connexion sécurisée.
 
@@ -508,8 +508,8 @@ je souhaite pouvoir assigner un rôle à un utilisateur <br>
 
 ### 26. Modification données membres
 > En tant qu'utilisateur, <br>
-je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur<br>
-> afin de ?.
+je souhaite pouvoir modifier et/ou supprimer les données d’un membre<br>
+> afin de garder ses données à jour.
 
 &ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-25]].
 
@@ -622,7 +622,7 @@ je souhaite pouvoir gérer plusieurs caméras indépendamment depuis un même co
 ### 41. Suppression d'une caméra
 > En tant qu'utilisateur, <br>
 je souhaite pouvoir supprimer une caméra à la zone <br>
-> afin de ?. 2h
+> afin de pouvoir retirer les caméras dont je n'ai plus besoin. 2h
 
 ### 42. Activation alarme
 > En tant qu’utilisateur, <br>
