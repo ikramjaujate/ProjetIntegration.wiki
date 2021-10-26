@@ -1,4 +1,5 @@
 * https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1 ➝ React
+* https://www.youtube.com/watch?v=4UZrsTqkcW4&ab_channel=freeCodeCamp.org -> cours React
 * https://www.youtube.com/watch?v=eow125xV5-c ➝ Bootstrap
 * https://javascript.plainenglish.io/how-to-write-postgresql-queries-for-node-js-714393c3fc04 ➝ Postgresql dans Node js
 * https://www.stackhawk.com/blog/react-cors-guide-what-it-is-and-how-to-enable-it/ ➝ React CORS
