@@ -44,4 +44,6 @@
 33.En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique afin de garder une trace sur mon compte.<br>
 ```Durée : 6H```
 
+```Durée totale : 78H30```
+
 ### Aspects intéressants du déroulement
