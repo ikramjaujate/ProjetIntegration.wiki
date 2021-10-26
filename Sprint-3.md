@@ -2,6 +2,9 @@
 
 ### Liste des US 
 
+
+<details>
+ 
 10.En tant qu’utilisateur, je souhaite recevoir des photos des personnes se trouvant devant la caméra afin de savoir qui essaye de rentrer dans l'établissement.<br>
 ```Durée : 4H30 ```
  
@@ -43,7 +46,10 @@
 
 33.En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique afin de garder une trace sur mon compte.<br>
 ```Durée : 6H```
+</details>
 
 ```Durée totale : 78H30```
 
 ### Aspects intéressants du déroulement
+Durant ce sprint, nous allons également commencer la réalisation des tests unitaires et de la mise en place d'un linter. 
+Nous avons prévu plus de tâches/US pour ce sprint-ci car celui-ci dure 3 semaines.
