@@ -41,8 +41,17 @@ De plus, la gestion des cameras comme par exemple allumer, éteindre et gérer l
 
 ### Communication durant le sprint 
 
+La communication durant ce print s'est principalement faite via notre groupe Messenger et server Discord, ceci nous permet de répondre instantanément aux autres membres du groupes en cas de questions/problèmes.
+
 ### Daily Scrum Meeting
 
+Etant une équipe de 7 personnes ayant des horaires différents, il est difficile pour nous de trouver un moment chaque jour afin de réaliser un daily scrum meeting. Nous profitons donc du jeudi où l'on se retrouve afin de faire le point sur le projet.
+ 
+```Jeudi 14 octobre``` : Topo sur ce qui a été réalisé, rappel sur les différentes parties du wiki à remplir (distribution de ces tâches).
+ 
+```Mercredi 20 octobre``` : Topo sur ce qui a été réalisé, préparation de la démo de jeudi 21/10 (ce qui va être montré, dit ainsi que nos éventuelles questions).
+ 
+```Jeudi 21 octobre``` : Fin du sprint 2, nous regardons ce qui a été réalisé, ce qui reste à finir. La démo est réalisée, nous préparons le sprint 3 (sprint planning) et faisons une review de ce sprint-ci.
 
 ## Sprint Review - *Aurélien Brille* :
 
