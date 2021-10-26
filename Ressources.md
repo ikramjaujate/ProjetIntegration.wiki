@@ -49,5 +49,5 @@
 * https://docs.github.com/es/github/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors ➝ Co-Authored git
 * https://cloud.google.com/dataproc/docs/concepts/workflows/using-yamls -> Workflow explanation
 * https://ldarren.medium.com/number-of-ways-to-setup-database-in-github-actions-2cd48df9faae -> Setup PostgreSQL explanation
-
-
+* https://www.bezkoder.com/react-multiple-image-upload-with-preview/ -> upload image in React
+* https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp -> navbar dropdown
