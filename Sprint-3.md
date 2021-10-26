@@ -1,4 +1,4 @@
-## Sprint Planning : _Julie_
+## Sprint Planning Meeting - _Julie Fino_
 
 ### Liste des US 
 
