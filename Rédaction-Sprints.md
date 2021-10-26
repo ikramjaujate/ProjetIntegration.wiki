@@ -5,5 +5,5 @@ Voici la répartition des différentes sections des sprints à rédiger.
 |---|---|---|---|---|---|
 | **Sprint Planning**  | Clémentine  | Ikram  | Julie  | Cécile  | Corentin  |
 | **Daily Scrum**   | Aurélien  | Julie  | Alexandre  | Ikram |  Clémentine |
-| **Sprint Review** |  Ikram |  Aurélien | Corentin  | Cécile  |  Alexandre |
+| **Sprint Review** |  Ikram |  Cécile | Corentin  | Aurélien |  Alexandre |
 | **Sprint Retrospective** |  Julie | Clémentine  |  Aurélien |  Alexandre | Cécile  |
