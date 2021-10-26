@@ -39,6 +39,11 @@ De plus, la gestion des cameras comme par exemple allumer, éteindre et gérer l
 
 ## Daily Scrum - *Julie Fino* : 
 
+### Communication durant le sprint 
+
+### Daily Scrum Meeting
+
+
 ## Sprint Review - *Aurélien Brille* :
 
 
