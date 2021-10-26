@@ -32,3 +32,22 @@
 * https://docs.docker.com/compose/env-file/ ➝ Variable environnement .env
 * https://www.atlassian.com/es/git/tutorials/saving-changes/git-commit ➝ Git commit structure
 * https://gitlab.com/gitlab-org/gitlab-foss/-/issues/31640 ➝ Co-Authored git
+* https://semaphoreci.com/cicd ➝ Continuous Integration
+* https://mochajs.org/ ➝ Mocha test nodejs
+* https://docs.microsoft.com/en-us/visualstudio/javascript/unit-testing-javascript-with-visual-studio?view=vs-2019&tabs=mocha ➝ Mocha test nodejs
+* https://ichi.pro/es/parte-4-node-js-express-typescript-pruebas-unitarias-con-jest-90178228844272 ➝ Unit Test NodeJs
+* https://semaphoreci.com/blog/build-stage ➝ Build workflow
+* https://semaphoreci.com/continuous-integration ➝ Continuous Integration
+* https://github.com/testjavascript/nodejs-integration-tests-best-practices ➝ NODEJS Continuous Integration
+* https://stackoverflow.com/questions/59540432/how-to-mock-postgresql-pg-in-node-js-using-jest ➝ Mock PostgreSQL database
+* https://stackoverflow.com/questions/34301448/run-mocha-excluding-paths ➝ Run mocha test nodejs
+* https://stackoverflow.com/questions/19941922/error-relation-does-not-exist  ➝ Git error (test)
+* https://www.postgresqltutorial.com/postgresql-list-users/ ➝ PostgreSQL users
+* https://stackoverflow.com/questions/66134691/running-postgres-in-github-actions-to-test-my-go-api ➝ GitHub Actions
+* https://remarkablemark.org/blog/2021/03/14/setup-postgresql-in-github-actions/ ➝ GitHub Actions + PostgreSQL
+* https://kb.objectrocket.com/postgresql/how-to-run-an-sql-file-in-postgres-846 ➝ SQL file in Postgres
+* https://docs.github.com/es/github/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors ➝ Co-Authored git
+* https://cloud.google.com/dataproc/docs/concepts/workflows/using-yamls -> Workflow explanation
+* https://ldarren.medium.com/number-of-ways-to-setup-database-in-github-actions-2cd48df9faae -> Setup PostgreSQL explanation
+
+
