@@ -42,7 +42,9 @@ C'est nouveau pour tous les membres du groupe
 ## FLASK
 
 Flask qui est un microframework offrant toutes les fonctionnalités de base d'une application web. Il adopte une approche opposée à celle de Django, nous permettant de le modifier et de l'adapter à nos besoins particuliers grâce aux différentes librairies proposées par Python. Un autre avantage est que nous sommes très habitués à utiliser du Python. 
+ 
 C’est un langage qui nous est connu, et qui ne nous demanderait pas une période d'apprentissage supplémentaire vu le temps restreint que nous possédons pour mettre en place le projet. Qui plus est, Python est un langage de plus en plus populaire au sein des entreprises ce qui représente une plus value pour notre apprentissage.
+ 
 Flask reste avantageux pour tous les développeurs souhaitant pouvoir customiser la structure de leur projet pour répondre à des besoins précis, c'est pourquoi il est mieux approprié pour notre projet.
 
 
