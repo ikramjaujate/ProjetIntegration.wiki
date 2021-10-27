@@ -60,3 +60,11 @@
 * 60 https://eslint.org/docs/rules/no-console ➝ no-console ESLint
 * 61 https://perso.liris.cnrs.fr/pierre-antoine.champin/enseignement/algo/cours/algo/bonnes_pratiques.html ➝ Bonnes pratiques
 * 62 https://guide-api-rest.marmicode.fr/conventions-et-bonnes-pratiques/nommage ➝ Nommages des API
+* 63 https://eslint.org/docs/2.0.0/rules/func-names ➝ Func-name ESlint
+* 64 https://eslint.org/docs/rules/no-multi-str ➝ ESlint paramètre no-multi-str
+* 65 https://eslint.org/docs/rules/no-magic-numbers ➝ ESlint paramètre no-magic-numbers
+* 66 https://eslint.org/docs/rules/guard-for-in ➝ ESlint paramètre garde-for-in
+* 67 https://eslint.org/docs/rules/radix ➝ ESlint paramètre radix
+* 68 https://eslint.org/docs/rules/no-plusplus ➝ ESlint paramètre no-plusplus
+* 69 https://eslint.org/docs/rules/consistent-return ➝ ESlint paramètre concistent-return
+* 70 https://eslint.org/docs/rules/no-undefined ➝ ESlint paramètre no-undefined
