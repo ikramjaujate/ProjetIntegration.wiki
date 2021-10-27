@@ -222,6 +222,39 @@ Lors du visionnage, l'admin est libre de prendre des photos screenshot ainsi que
 
 * 👥 ```Responsables``` : Analyste *Cécile* - Principal *Cécile* - Vérificateur *Julie*
 <hr></details>
+<details><summary>Détails de la user story</summary>
+
+**En tant qu'utilisateur, je souhaite pouvoir trier mes caméras selon leurs status, afin **
+**d'obtenir une vue clair. ** 
+
+
+En tant qu'utilisateur, je souhaite posséder une page qui reprend l'ensemble de mes caméras, 
+afin de faciliter le monitoring. => Us numéro 16 
+
+En tant qu'utilisateur, je souhaite pouvoir ajouter une caméra depuis la page des caméras, 
+afin d'augmenter le nombre de zone sécurisé. => US numéro 31 
+
+En tant qu'utilisateur, je souhaite posséder un idicateur lumineux de l'état de ma caméra 
+afin de connaitre rapidement son état. => US numéro 11 
+
+En tant qu'utilisateur, je souhaite voir l'état de mes caméras afin de rapidement savoir quels caméras sont actives. => US numéro 22
+
+En tant qu'utilisateur, je souhaite pouvoir allumer et eteindre mes caméras afin de ne 
+pas les laisser tourner dans le vide. => US numéro 11/12 
+
+En tant qu'utilisateur, je souhaite accéder au live de la caméra en cliquant dessus afin 
+de surveiller les portes. => US numéro 8  => US numéro 17 
+
+En tant qu'utilisateur, je souhaite pouvoir prendre une photo du live afin de conserver 
+une trace. => US numéro 9 
+
+En tant qu'utilisateur, je souhaite pouvoir prendre une vidéo du live afin de conserver 
+une trace. => US numéro 29
+
+En tant qu'utilisateur, je souhaite pouvoir supprimer les caméras afin de ne 
+pas en garder des inutiles. => US numéro 41
+
+</details>
 
 ### 7. Déverrouillage serrure selon le grade
 > En tant qu’utilisateur, <br>
