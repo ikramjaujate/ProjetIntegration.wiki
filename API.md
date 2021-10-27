@@ -52,4 +52,18 @@ Différentes API à implémenter :
         <td>idGrade, actions, notifications</td>
         <td></td>
     </tr>
+    <tr>
+        <td>Sélectionne tous les grades avec leur ID correspondant</td>
+        <td>GET</td>
+        <td>/gradesInfos</td>
+        <td> IdGrade, nameGrade </td>
+        <td></td>
+    </tr>
+<tr>
+        <td>Ajoute un nouvel utilisateur dans la base de données</td>
+        <td>PUT</td>
+        <td>/client</td>
+        <td> IdGrade, firstName, lastName </td>
+        <td> STATUS CODE : 200</td>
+    </tr>
 </table>
