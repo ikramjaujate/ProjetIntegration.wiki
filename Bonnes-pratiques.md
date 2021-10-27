@@ -1,6 +1,6 @@
 ## Langue d'écriture
 
-Nous avons choisi d'écrire notre code en Anglais que ce soit pour le nommage des variables, des commits et des fonctions afin de garder une cohérence entre nous et lors de la relecture ou vérification de code d'un tiers. Exception faite pour les données qui sont affichées dans le site car notre client souhaite avoir un site en français.
+Nous avons choisi d'écrire notre code en Anglais que ce soit pour le nommage des variables, les commits et les fonctions afin de garder une cohérence entre nous et lors de la relecture ou vérification de code d'un tiers. Exception faite pour les données qui sont affichées dans le site car notre client souhaite avoir un site en français.
 
 ## Nommage des API + Doc
 
