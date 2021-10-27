@@ -73,6 +73,8 @@
 * (7) https://www.w3schools.com/nodejs/nodejs_intro.asp
 * (8) https://www.universia.net/es/actualidad/habilidades/10-motivos-usar-nodejs-desarrollar-aplicaciones-web-1154033.html
 * (9) https://alphaefficiency.com/why-use-node-js#what_is
+* (10) https://esokia.com/fr/blog/nodejs-vs-php-que-devez-vous-choisir-pour-votre-projet-digital
+* (11) https://easypartner.fr/blog/flask-vs-django/
 
 </details>
 
