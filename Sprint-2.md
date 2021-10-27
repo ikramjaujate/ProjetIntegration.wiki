@@ -53,7 +53,7 @@ Etant une équipe de 7 personnes ayant des horaires différents, il est difficil
  
 ```Jeudi 21 octobre``` : Fin du sprint 2, nous regardons ce qui a été réalisé, ce qui reste à finir. La démo est réalisée, nous préparons le sprint 3 (sprint planning) et faisons une review de ce sprint-ci.
 
-## Sprint Review - *Aurélien Brille* :
+## Sprint Review - *Cécile Bonnet* :
 
 
 ## Sprint Rétrospective - *Clémentine Sacré* : 
