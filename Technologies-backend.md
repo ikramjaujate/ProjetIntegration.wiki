@@ -22,6 +22,9 @@ Paquets - Il existe un large ensemble de paquets Node.js open source qui peuvent
 
 > `Multiplateforme` - la prise en charge multiplateforme vous permet de créer des sites Web SaaS, des applications de bureau et même des applications mobiles, tout en utilisant Node.js.
 
+Node.Js a pour avantage d’être plus rapide et plus léger par rapport à PHP. Un autre de ses principaux avantages est la prise en charge du multithreading qui permet de lancer des tâches en arrière-plan, gérer des flux d’entrée simultanés ou encore de gérer une interface utilisateur et bien plus encore. Ce sont les raisons pour lesquels nous avons décidé d'utiliser Node.Js, avec le flux vidéo, l'enregistrement des nouveaux profiles, la reconnaissance faciale, nous constatons qu'une technologie rapide est nécessaire (multithreading).
+
+
 ## NEXT JS
 
 Next.js est un petit framework `construit` au-dessus de React qui nous aide à créer des applications de manière plus rapide et plus facile, en laissant de côté la partie de configuration initiale puisque toute cette configuration est fournie par défaut et il facilite le déploiement de notre application.
