@@ -2,6 +2,11 @@
 
 Nous avons choisi d'écrire notre code en Anglais que ce soit pour le nommage des variables, les commits et les fonctions afin de garder une cohérence entre nous et lors de la relecture ou vérification de code d'un tiers. Exception faite pour les données qui sont affichées dans le site car notre client souhaite avoir un site en français.
 
+## Nommage global
+
+Que ce soit pour le nommage des variables, fonctions, fichiers js, etc..., nous devons chacun utiliser des noms clairs et précis qui permettent de rapidement comprendre l'utilisation de ceux-ci (tout en restant concis).
+Toutes nos variables et fonctions seront écrites en camelCase
+
 ## Nommage des API + Doc
 
 Nous utiliserons :
