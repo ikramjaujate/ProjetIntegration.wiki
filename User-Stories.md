@@ -298,30 +298,6 @@ visualiser en temps réel ce qu'il se passe devant la caméra.
 je souhaite pouvoir capturer en photo ma caméra à l’état actuel <br>
 > afin de garder une trace.
 
-<details><summary>Détails de la user story</summary><hr>
-
-* ⏰ ```Durée estimée``` : 3h
-* 📃 ```Description``` : 
-
-```
-/
-```
-
-* 📌 ```Tâches techniques et non techniques``` : 
-
-```
-  - /
-```
-
-* 🔓 ```Critères d'acceptation``` :
-
-```
-/ 
- ```
-
-* 👥 ```Responsables``` : Analyste */* - Principal *Ikram, Corentin* - Vérificateur *Alexandre*
-<hr></details>
-
 ### 10. Réception images des personnes devant la caméra
 > En tant qu’utilisateur, <br>
 je souhaite recevoir des photos des personnes se trouvant devant la caméra <br>
@@ -333,32 +309,44 @@ je souhaite recevoir des photos des personnes se trouvant devant la caméra <br>
 * 📃 ```Description``` :  
 
 ```
-Système permettant de recevoir des photos des personnes qui se trouvent devant la caméra, de 
-manière automatique.
+Système permettant de recevoir l'image prise lorsque l’on prend une photo la caméra en live. 
+L’utilisateur reçoit une notification lui précisant que la photo a bien été prise, et qu’il peut 
+la visualiser dans la page adéquate. De plus, la notification possède le lien allant vers la page 
+contenant les photos prises par l'utilisateur depuis le début. Dans la notification se trouve 
+également la photo tout juste prise, que l'utilisateur peut donc visualiser en grand, en cliquant dessus. 
 ```
 
 * 📌 ```Tâches techniques et non techniques``` : 
 
 ```
-  - Prendre une photo de la caméra
+  - Placer une notification lorsque l'utilisateur prend une photo
+  - Placer l'image toute juste prise dans la notification
+  - Placer le lien de la page contenant les photos prises depuis le début
 ```
 
 * 🔓 ```Critères d'acceptation``` :
 
 ```
-  - En tant qu'utilisateur, je m’attends à ce que lorsque une personne passe devant la caméra, 
-   je reçoive une photo de cette personne.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je prends une photo de la caméra et que
+  celle-ci fonctionne, je reçoive une notification de confirmation.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je reçois une notification confirmant ma
+  capture photo, je puisse visionner la photo en question depuis la notification.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je clique sur l'image contenue dans la
+  notification de confirmation, l'image s'agrandisse et prenne tout mon écran.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je reçois une notification confirmant 
+  ma capture photo, la notification contienne un lien vers la page possédant toutes les photos que j'ai prise depuis le début.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je prends une photo de la caméra et 
+  que celle-ci échoue, je reçoive une notification d'erreur.
+
 ```
 
-* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Ikram, Clémentine* - Vérificateur */*
+* 👥 ```Responsables``` : Analyste *Clémentine, Ikram* - Principal *Ikram, Clémentine* - Vérificateur *Corentin*
 <hr></details>
 
 ### 11. Connaissance état caméra
 > En tant qu’utilisateur, <br>
 je souhaite connaître rapidement l’état de ma caméra à distance <br>
 > afin de savoir si elle est fonctionnelle. 3h
-
-<br>```AFAIRE```
 
 ### 12. Extinction caméra à distance
 > En tant qu’utilisateur, <br>
@@ -434,8 +422,6 @@ Il doit être possible d'allumer sa caméra à distance en appuyant sur un bouto
 je souhaite être informé lorsque ma caméra s’éteint <br>
 > afin de pouvoir la réactiver. 3h
 
-<br>```AFAIRE```
-
 ### 15. Aspect physique de la caméra sécurisé
 > En tant qu’utilisateur, <br>
 > je souhaite que l’accès physique à la caméra soit sécurisé <br>
@@ -446,36 +432,10 @@ je souhaite être informé lorsque ma caméra s’éteint <br>
 je souhaite voir combien de caméra j'ai <br>
 > afin de pouvoir choisir laquelle utiliser.
 
-<details><summary>Détails de la user story</summary><hr>
-
-* ⏰ ```Durée estimée``` : 5h
-* 📃 ```Description``` : 
-
-```
-/
-```
-
-* 📌 ```Tâches techniques et non techniques``` : 
-
-```
-/
-```
-
-* 🔓 ```Critères d'acceptation``` :
-
-```
-/  
- ```
-
-* 👥 ```Responsables``` : Analyste */* - Principal *Aurélien, Cécile* - Vérificateur *Corentin*
-<hr></details>
-
 ### 17. Choix caméra à voir en live
 > En tant qu'utilisateur, <br>
 je souhaite pouvoir choisir la caméra à voir en live <br>
 > afin de voir ce qu'il se passe devant l'entrée. 2h
-
-<br>```AFAIRE```
 
 ### 18. Enregistremement caméra lors de mouvement
 > En tant qu’utilisateur, <br>
@@ -494,8 +454,6 @@ je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle <
 je souhaite pouvoir m’identifier <br>
 > afin d’accéder à mes données personnelles. 10h
 
-<br>```AFAIRE```
-
 ### 21. Indicateur reconnaissance faciale
 > En tant qu’utilisateur, <br>
 je souhaite avoir un indicateur après ma reconnaissance faciale <br>
@@ -513,15 +471,20 @@ reconnaissance réussi.
 Il existe donc 3 résultat possible.
 Ce retour se fera, pour l'instant, par des LEDs de couleur, et selon le résultat de la 
 reconnaissance faciale, la LED avec la couleur adéquate s'allume.
+Différents résultats possibles :
+  Vert = autorisé
+  Rouge = refusé
+  Bleu = inconnu
+  Rien = pas de reconnaissance faite
 ```
 
 * 📌 ```Tâches techniques et non techniques``` : 
 
 ```
-  - Lier le Raspberry à une LED verte
-  - Lier le Raspberry à une LED rouge
-  - Lier le Raspberry à une LED bleu
-  - Faire un lien entre le backend et les LED pour activer la LED adéquate selon le résultat
+  - Connecté le Raspberry à une LED verte
+  - Connecté le Raspberry à une LED rouge
+  - Connecté le Raspberry à une LED bleu
+  - Lier le résultat de la reconnaissance faciale aux LEDs
 ```
 
 * 🔓 ```Critères d'acceptation``` :
@@ -532,10 +495,12 @@ reconnaissance faciale, la LED avec la couleur adéquate s'allume.
   - En tant qu'utilisateur, je m’attends à ce que lorsque la caméra me reconnaisse et que je suis 
   refusé, la LED rouge s'allume.
   - En tant qu'utilisateur, je m’attends à ce que lorsque la caméra ne me reconnaisse pas, la LED 
-  bleu s'allume.
+  bleue s'allume.
+  - En tant qu'utilisateur, je m’attends à ce que lorsqu'il n'y a personne devant la caméra, les 
+  LEDs soient toutes éteintes.
 ```
 
-* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Corentin, Ikram, Clémentine*  - Vérificateur  */*
+* 👥 ```Responsables``` : Analyste *Clémentine, Corentin* - Principal *Corentin, Ikram, Clémentine*  - Vérificateur  *Julie*
 <hr></details>
 
 ### 22. Indicateur état caméra
@@ -562,7 +527,7 @@ Rouge = déconnectée
 * 📌 ```Tâches techniques et non techniques``` : 
 
 ```
-  - Détecter l'état de la caméra (connectée ; active ou désactive, et deconnectée)
+  - Détecter l'état de la caméra (connectée ; active ou désactive, et déconnectée)
   - Implémenter une page reprenant le statut des caméras
   - Lier à la DB
       - table caméra
@@ -577,7 +542,7 @@ Rouge = déconnectée
   - En tant qu'utilisateur, je m’attends à ce que lorsqu'il y a un indicateur rouge à côte de ma caméra, celle-ci soit déconnectée.
 ```
 
-* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Corentin, Ikram, Clémentine* - Vérificateur */*
+* 👥 ```Responsables``` : Analyste *Clémentine, Corentin* - Principal *Corentin, Ikram, Clémentine* - Vérificateur *Alexandre*
 <hr></details>
 
 ### 23. Assignation actions des caméras aux grades
@@ -599,8 +564,6 @@ je souhaite pouvoir créer des utilisateurs <br>
 je souhaite pouvoir assigner un rôle à un utilisateur <br>
 > afin de donner des droits à certains utilisateurs pour certaines portes. 10h
 
-<br>```AFAIRE```
-
 ### 26. Modification données membres
 > En tant qu'utilisateur, <br>
 je souhaite pouvoir modifier et/ou supprimer les données d’un membre<br>
@@ -613,8 +576,6 @@ je souhaite pouvoir modifier et/ou supprimer les données d’un membre<br>
 je souhaite pouvoir utiliser l’application sur différentes plateformes <br>
 > afin de pouvoir utiliser l'application partout où je suis. 25h
 
-<br>```AFAIRE```
-
 ### 28. Notification reconnaissance faciale refusée
 > En tant qu’utilisateur, <br>
 je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat <br>
@@ -625,31 +586,7 @@ je souhaite recevoir une notification si une reconnaissance faciale ne donne pas
 ### 29. Enregistrement manuel de vidéo
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel <br>
-> afin de garder une trace de ce qu'il se passe.
-
-<details><summary>Détails de la user story</summary><hr>
-
-* ⏰ ```Durée estimée``` : 10h
-* 📃 ```Description``` : 
-
-```
-/
-```
-
-* 📌 ```Tâches techniques et non techniques``` : 
-
-```
-/
-```
-
-* 🔓 ```Critères d'acceptation``` :
-
-```
-/  
- ```
-
-* 👥 ```Responsables``` : Analyste */* - Principal *Ikram, Corentin* - Vérificateur *Clémentine*
-<hr></details>
+> afin de garder une trace de ce qu'il se passe. 10h
 
 ### 30. Modification données personnelles
 > En tant qu’utilisateur, <br>
@@ -662,11 +599,10 @@ je souhaite pouvoir gérer mes données personnelles <br>
 * 📃 ```Description``` : 
 
 ```
-Système permettant de mofidier ses données personnelles, telles que :
+Système permettant de modifier ses données personnelles, telles que :
   - modification du mot de passe
-  - activation/désaction d'un mode de couleur sombre
-  - activation/désaction d'un mode de couleur adapté aux daltoniens
-  - notification
+  - activation/désactivation d'un mode de couleur sombre
+  - activation/désactivation d'un mode de couleur adapté aux daltoniens
 ```
 
 * 📌 ```Tâches techniques et non techniques``` : 
@@ -692,7 +628,7 @@ Système permettant de mofidier ses données personnelles, telles que :
   du site s'adaptent.
 ```
 
-* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Alexandre, Clémentine* - Vérificateur */*
+* 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Alexandre, Clémentine* - Vérificateur *Cécile*
 <hr></details>
 
 ### 31. Ajout caméra
@@ -711,8 +647,6 @@ je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie pers
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique <br>
 > afin de garder une trace sur mon compte. 6h
-
-<br>```AFAIRE```
 
 ### 34. Dossier vidéos enregistrées manuellement
 > En tant qu’utilisateur, <br>
