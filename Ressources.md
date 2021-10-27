@@ -58,3 +58,4 @@
 * 58 https://eslint.org/docs/user-guide/configuring/configuration-files ➝ ESLint configuration fichier
 * 59 https://stackoverflow.com/questions/42041953/turn-off-eslint-rule-in-react-app-using-webstorm ➝ Retirer une règle dans Eslint
 * 60 https://eslint.org/docs/rules/no-console ➝ no-console ESLint
+* 61 https://perso.liris.cnrs.fr/pierre-antoine.champin/enseignement/algo/cours/algo/bonnes_pratiques.html ➝ Bonnes pratiques
