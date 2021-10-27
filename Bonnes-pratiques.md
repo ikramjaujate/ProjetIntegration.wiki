@@ -1,8 +1,8 @@
-### Langue d'écriture
+## Langue d'écriture
 
 Nous avons choisi d'écrire notre code en Anglais que ce soit pour le nommage des variables, des commits et des fonctions afin de garder une cohérence entre nous et lors de la relecture ou vérification de code d'un tiers. Exception faite pour les données qui sont affichées dans le site car notre client souhaite avoir un site en français.
 
-### Nommage des API + Doc
+## Nommage des API + Doc
 
 Nous utiliserons :
 * kebab-case pour l'url de l'API
@@ -11,12 +11,12 @@ Nous utiliserons :
 
 De plus chaque API aura sa doc dans le code et dans le wiki. Il faudra y préciser son auteur, son rôle, ses paramètres éventuels (PRE) et ses retours éventuel (POST) sous la forme appropriée de la documentation pour le backend.
 
-### Doc des fonctions
+## Doc des fonctions
 
 Chaque fonction que nous utilisons devra posséder une DOC écrite au dessus de celle-ci reprenant son auteur et son rôle.
 
 
-### Linter
+## Linter
 
 Nous avons décidé d'utiliser le linter ESLint compatible avec VS. C'est le linter le plus populaire pour Javascript et il est personnalisable afin que l'on puisse l'adapter aux conventions de codage de React et de Node.js.
 Ce linter sera également ajouté dans le gitflow de notre groupe afin que chaque merge dans la branche "develop" fasse l'objet d'une vérification par notre linter et applique lui même ses modifications si il y a lieu d'être.
