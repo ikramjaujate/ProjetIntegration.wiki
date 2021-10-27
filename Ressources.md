@@ -48,7 +48,13 @@
 * 48 https://remarkablemark.org/blog/2021/03/14/setup-postgresql-in-github-actions/ ➝ GitHub Actions + PostgreSQL
 * 49 https://kb.objectrocket.com/postgresql/how-to-run-an-sql-file-in-postgres-846 ➝ SQL file in Postgres
 * 50 https://docs.github.com/es/github/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors ➝ Co-Authored git
-* 51 https://cloud.google.com/dataproc/docs/concepts/workflows/using-yamls -> Workflow explanation
-* 52 https://ldarren.medium.com/number-of-ways-to-setup-database-in-github-actions-2cd48df9faae -> Setup PostgreSQL explanation
-* 53 https://www.bezkoder.com/react-multiple-image-upload-with-preview/ -> upload image in React
-* 54 https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp -> navbar dropdown
+* 51 https://cloud.google.com/dataproc/docs/concepts/workflows/using-yamls ➝ Workflow explanation
+* 52 https://ldarren.medium.com/number-of-ways-to-setup-database-in-github-actions-2cd48df9faae ➝ Setup PostgreSQL explanation
+* 53 https://www.bezkoder.com/react-multiple-image-upload-with-preview/ ➝ Upload image in React
+* 54 https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp ➝ Navbar dropdown
+* 55 https://eslint.org/docs/user-guide/command-line-interface ➝ Installer ESLint  
+* 56 https://github.com/marketplace/actions/run-eslint ➝ Lancer ESLint 
+* 57 https://stackoverflow.com/questions/40271230/how-to-run-eslint-fix-from-npm-script ➝ Fixer le code avec ESLint 
+* 58 https://eslint.org/docs/user-guide/configuring/configuration-files ➝ ESLint configuration fichier
+* 59 https://stackoverflow.com/questions/42041953/turn-off-eslint-rule-in-react-app-using-webstorm ➝ Retirer une règle dans Eslint
+* 60 https://eslint.org/docs/rules/no-console ➝ no-console ESLint
