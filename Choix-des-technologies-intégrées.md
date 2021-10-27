@@ -18,6 +18,8 @@ Au niveau du backend, nous allons utiliser Node.js. Node.js, est un environnemen
 
 Node.js est idéal pour gérer les applications à fort trafic d'utilisateurs et d'événements, ce qui correspond donc à notre projet étant donné que l'application prévoit d'avoir pas mal de trafic. <br>
 Node.js permet un développement multiplateforme qui est axé sur tous les types d'appareils et de plateformes d'OS (iOS, Android, desktop et web). Le code est réutilisable et entièrement compatible avec tous les principaux systèmes d'exploitation, notamment Linux, Windows, ainsi que macOS, ce qui va nous permettre de rendre notre Web Application accessible depuis toutes les plateformes.
+ 
+Node.Js a pour avantage d’être rapide et léger. Un autre de ses principaux avantages est la prise en charge du multithreading qui permet de lancer des tâches en arrière-plan, gérer des flux d’entrée simultanés ou encore de gérer une interface utilisateur et bien plus encore. Ce sont les raisons pour lesquelles nous avons décidé d'utiliser Node.Js, avec le flux vidéo, l'enregistrement des nouveaux profiles, des photos et captures vidéos ainsi que la reconnaissance faciale, nous constatons qu'une technologie rapide est nécessaire (multithreading).
 
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-backend]].</h6>
 
