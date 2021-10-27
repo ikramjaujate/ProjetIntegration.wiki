@@ -54,6 +54,65 @@ Etant une équipe de 7 personnes ayant des horaires différents, il est difficil
 ```Jeudi 21 octobre``` : Fin du sprint 2, nous regardons ce qui a été réalisé, ce qui reste à finir. La démo est réalisée, nous préparons le sprint 3 (sprint planning) et faisons une review de ce sprint-ci.
 
 ## Sprint Review - *Cécile Bonnet* :
+### Comment s'est passé la démonstration ? 
+Dans l'ensemble, la demonstration s'est bien passée. Nous avons eu des de remarques très constructives de la part des professeurs que nous avons pris en compte pour le prochain sprint. 
+
+👉🏼 **Démonstration du cervo-moteur** : Corentin a montré que lorsque la caméra de la webcam le reconnait, le cervo moteur fait un demi tour puis après 10s revient à sa position initial.  
+_Remarques_ :  
+* Il y a t'il déjà quelque chose de mis en place pour empêcher que la porte se referme sur les gens ?  
+
+👉🏼 **US23** : Clémentine a présenté sa page des grades dans laquelle elle a rajouté la possibilité d'activer/désactiver les cameras d'une zone.  
+_Remarques_ : 
+* Ajouter un fonction de trie pour faciliter le monitoring lorsque le nombre de caméra augmente.
+* Changer les images des grades car elles sont confondus avec des profils privé.
+* Pouvoir changer l'ordre des cartes de grades. 
+* Avoir un top3 des grades les plus hauts au dessus.
+* Avoir la possibilité d'activer toutes les caméras pour une zone. 
+  
+👉🏼 **US 10/11** : Clémentine et Ikram ont présenté une page dans laquelle elles pouvait arrêter le flux vidéo de la caméra et le faire repartir au click d'un bouton.    
+_Remarque_  : _Pas de remarques_
+
+👉🏼 **US 5** : Cécile a présenté sa page d'acceuil regroupant l'ensemble des caméras enregistrés dans la base de donnée ainsi que leur status.   
+_Remarque_ :  
+* L'Us est trop grande il faut la recouper en plus petites. 
+* Il faudrait que toutes les caméras et leur état soient sortis du menu déroulant afin que ce soit plus clair.
+* Rajouter des status pour les caméras plus précis que ON et OFF. 
+
+### Impact sur le projet et avis du client  
+  
+Suite à la dernière réunion avec le client, nous avons eu son retour sur l'état d'avancement de notre projet. Ses remarques sont les suivantes :  
+  
+**Page Acceuil** :     
+  
+📍 Eviter les cliques superflus.   
+📍 Attention au css de la page d'acceuil qui ne match pas avec le reste des pages.  
+  
+**Barre de Navigation** :  
+      
+📍 Attention à la taille des icones.  
+📍 Avoir un retour de notre position dans la barre de navigation.
+
+**Page Grades** :  
+      
+📍 Avoir un champ de recherche pour trouver une caméra dans un garde.   
+📍 Pouvoir faire un tri sur l'ordre des caméras selon différents critères tels que le nom, l'état, les notifications...  
+📍 Pouvoir activer/désactiver toutes les caméras dans les grades.  
+  
+**Enregistrement de photos** :  
+    
+📍 Compresser les images pour une application plus green.  
+📍 Exporter les images depuis un serveur.   
+  
+**Reconnaissance faciale** :     
+    
+📍 Attention que charger toutes les photos lors de la reconnaissance risque de faire ralentir l'application.  
+
+**Notes générales** :   
+   
+📍 Rapidement lancer le déploiement afin de gérer les problèmes dû au VPS. 
+📍 Faire du lintage afin de d'avoir un rapport détaillé de ce qui a été push dans Github.    
+📍 Attention de ne pas push les .env.
+
 
 
 ## Sprint Rétrospective - *Clémentine Sacré* : 
