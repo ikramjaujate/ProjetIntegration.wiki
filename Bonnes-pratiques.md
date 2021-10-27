@@ -25,3 +25,7 @@ Chaque fonction que nous utilisons devra posséder une DOC écrite au dessus de 
 
 Nous avons décidé d'utiliser le linter ESLint compatible avec VS. C'est le linter le plus populaire pour Javascript et il est personnalisable afin que l'on puisse l'adapter aux conventions de codage de React et de Node.js.
 Ce linter sera également ajouté dans le gitflow de notre groupe afin que chaque merge dans la branche "develop" fasse l'objet d'une vérification par notre linter et applique lui même ses modifications si il y a lieu d'être.
+
+## Commentaires
+
+Nous avons trouvé qu'il serait préférable de mettre quelques commentaires, sans surcharger le code, afin d'expliquer en majeure partie le fonctionnement de notre code, afin qu'un relecteur sache comprendre par lui-même le code de l'auteur du code
