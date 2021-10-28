@@ -55,28 +55,28 @@ Etant une équipe de 7 personnes ayant des horaires différents, il est difficil
 
 ## Sprint Review - *Cécile Bonnet* :
 ### Comment s'est passé la démonstration ? 
-Dans l'ensemble, la demonstration s'est bien passée. Nous avons eu des de remarques très constructives de la part des professeurs que nous avons pris en compte pour le prochain sprint. 
+Dans l'ensemble, la demonstration s'est bien passée. Nous avons eu des de remarques très constructives de la part des professeurs que nous avons prises en compte pour le prochain sprint. 
 
-👉🏼 **Démonstration du cervo-moteur** : Corentin a montré que lorsque la caméra de la webcam le reconnait, le cervo moteur fait un demi tour puis après 10s revient à sa position initial.  
+👉🏼 **Démonstration du cervo-moteur** : Corentin a montré que lorsque la caméra de la webcam le reconnait, le servo-moteur fait un demi tour puis après 10s revient à sa position initiale.  
 _Remarques_ :  
-* Il y a t'il déjà quelque chose de mis en place pour empêcher que la porte se referme sur les gens ?  
+* Y a t'il déjà quelque chose de mis en place pour empêcher que la porte se referme sur les gens ?  
 
-👉🏼 **US23** : Clémentine a présenté sa page des grades dans laquelle elle a rajouté la possibilité d'activer/désactiver les cameras d'une zone.  
+👉🏼 **US23** : Clémentine a présenté sa page des grades dans laquelle elle a rajouté la possibilité d'autoriser/refuser le garde sur les différentes caméras d'une zone.  
 _Remarques_ : 
-* Ajouter un fonction de trie pour faciliter le monitoring lorsque le nombre de caméra augmente.
-* Changer les images des grades car elles sont confondus avec des profils privé.
+* Ajouter un fonction de tri pour faciliter le monitoring lorsque le nombre de caméra augmente.
+* Changer les images des grades car elles se confondent avec des profils privés.
 * Pouvoir changer l'ordre des cartes de grades. 
 * Avoir un top3 des grades les plus hauts au dessus.
-* Avoir la possibilité d'activer toutes les caméras pour une zone. 
+* Avoir la possibilité d'autoriser toutes les caméras pour un grade. 
   
-👉🏼 **US 10/11** : Clémentine et Ikram ont présenté une page dans laquelle elles pouvait arrêter le flux vidéo de la caméra et le faire repartir au click d'un bouton.    
+👉🏼 **US 10/11** : Clémentine et Ikram ont présenté une page dans laquelle elles pouvaient arrêter le flux vidéo de la caméra et le faire repartir au clic d'un bouton.    
 _Remarque_  : _Pas de remarques_
 
-👉🏼 **US 5** : Cécile a présenté sa page d'acceuil regroupant l'ensemble des caméras enregistrés dans la base de donnée ainsi que leur status.   
+👉🏼 **US 5** : Cécile a présenté sa page d'acceuil regroupant l'ensemble des caméras enregistrées dans la base de données ainsi que leur statut.   
 _Remarque_ :  
-* L'Us est trop grande il faut la recouper en plus petites. 
+* L'US est trop grande il faut la recouper en plus petites. 
 * Il faudrait que toutes les caméras et leur état soient sortis du menu déroulant afin que ce soit plus clair.
-* Rajouter des status pour les caméras plus précis que ON et OFF. 
+* Rajouter des statuts pour les caméras plus précis que ON et OFF. 
 
 ### Impact sur le projet et avis du client  
   
@@ -84,19 +84,19 @@ Suite à la dernière réunion avec le client, nous avons eu son retour sur l'é
   
 **Page Acceuil** :     
   
-📍 Eviter les cliques superflus.   
-📍 Attention au css de la page d'acceuil qui ne match pas avec le reste des pages.  
+📍 Eviter les clic superflus.   
+📍 Attention au CSS de la page d'acceuil qui ne match pas avec le reste des pages.  
   
 **Barre de Navigation** :  
       
 📍 Attention à la taille des icones.  
-📍 Avoir un retour de notre position dans la barre de navigation.
+📍 Avoir un retour de notre position dans les pages dans la barre de navigation.
 
 **Page Grades** :  
       
 📍 Avoir un champ de recherche pour trouver une caméra dans un garde.   
 📍 Pouvoir faire un tri sur l'ordre des caméras selon différents critères tels que le nom, l'état, les notifications...  
-📍 Pouvoir activer/désactiver toutes les caméras dans les grades.  
+📍 Pouvoir autoriser/refuser toutes les caméras dans les grades.  
   
 **Enregistrement de photos** :  
     
@@ -121,7 +121,7 @@ Suite à la dernière réunion avec le client, nous avons eu son retour sur l'é
 
 🟢 La ```COMMUNICATION``` est très bonne au sein de notre groupe, nous mettons souvent en commun nos idées et nos questions ; nous nous entendons très bien, ce qui fait que nous sommes amenés à discuter très souvent, et que nous n'hésitons par à partager nos incertitudes. La plupart des US sont réalisées à plusieurs, et souvent à chaque fois avec des personnes différentes, ce qui permet à chacun de toucher un peu à tout et de se mettre au courant sur la plupart du projet.
 
-🟢 Le ```NOMBRE DE PERSONNES TRAVAILLANT SUR UNE US``` est très bien, il varie entre 1 et 3, nous essayons d'éviter de faire plus sauf cas contraire, et cette organisation nous va très bien.
+🟢 Le ```NOMBRE DE PERSONNES TRAVAILLANT SUR UNE US``` est très bien, il varie entre 1 et 3, nous essayons d'éviter de faire plus sauf cas contraire, et cette organisation nous va très bien, étant donné qu’au delà de 3 personnes, la productivité de chacun diminue. 
 
 🔴 Un point qui s'est moins bien passé, c'est la ```VERIFICATION DES BRANCHES SUR GITHUB```. Nous essayons de mettre en place le review des différentes branches, mais c'est encore nouveau pour nous, pour l'instant nous avons encore le réflexe de merge sans forcément attendre le retour de quelqu'un. Etant donné que nous travaillons généralement à plusieurs sur une US, nous sommes déjà plusieurs à passer sur le code inconsciemment, ce qui nous tente à ne pas faire vérifier le code.
 
@@ -130,7 +130,7 @@ Suite à la dernière réunion avec le client, nous avons eu son retour sur l'é
 
 ### Idées d’amélioration
 
-Notre groupe ayant déjà trouvé une bonne méthode de travail, nous n'avons par énormément de points à améliorer ;
+Notre groupe ayant déjà trouvé une bonne méthode de travail, nous n'avons pas énormément de points à améliorer ;
 
 Afin d'essayer de régler le problème de review, nous avons décidé de choisir le ```VERIFICATEUR DE CHAQUE US DES LE DEBUT DU SPRINT```, ce qui permettra au groupe qui implémente l'US de prévenir le vérificateur lorsque la branche est prête à être mergée, et de lui laisser quelques heures afin de review la branche, avant de finalement merge. 
 
@@ -138,4 +138,4 @@ Pour éviter le second problème de merge trop tard, nous nous sommes mis l'obje
 
 Comme cité ci-dessus, la plupart de nos US sont réalisées à plusieurs, or une seule personne commit les changements appliqués. Pour régler ce soucis, nous avons décidé de mettre en place un élément conseillé par Monsieur Castiaux, et c'est le fait de noter ```"Co-Authored-By" DANS LE BODY DU COMMIT```, suivi du nom et de l'adresse du co-responsable de l'US. Cela permet de voir de manière plus précise tous les participants aux différents commits.
 
-Un point qui pourrait également être amélioré est la présence de ```DAILY SCRUM MEETING```, qui est dure à maintenir étant donné que c'est compliqué de trouver des heures où nous sommes tous les 7 présents, et de plus le concept de Daily Scrum est quelque peu obsolète dans notre cas, étant donné que nous ne travaillons pas ce cours tous les jours, et que nous n'avons donc rien à montrer forcément.
+Un point qui pourrait également être amélioré est la présence de ```DAILY SCRUM MEETING```, qui est dure à maintenir étant donné que c'est compliqué de trouver des heures où nous sommes tous les 7 présents, et de plus le concept de Daily Scrum est quelque peu obsolète dans notre cas, étant donné que nous ne travaillons pas ce cours tous les jours, et que nous n'avons donc pas forcément quelque chose à montrer tous les jours.
