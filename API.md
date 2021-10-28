@@ -55,7 +55,7 @@ Différentes API à implémenter :
     <tr>
         <td>Sélectionne tous les grades avec leur ID correspondant</td>
         <td>GET</td>
-        <td>/gradesInfos</td>
+        <td>/grades-infos</td>
         <td> IdGrade, nameGrade </td>
         <td></td>
     </tr>
