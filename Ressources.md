@@ -1,13 +1,13 @@
 ## Tables des matières
-* [[Frontend - React|]]
-* [[Frontend - design|]]
-* [[Backend - Node|]]
-* [[Backend - Python|]]
-* [[DB|]]
-* [[Test|]]
-* [[DevOps|]]
-* [[Git|]]
-* [[Reste|]]
+* [[Frontend - React|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#frontend---react]]
+* [[Frontend - design|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#frontend---design]]
+* [[Backend - Node|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#backend---node]]
+* [[Backend - Python|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#backend---python]]
+* [[DB|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#db]]
+* [[Test|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#test]]
+* [[DevOps|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#devops]]
+* [[Git|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#git]]
+* [[Reste|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#reste]]
 
 ## Frontend - React
 * 1 https://www.youtube.com/watch?v=j942wKiXFu8&list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d&index=1 ➝ React
