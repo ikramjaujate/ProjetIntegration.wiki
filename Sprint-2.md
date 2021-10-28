@@ -31,10 +31,15 @@
 23. En tant qu'utilisateur, je souhaite pouvoir assigner l'action des caméras pour chaque grade afin de pouvoir gérer les permissions qu'un grade peut avoir face à chacune des caméras.<br>
 ```Durée : 3h```
 
+Total estimé : ```107h```
+<br>
+Total réel : ```100h21```
+
 ### Aspects intéressants du déroulement
 
 Le but de ce sprint est de continuer les éléments principaux du projet comme la reconnaissance et la gestion des permissions.<br>
 La création des utilisateurs est une étape indispensable pour la reconnaissance faciale et l'une des premières choses à mettre en place. <br>
+Un premier jet sur la gestion de la porte via un petit servo-moteur utilisé comme prototype.<br>
 De plus, la gestion des cameras comme par exemple allumer, éteindre et gérer les accès des cameras sont à réaliser pour ce sprint. <br>
 
 ## Daily Scrum - *Julie Fino* : 
