@@ -1,4 +1,4 @@
-## Tables des matières
+# Tables des matières
 * ❄ [[Frontend - React|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#frontend---react]]
 * ♻ [[Backend - Node|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#backend---node]]
 * 🐍 [[Backend - Python|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#backend---python]]
@@ -8,6 +8,18 @@
 * ♾ [[DevOps|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#devops]]
 * 🐱 [[Git|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#git]]
 * 🌐 [[Reste|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#reste]]
+
+
+<h5><i>Structure à respecter pour citer une source, selon les directives APA</i> : <br> 
+<u>Prénom</u>, <u>N</u>. (<u>année création</u>, <u>date création</u>). <u>Titre page</u>. <u>Nom site</u>. Consulté le <u>date de consultation</u>, à l'adresse <u>site internet</u> <br>
+<i>Si auteur inconnu</i> : <br>
+<u>Titre page</u>. (<u>année création</u>, <u>date création</u>). <u>Nom site</u>. Consulté le <u>date de consultation</u>, à l'adresse <u>site internet</u> <br><br>
+<i>Exemple</i> : <br>
+Paul, J. (2020, 2 octobre). Test. DeepL. Consulté le 29 octobre 2021, à l’adresse https://www.deepl.com/translator <br>
+<i>Ou</i> : <br>
+Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 décembre 2020, à l’adresse https://stackoverflow.com/questions/19305821/multiple-modals-overlay </h5>
+
+<br> Générateur de sources : https://www.scribbr.fr/generateur-apa/new/webpage/ ; placer le site utilisé dans l'URL, et la source se générera toute seule.
 
 
 ## ❄ Frontend - React
@@ -97,3 +109,4 @@
 ## 🌐 Reste
 * 1 https://perso.liris.cnrs.fr/pierre-antoine.champin/enseignement/algo/cours/algo/bonnes_pratiques.html ➝ Bonnes pratiques
 * 2 https://guide-api-rest.marmicode.fr/conventions-et-bonnes-pratiques/nommage ➝ Nommages des API
+* 3 Justine, D. (2019, 26 juin). Bibliographie. Scribbr. Consulté le 29 octobre 2021, à l'adresse https://www.scribbr.fr/citation-des-sources/une-bibliographie/
