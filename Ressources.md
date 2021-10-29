@@ -76,7 +76,7 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 3 https://ichi.pro/es/parte-4-node-js-express-typescript-pruebas-unitarias-con-jest-90178228844272 ➝ Unit Test NodeJs
 * 4 https://stackoverflow.com/questions/34301448/run-mocha-excluding-paths ➝ Run mocha test nodejs
 * 5 https://stackoverflow.com/questions/19941922/error-relation-does-not-exist  ➝ Git error (test)
-* 6 https://eslint.org/docs/user-guide/command-line-interface ➝ Installer ESLint  
+* 6 Command Line Interface. (s. d.). ESLint - Pluggable JavaScript Linter. Consulté le 27 octobre 2021, à l’adresse https://eslint.org/docs/user-guide/command-line-interface  
 * 7 https://github.com/marketplace/actions/run-eslint ➝ Lancer ESLint 
 * 8 https://stackoverflow.com/questions/40271230/how-to-run-eslint-fix-from-npm-script ➝ Fixer le code avec ESLint 
 * 9 https://eslint.org/docs/user-guide/configuring/configuration-files ➝ ESLint configuration fichier
