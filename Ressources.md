@@ -45,6 +45,10 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 20 https://stackoverflow.com/questions/54199264/how-can-i-use-a-function-from-another-file-in-react ➝ Utiliser une fonction depuis un autre fichier React
 * 21 https://stackoverflow.com/questions/38093760/how-to-access-a-dom-element-in-react-what-is-the-equilvalent-of-document-getele ➝ Accéder au DOM de React
 * 22 https://www.bezkoder.com/react-multiple-image-upload-with-preview/ ➝ Upload image in React
+* 23 Reese, E., & Cox, A. (2021, 28 avril). Build web apps with ReactJS. OpenClassrooms. Consulté le 29 octobre 2021, à l’adresse https://openclassrooms.com/fr/courses/4286486-build-web-apps-with-reactjs
+* 24 React.Component. (s. d.). React. Consulté le 29 octobre 2021, à l’adresse https://reactjs.org/docs/react-component.html
+* 25 Faire remonter l’état. (s. d.). React. Consulté le 29 octobre 2021, à l’adresse https://fr.reactjs.org/docs/lifting-state-up.html
+* 26 How can I change value of prop in react? (2017, 13 juin). Stack Overflow. Consulté le 29 octobre 2021, à l’adresse https://stackoverflow.com/questions/44519475/how-can-i-change-value-of-prop-in-react
 
 ## ♻ Backend Node
 * 1 https://javascript.plainenglish.io/how-to-write-postgresql-queries-for-node-js-714393c3fc04 ➝ Postgresql dans Node js
