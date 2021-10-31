@@ -10,6 +10,6 @@ Nous possédons actuellement 5 tables ;
 
 Schéma de la base de données :
 
-![DB schema](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/SchemaDB5.PNG)
+![DB schema](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/SchemaDB7.PNG)
 
 Nous aurons également une autre base de données, anonymisée. Pour l'instant, nous avons décidé que la table anonymisée pointerait sur la table non anonymisée, plutôt que d'être une copie de cette dernière, mais cette décision peut encore évoluer.
