@@ -1,0 +1,3 @@
+- review avant les merges
+- co-auhtored-by
+- workflow yml actions permettant d'automatiser les tests
