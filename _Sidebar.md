@@ -76,6 +76,7 @@
 
 <h1> Devops </h1>
 
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Devops">Devops</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-de-la-mise-en-pratique-de-Scrum-et-du-travail-d'%C3%A9quipe"> Analyse de la mise en pratique de Scrum et du travail d'équipe </a>
 
 <h1> GDPR </h1>
