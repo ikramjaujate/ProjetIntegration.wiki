@@ -3,6 +3,9 @@
 
 * <a href="https://trello.com/b/pb6Ctg5a/projet-dint%C3%A9gration"> Gestionnaire de tâches </a>
 * <a href="https://clockify.me/dashboard"> Gestionnaire de temps </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources"> Gestionnaire de sources</a>
+* [[Vidéo de présentation|]]
+* [[Application|]]
 
 <h1> Projet </h1>
 
@@ -62,7 +65,6 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> API </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Schéma-réseau"> Schéma Réseau </a>
 
 <h1> Testing </h1>
 
