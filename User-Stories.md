@@ -499,16 +499,13 @@ je souhaite avoir un indicateur après ma reconnaissance faciale <br>
 
 ```
 Système permettant d'avoir un retour concernant la reconnaissance faciale, afin de savoir si 
-celle-ci a échoué, si celle-ci a réussi et si je suis autorisé ou non à passer dans le cas où la 
-reconnaissance réussi.
+celle-ci a échoué, ou si celle-ci a réussi et que je suis autorisé à passer.
 Il existe donc 3 résultat possible.
-Ce retour se fera, pour l'instant, par des LEDs de couleur, et selon le résultat de la 
-reconnaissance faciale, la LED avec la couleur adéquate s'allume.
+Ce retour se fera, pour l'instant, par des LEDs de couleur, et selon le résultat de la reconnaissance 
+faciale, la LED avec la couleur adéquate s'allume.
 Différents résultats possibles :
   Vert = autorisé
-  Rouge = refusé
-  Bleu = inconnu
-  Rien = pas de reconnaissance faite
+  Rouge = refusé ou inconnu
 ```
 
 * 📌 ```Tâches techniques et non techniques``` : 
@@ -516,7 +513,6 @@ Différents résultats possibles :
 ```
   - Connecté le Raspberry à une LED verte
   - Connecté le Raspberry à une LED rouge
-  - Connecté le Raspberry à une LED bleu
   - Lier le résultat de la reconnaissance faciale aux LEDs
 ```
 
@@ -527,10 +523,6 @@ Différents résultats possibles :
   autorisé, la LED verte s'allume.
   - En tant qu'utilisateur, je m’attends à ce que lorsque la caméra me reconnaisse et que je suis 
   refusé, la LED rouge s'allume.
-  - En tant qu'utilisateur, je m’attends à ce que lorsque la caméra ne me reconnaisse pas, la LED 
-  bleue s'allume.
-  - En tant qu'utilisateur, je m’attends à ce que lorsqu'il n'y a personne devant la caméra, les 
-  LEDs soient toutes éteintes.
 ```
 
 * 👥 ```Responsables``` : Analyste *Clémentine, Corentin* - Principal *Corentin, Ikram, Clémentine*  - Vérificateur  *Julie*
