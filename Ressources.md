@@ -119,3 +119,4 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 1 https://perso.liris.cnrs.fr/pierre-antoine.champin/enseignement/algo/cours/algo/bonnes_pratiques.html ➝ Bonnes pratiques
 * 2 https://guide-api-rest.marmicode.fr/conventions-et-bonnes-pratiques/nommage ➝ Nommages des API
 * 3 Justine, D. (2019, 26 juin). Bibliographie. Scribbr. Consulté le 29 octobre 2021, à l'adresse https://www.scribbr.fr/citation-des-sources/une-bibliographie/
+* 4 Enlever le fond d’une image. (s. d.). PicWish. Consulté le 4 novembre 2021, à l’adresse https://picwish.com/fr/
