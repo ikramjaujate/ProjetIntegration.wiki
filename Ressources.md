@@ -111,6 +111,10 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 4 https://stackoverflow.com/questions/66134691/running-postgres-in-github-actions-to-test-my-go-api ➝ GitHub Actions
 * 5 https://remarkablemark.org/blog/2021/03/14/setup-postgresql-in-github-actions/ ➝ GitHub Actions + PostgreSQL
 * 6 https://docs.github.com/es/github/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors ➝ Co-Authored git
+* 7 Großgarten, G. (2021, 21 janvier). Copy a folder to a remote server using SSH. GitHub. Consulté le 4 novembre 2021, à l’adresse https://github.com/garygrossgarten/github-action-scp
+* 8 Wu, B.-Y. (2020, 17 novembre). GitHub Actions for executing remote ssh commands. GitHub. Consulté le 4 novembre 2021, à l’adresse https://github.com/appleboy/ssh-action
+* 9 Maiorana, C. (2021, 26 octobre). How to Add SSH Keys to Your GitHub Account. InMotion Hosting. Consulté le 4 novembre 2021, à l’adresse https://www.inmotionhosting.com/support/server/ssh/how-to-add-ssh-keys-to-your-github-account/
+* 10 Liew, Z. (2021, 17 mars). Deploying to a server via SSH and Rsync in a Github Action. Zellwk. Consulté le 4 novembre 2021, à l’adresse https://zellwk.com/blog/github-actions-deploy/
 
 ## 🔌 Electronique
 * 1 Pi Fr, R. (2020, 14 janvier). Allumer et éteindre une LED avec la Raspberry Pi et Python. Raspberry Pi FR. Consulté le 1 novembre 2021, à l’adresse https://raspberry-pi.fr/led-raspberry-pi/
