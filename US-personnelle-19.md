@@ -52,7 +52,7 @@ Et que la caméra s'éteint après passage
 
 Le responsable de cette tache est Alexandre . 
 Personne en charge de la validation : 
-Durée : 5H
+Durée : 10H
 
 Taches techniques 
 
@@ -60,5 +60,4 @@ Taches techniques
 
 Maquette
 
-Responsable et durée 
-5 H alexandre
+Pas de maquette disponible 
