@@ -57,10 +57,18 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 2 https://nodejs.org/en/knowledge/errors/what-is-try-catch/ ➝ Try catch Node js
 * 3 https://expressjs.com/en/guide/error-handling.html ➝ Try catch Express Node js
 * 4 https://stackoverflow.com/questions/52019021/how-to-import-and-export-files-in-nodejs ➝ Importer fichier contenant API dans node.js
+* 5 Parekh, D. (2020, 10 décembre). Connecting Flask with Node.js. - Javarevisited. Medium. Consulté le 6 novembre 2021, à l’adresse https://medium.com/javarevisited/connecting-flask-with-node-js-7b9d823ca923
+* 6 npm install errors out preinstall script. (2020, 15 juillet). Stack Overflow. Consulté le 6 novembre 2021, à l’adresse https://stackoverflow.com/questions/62913077/npm-install-errors-out-preinstall-script
+* 7 How to solve npm error « npm ERR ! code ELIFECYCLE ». (2017, 17 février). Stack Overflow. Consulté le 6 novembre 2021, à l’adresse https://stackoverflow.com/questions/42308879/how-to-solve-npm-error-npm-err-code-elifecycle
+* 8 What does the ELIFECYCLE Node.js error mean? (2015, 10 juin). Stack Overflow. Consulté le 6 novembre 2021, à l’adresse https://stackoverflow.com/questions/30744964/what-does-the-elifecycle-node-js-error-mean/42429684
+* 9 Upgrading Node.js to latest version. (2012, 9 avril). Stack Overflow. Consulté le 6 novembre 2021, à l’adresse https://stackoverflow.com/questions/10075990/upgrading-node-js-to-latest-version
+* 10 Tang, R. (2019, 10 novembre). How to install Node JS and NPM on the Raspberry Pi. MakerSupplies Singapore. Consulté le 6 novembre 2021, à l’adresse https://www.makersupplies.sg/blogs/tutorials/how-to-install-node-js-and-npm-on-the-raspberry-pi
+* 11 How to remove nodejs from Ubuntu 16.04? (2016, 12 juin). Ask Ubuntu. Consulté le 6 novembre 2021, à l’adresse https://askubuntu.com/questions/786015/how-to-remove-nodejs-from-ubuntu-16-04
 
 ## 🐍 Backend Python
 * 1 https://stackoverflow.com/questions/29882642/how-to-run-a-flask-application ➝ Lancer une application flask
 * 2 https://www.reddit.com/r/flask/comments/gcugx4/closing_opencv_webcam_in_flask/ ➝ Eteindre caméra openCV avec flask
+* 3 Is there a different way to check camera status than cv2.videocapture? (2019, 29 septembre). Stack Overflow. Consulté le 6 novembre 2021, à l’adresse https://stackoverflow.com/questions/58156557/is-there-a-different-way-to-check-camera-status-than-cv2-videocapture
 
 ## 🎨 Frontend - design
 * 1 https://www.youtube.com/watch?v=eow125xV5-c ➝ Bootstrap
@@ -118,6 +126,7 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 
 ## 🔌 Electronique
 * 1 Pi Fr, R. (2020, 14 janvier). Allumer et éteindre une LED avec la Raspberry Pi et Python. Raspberry Pi FR. Consulté le 1 novembre 2021, à l’adresse https://raspberry-pi.fr/led-raspberry-pi/
+* 2 How to detect state of GPIO Pin in Python. (2016, août 21). Raspberry Pi Stack Exchange. Consulté le 6 novembre 2021, à l’adresse https://raspberrypi.stackexchange.com/questions/53778/how-to-detect-state-of-gpio-pin-in-python
 
 ## 🌐 Reste
 * 1 https://perso.liris.cnrs.fr/pierre-antoine.champin/enseignement/algo/cours/algo/bonnes_pratiques.html ➝ Bonnes pratiques
