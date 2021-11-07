@@ -39,7 +39,6 @@ Alors on s'assure que la porte reste fermé
 Et que la caméra s'éteint après passage
 
 _Scénario 3 : Le capteur détecte un mouvement mais la caméra ne s'allume pas
-***
 
 Etant donné que le capteur détecte un mouvement 
 Et que la caméra ne s'allume pas 
@@ -60,9 +59,6 @@ Connecter le capteur au rasperryPi
 Mettre en relation le capteur et les autres plugin du rasperry 
 Faire fonctionner le capteur de mouvement
 Régler la sensibilité du capteur de mouvement
-
-## Maquette
-
 
 ## Prérequis 
 
