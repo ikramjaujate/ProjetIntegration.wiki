@@ -123,6 +123,7 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 8 Wu, B.-Y. (2020, 17 novembre). GitHub Actions for executing remote ssh commands. GitHub. Consulté le 4 novembre 2021, à l’adresse https://github.com/appleboy/ssh-action
 * 9 Maiorana, C. (2021, 26 octobre). How to Add SSH Keys to Your GitHub Account. InMotion Hosting. Consulté le 4 novembre 2021, à l’adresse https://www.inmotionhosting.com/support/server/ssh/how-to-add-ssh-keys-to-your-github-account/
 * 10 Liew, Z. (2021, 17 mars). Deploying to a server via SSH and Rsync in a Github Action. Zellwk. Consulté le 4 novembre 2021, à l’adresse https://zellwk.com/blog/github-actions-deploy/
+* 11 Git Tutorial => Show the total number of commits per author. (s. d.). RIPTutorial. Consulté le 7 novembre 2021, à l’adresse https://riptutorial.com/git/example/25510/show-the-total-number-of-commits-per-author
 
 ## 🔌 Electronique
 * 1 Pi Fr, R. (2020, 14 janvier). Allumer et éteindre une LED avec la Raspberry Pi et Python. Raspberry Pi FR. Consulté le 1 novembre 2021, à l’adresse https://raspberry-pi.fr/led-raspberry-pi/
@@ -133,3 +134,4 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 2 https://guide-api-rest.marmicode.fr/conventions-et-bonnes-pratiques/nommage ➝ Nommages des API
 * 3 Justine, D. (2019, 26 juin). Bibliographie. Scribbr. Consulté le 29 octobre 2021, à l'adresse https://www.scribbr.fr/citation-des-sources/une-bibliographie/
 * 4 Enlever le fond d’une image. (s. d.). PicWish. Consulté le 4 novembre 2021, à l’adresse https://picwish.com/fr/
+* 5 L., L. (2021, 18 octobre). How to Generate SSH Keys on PuTTY. Hostinger Tutorials. Consulté le 6 novembre 2021, à l’adresse https://www.hostinger.com/tutorials/vps/how-to-generate-ssh-keys-on-putty
