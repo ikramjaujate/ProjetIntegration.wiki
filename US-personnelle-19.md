@@ -9,11 +9,9 @@ Si la personne est reconnue, la porte s'ouvre en conséquence . Néanmoins si el
 
 ## Critères d'acceptation :
 
-- Détecteur de mouvement
-- La caméra s'allume
-- La caméra s'éteint
+* En tant qu'utilsateur, lorsque que je me présente devant la caméra je m'attends à ce que la caméra s'allume pour qu'elle puisse effectuer la reconnaissance faciale.
 
-
+* En tant qu'utilsateur, lorsque je m'éloigne de point de detecté je m'attends à ce que la caméra s'éteint jusqu'au prochain mouvement.
 
 
 ## Exemple générique : 
@@ -48,13 +46,20 @@ Lorsque la personne veut entrer
 Alors on s'assure que la porte s'ouvre manuellement
 Et que la caméra s'éteint après passage
 
+
 ## Responsable 
 
 Le responsable de cette tache est Alexandre . 
 Personne en charge de la validation : 
 Durée : 10H
 
-Taches techniques 
+## Taches techniques 
+
+Connecter le capteur au rasperryPi
+Mettre en relation le capteur et les autres plugin du rasperry 
+Faire fonctionner le capteur de mouvement
+Régler la sensibilité du capteur de mouvement
+Modifier la page des caméras afin de couper le flux vidéo et la caméra sans devoir raffraichir la page
 
 
 
