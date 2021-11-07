@@ -344,9 +344,7 @@ je souhaite recevoir des photos des personnes se trouvant devant la caméra <br>
 ```
 Système permettant de recevoir l'image prise lorsque l’on prend une photo la caméra en live. 
 L’utilisateur reçoit une notification lui précisant que la photo a bien été prise, et qu’il peut 
-la visualiser dans la page adéquate. De plus, la notification possède le lien allant vers la page 
-contenant les photos prises par l'utilisateur depuis le début. Dans la notification se trouve 
-également la photo tout juste prise, que l'utilisateur peut donc visualiser en grand, en cliquant dessus. 
+la visualiser.
 ```
 
 * 📌 ```Tâches techniques et non techniques``` : 
@@ -354,7 +352,8 @@ contenant les photos prises par l'utilisateur depuis le début. Dans la notifica
 ```
   - Placer une notification lorsque l'utilisateur prend une photo
   - Placer l'image toute juste prise dans la notification
-  - Placer le lien de la page contenant les photos prises depuis le début
+  - Cliquer sur la photo prise
+  - Modal affichant l'image prise
 ```
 
 * 🔓 ```Critères d'acceptation``` :
@@ -366,11 +365,6 @@ contenant les photos prises par l'utilisateur depuis le début. Dans la notifica
   capture photo, je puisse visionner la photo en question depuis la notification.
   - En tant qu'utilisateur, je m’attends à ce que lorsque je clique sur l'image contenue dans la
   notification de confirmation, l'image s'agrandisse et prenne tout mon écran.
-  - En tant qu'utilisateur, je m’attends à ce que lorsque je reçois une notification confirmant 
-  ma capture photo, la notification contienne un lien vers la page possédant toutes les photos que j'ai prise depuis le début.
-  - En tant qu'utilisateur, je m’attends à ce que lorsque je prends une photo de la caméra et 
-  que celle-ci échoue, je reçoive une notification d'erreur.
-
 ```
 
 * 👥 ```Responsables``` : Analyste *Clémentine, Ikram* - Principal *Ikram, Clémentine* - Vérificateur *Corentin*
