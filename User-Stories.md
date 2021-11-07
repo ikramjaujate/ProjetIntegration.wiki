@@ -455,6 +455,28 @@ Il doit être possible d'allumer sa caméra à distance en appuyant sur un bouto
 je souhaite être informé lorsque ma caméra s’éteint <br>
 > afin de pouvoir la réactiver. 3h
 
+<details><summary>Détails de la user story</summary><hr>
+
+Analyste : *Julie*
+Principal : *Julie, Alexandre*
+Vérificateur : *Corentin*
+
+Durée estimée
+----------------
+3 heures
+
+Description :
+----------------
+Lorsque la caméra s'éteint (déconnection) abruptement, l'utilisateur reçoit une notification le prévenant afin qu'il puisse la réactiver le plus rapidement possible.
+
+Critères d'acceptation 
+----------------
+- En tant qu'utilisateur, je m’attends à ce que je le système remarque que la caméra est déconnectée.
+- En tant qu'utilisateur, je m’attends à ce que je reçoit une notification lorsque la caméra se déconnecte.
+- En tant qu'utilisateur, je m’attends à ce que lorsqu'il y a un indicateur rouge à côte de ma caméra, celle-ci soit déconnectée.
+
+<hr></details>
+
 ### 15. Aspect physique de la caméra sécurisé
 > En tant qu’utilisateur, <br>
 > je souhaite que l’accès physique à la caméra soit sécurisé <br>
