@@ -59,10 +59,11 @@ Connecter le capteur au rasperryPi
 Mettre en relation le capteur et les autres plugin du rasperry 
 Faire fonctionner le capteur de mouvement
 Régler la sensibilité du capteur de mouvement
-Modifier la page des caméras afin de couper le flux vidéo et la caméra sans devoir raffraichir la page
+
+## Maquette
 
 
+## Prérequis 
 
-Maquette
-
-Pas de maquette disponible 
+* La caméra est connecter au rasperry
+* Le rasperry est fonctionnel
