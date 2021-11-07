@@ -21,7 +21,7 @@ Si la personne est reconnue, la porte s'ouvre en conséquence . Néanmoins si el
 * Afin de me reconnaître 
 
 
-Scénario 1 : Le capteur détecte un mouvement d'une personne reconnue (scénario générique)
+_Scénario 1 : Le capteur détecte un mouvement d'une personne reconnue (scénario générique)_
 
 Etant donné que le capteur détecte un mouvement 
 Et que le visage est reconnu
@@ -30,7 +30,7 @@ Lorsque la personne veut rentré
 Alors la porte s'ouvre à la personne
 Et que la caméra s'éteint après passage
 
-Scénario 2 : Le capteur détecte un mouvement d'un inconnu
+_Scénario 2 : Le capteur détecte un mouvement d'un inconnu_
 
 Etant donné que le capteur détecte un mouvement 
 Et que le visage n'est pas reconnu 
@@ -38,7 +38,7 @@ Lorsque la personne veut entrer
 Alors on s'assure que la porte reste fermé 
 Et que la caméra s'éteint après passage
 
-Scénario 3 : Le capteur détecte un mouvement mais la caméra ne s'allume pas 
+_Scénario 3 : Le capteur détecte un mouvement mais la caméra ne s'allume pas _
 
 Etant donné que le capteur détecte un mouvement 
 Et que la caméra ne s'allume pas 
