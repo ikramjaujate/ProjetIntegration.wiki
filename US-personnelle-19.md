@@ -38,7 +38,7 @@ Lorsque la personne veut entrer
 Alors on s'assure que la porte reste fermé 
 Et que la caméra s'éteint après passage
 
-_Scénario 3 : Le capteur détecte un mouvement mais la caméra ne s'allume pas
+_Scénario 3 : Le capteur détecte un mouvement mais la caméra ne s'allume pas_
 
 Etant donné que le capteur détecte un mouvement 
 Et que la caméra ne s'allume pas 
