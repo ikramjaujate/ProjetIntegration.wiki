@@ -11,9 +11,7 @@ Un Rasberry Pi comporte déjà de nombreux modules préinstallés. Comme le réc
 
 
 # Schéma réseau :
-![Network Schema](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/SchemaReseauV6.png)
-
-Le schéma est encore amené à changer, au niveau des IPs ainsi que des éléments présents sur le schéma.
+![Network Schema](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/SchemaReseauV9.png)
 
 
 # Schéma électronique du projet : 
