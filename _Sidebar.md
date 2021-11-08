@@ -96,6 +96,8 @@
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Manuel-d'installation"> Manuel d'installation</a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Manuel-du-raspberry"> Manuel d'utilisation du raspberry</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Mode-emploi-SSH-pour-l'équipe"> Mode emploi SSH pour l'équipe</a>
+
 <h1> Ressources </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources">Sources</a>
