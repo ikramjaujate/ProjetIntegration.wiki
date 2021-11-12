@@ -104,6 +104,24 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 17 https://eslint.org/docs/rules/no-plusplus ➝ ESlint paramètre no-plusplus
 * 18 https://eslint.org/docs/rules/consistent-return ➝ ESlint paramètre concistent-return
 * 19 https://eslint.org/docs/rules/no-undefined ➝ ESlint paramètre no-undefined
+* 20 Hoff, N. (2017, 9 février). React et les tests unitaires. Developpez.com. Consulté le 11 novembre 2021, à l’adresse https://soat.developpez.com/tutoriels/javascript/test-unitaires-applications-react/
+* 21 Ikechi, F. (2020, 29 septembre). Tests unitaires dans les applications natives React. Blog ARC Optimizer. Consulté le 11 novembre 2021, à l’adresse https://blog.arcoptimizer.com/tests-unitaires-dans-les-applications-natives-react
+* 22 Gerschau, F. (s. d.). Unit testing React - What you need to know. felixgerschau. Consulté le 11 novembre 2021, à l’adresse https://felixgerschau.com/unit-testing-react-introduction/#tools-what-you-need-to-get-started-with-unit-tests-in-react
+* 23 Enzyme. (2021, 17 septembre). GitHub - enzymejs/enzyme: JavaScript Testing utilities for React. GitHub. Consulté le 11 novembre 2021, à l’adresse https://github.com/enzymejs/enzyme
+* 24 A Guide to Unit Testing in React. (2020, 22 novembre). NerdyCode. Consulté le 11 novembre 2021, à l’adresse https://www.nerdycode.com/unit-testing-react-guide/
+* 25 Malikkides, O. (2020, 23 janvier). How to (unit) test in React. Medium. Consulté le 11 novembre 2021, à l’adresse https://itnext.io/how-to-unit-test-in-react-72e911e2b8d
+* 26 Pasek, C. (2019, 30 septembre). Créer et tester vos composants React avec Jest enzyme. Blog Ineat. Consulté le 11 novembre 2021, à l’adresse https://blog.ineat-group.com/2019/09/creer-et-tester-vos-composants-react-avec-jest-enzyme/
+* 27 Mus, M. (2019, 1 avril). React Avec Jest & Enzyme. Le Programmeur Marocain. Consulté le 11 novembre 2021, à l’adresse https://leprogrammeurmarocain.com/react-jest-et-enzyme/
+* 28 Bekkhus, S. (2021, 13 septembre). Expect · Jest. Jest. Consulté le 11 novembre 2021, à l’adresse https://jestjs.io/docs/expect
+* 29 Enzyme. (2021, 17 septembre). GitHub - enzymejs/enzyme: JavaScript Testing utilities for React. GitHub. Consulté le 11 novembre 2021, à l’adresse https://github.com/enzymejs/enzyme
+* 30 Wieruch, R. (2019, 16 juillet). How to test React with Jest. Rwieruch. Consulté le 11 novembre 2021, à l’adresse https://www.robinwieruch.de/react-testing-jest/
+* 31 Test styled component with Jest-Enzyme. (2019, 4 janvier). Stack Overflow. Consulté le 11 novembre 2021, à l’adresse https://stackoverflow.com/questions/54037054/test-styled-component-with-jest-enzyme
+* 32 Testing React Styled Components with Jest & Enzyme | Neon. (2017, août 23). Neon. Consulté le 11 novembre 2021, à l’adresse https://weareneon.com/blog/react-styled-jest-enzyme/
+* 33 Pourquoi getComputedStyle () dans un test JEST renvoie des résultats différents aux styles calculés dans Chrome / Firefox DevTools. (2019, 18 décembre). It-Swarm. Consulté le 11 novembre 2021, à l’adresse https://www.it-swarm-fr.com/fr/javascript/pourquoi-getcomputedstyle-dans-un-test-jest-renvoie-des-resultats-differents-aux-styles-calcules-dans-chrome-firefox-devtools/814682291/
+* 34 Enzyme. (s. d.). Shallow Rendering · Enzyme. Consulté le 11 novembre 2021, à l’adresse https://enzymejs.github.io/enzyme/docs/api/shallow.html
+* 35 Jest utilities for Styled Components. (2021, 9 novembre). GitHub. Consulté le 11 novembre 2021, à l’adresse https://github.com/styled-components/jest-styled-components
+* 36 How to use enzyme ShallowWrapper to find a React Component stored as a prop in another React Component? (2017, août 23). Stack Overflow. Consulté le 11 novembre 2021, à l’adresse https://stackoverflow.com/questions/45849936/how-to-use-enzyme-shallowwrapper-to-find-a-react-component-stored-as-a-prop-in-a
+
 
 ## ♾ DevOps
 * 1 https://semaphoreci.com/cicd ➝ Continuous Integration
