@@ -119,3 +119,22 @@
 
 </details>
 
+
+## ```Sources Sécurité```
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* (1) ImmuniWeb. (s. d.). Website scanner en ligne. Consulté le 8 novembre 2021, à l’adresse https://www.immuniweb.com/
+* (2) Sucuri. (s. d.). Website scanner en ligne. Consulté le 8 novembre 2021, à l’adresse https://sitecheck.sucuri.net/
+* (3) Pentest-Tools.com. (s. d.). Website Scanner Online - Find Site Vulnerabilities Fast. Pentest-Tools. Consulté le 9 novembre 2021, à l’adresse https://pentest-tools.com/website-vulnerability-scanning/website-scanner
+* (4) Cloudflare. (s. d.). Qu’est-ce qu’un WAF ? - Le pare-feu applicatif Web expliqué. Consulté le 8 novembre 2021, à l’adresse https://www.cloudflare.com/fr-fr/learning/ddos/glossary/web-application-firewall-waf/
+* (5) MDN Web Docs. (2021, 26 septembre). Content-Security-Policy. Consulté le 8 novembre 2021, à l’adresse https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy
+* (6) Oracle France. (s. d.). Qu’est-ce qu’un WAF ? Consulté le 8 novembre 2021, à l’adresse https://www.oracle.com/fr/security/waf-definition-pare-feu.html
+* (7) Dev, A. (2019, 12 juillet). How to make your NodeJS application or API secure. Medium. Consulté le 11 novembre 2021, à l’adresse https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
+* (8) Walsh, D. (2017, 12 juin). Two-Factor Authentication with Node.js. David Walsh Blog. Consulté le 11 novembre 2021, à l’adresse https://davidwalsh.name/2fa
+* (9) Almasi, F. (2020, 10 février). How to Set Up Protected Routes in Your React Application. Medium. Consulté le 11 novembre 2021, à l’adresse https://javascript.plainenglish.io/how-to-set-up-protected-routes-in-your-react-application-a3254deda380
+* (10) Perris, R. (2020, 28 octobre). 10 React security best practices. Snyk. Consulté le 11 novembre 2021, à l’adresse https://snyk.io/blog/10-react-security-best-practices/
+* (11) Swadia, S. (2021, 28 octobre). How to Secure Your React.js Application. FreeCodeCamp.Org. Consulté le 11 novembre 2021, à l’adresse https://www.freecodecamp.org/news/best-practices-for-security-of-your-react-js-application/
+
+</details>
