@@ -64,6 +64,9 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 9 Upgrading Node.js to latest version. (2012, 9 avril). Stack Overflow. Consulté le 6 novembre 2021, à l’adresse https://stackoverflow.com/questions/10075990/upgrading-node-js-to-latest-version
 * 10 Tang, R. (2019, 10 novembre). How to install Node JS and NPM on the Raspberry Pi. MakerSupplies Singapore. Consulté le 6 novembre 2021, à l’adresse https://www.makersupplies.sg/blogs/tutorials/how-to-install-node-js-and-npm-on-the-raspberry-pi
 * 11 How to remove nodejs from Ubuntu 16.04? (2016, 12 juin). Ask Ubuntu. Consulté le 6 novembre 2021, à l’adresse https://askubuntu.com/questions/786015/how-to-remove-nodejs-from-ubuntu-16-04
+* 12 npm : axios. (2021, 25 octobre). Npm. Consulté le 11 novembre 2021, à l’adresse https://www.npmjs.com/package/axios
+* 13 Adaobi, A. (2021, 27 octobre). Making HTTP Requests in Node.js with node-fetch. Stack Abuse. Consulté le 11 novembre 2021, à l’adresse https://stackabuse.com/making-http-requests-in-node-js-with-node-fetch/
+
 
 ## 🐍 Backend Python
 * 1 https://stackoverflow.com/questions/29882642/how-to-run-a-flask-application ➝ Lancer une application flask
