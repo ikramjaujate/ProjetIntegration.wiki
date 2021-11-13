@@ -66,7 +66,12 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 11 How to remove nodejs from Ubuntu 16.04? (2016, 12 juin). Ask Ubuntu. Consulté le 6 novembre 2021, à l’adresse https://askubuntu.com/questions/786015/how-to-remove-nodejs-from-ubuntu-16-04
 * 12 npm : axios. (2021, 25 octobre). Npm. Consulté le 11 novembre 2021, à l’adresse https://www.npmjs.com/package/axios
 * 13 Adaobi, A. (2021, 27 octobre). Making HTTP Requests in Node.js with node-fetch. Stack Abuse. Consulté le 11 novembre 2021, à l’adresse https://stackabuse.com/making-http-requests-in-node-js-with-node-fetch/
-
+* 14 Dechalert, A. (2021, 23 juin). What is Helmet.js & Why it is a Security Best Practice For Express.js. SecureCoding. Consulté le 13 novembre 2021, à l’adresse https://www.securecoding.com/blog/using-helmetjs/
+* 15 Refused to execute inline script because it violates the following Content Security Policy directive · Issue #801 · phonegap/phonegap-app-desktop. (2017, 11 mai). GitHub. Consulté le 13 novembre 2021, à l’adresse https://github.com/phonegap/phonegap-app-desktop/issues/801
+* 16 Bipin Mistry, B. (2018, 30 juillet). Fasten your Helmet.js (Part 2) : Locking down your Content-Security-Policy. Veracode. Consulté le 13 novembre 2021, à l’adresse https://www.veracode.com/blog/secure-development/fasten-your-helmetjs-part-2-locking-down-your-content-security-policy
+* 17 Helmet. (s. d.). Helmet. Consulté le 13 novembre 2021, à l’adresse https://helmetjs.github.io/
+* 18 Manandhar, G. (2021, 8 janvier). Express Helmet : the must-have seatbelt for a secure Node.js application. Geshan’s Blog. Consulté le 13 novembre 2021, à l’adresse https://geshan.com.np/blog/2021/01/nodejs-express-helmet/
+* 19 Analyse your HTTP response headers. (s. d.). Security Headers. Consulté le 13 novembre 2021, à l’adresse https://securityheaders.com/
 
 ## 🐍 Backend Python
 * 1 https://stackoverflow.com/questions/29882642/how-to-run-a-flask-application ➝ Lancer une application flask
