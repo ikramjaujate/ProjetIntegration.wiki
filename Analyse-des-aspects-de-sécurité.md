@@ -28,16 +28,19 @@ _Recommandé : la politique HSTS inclut tous les sous-domaines (<u>includeSubDom
 
 </details>
 
-<details><summary>&ensp; X-Content-Type-Options (2)(3)(7)</summary><br>
+<details><summary>&ensp; X-Content-Type-Options (2)(3)(7)(11)(12)</summary><br>
 
 ##### ☑️ Sécurité mise en place
 
-❌ **MENACE** : sniffing de type MIME, et donc risque de téléchargements clandestins 
+❌ **MENACE** : Le reniflage MIME est une technique utilisée par certains navigateurs Web pour examiner le contenu d'une ressource particulière. Le but est de déterminer le format de fichier d'une ressource. (utile dans le cas où il n'y a pas assez d'informations de métadonnées présentes pour une ressource particulière, et donc laissant ainsi la possibilité que le navigateur interprète la ressource de manière incorrecte.)
+Le reniflage MIME peut également entraîner une faille de sécurité. Cette vulnérabilité peut être assez dangereuse tant pour les propriétaires de sites que pour les visiteurs. Un attaquant peut exploiter le reniflage MIME pour envoyer une attaque XSS (Cross Site Scripting). 
 
-✅ **SOLUTION** : L'entête ```X-Content-Type-Options``` est un marqueur utilisé par le serveur pour indiquer que les types MIME annoncés dans les en-têtes Content-Type ne doivent pas être modifiés et/ou suivis. Cela permet de se détacher du sniffing de type MIME, ou, en d'autres termes, c'est une façon de dire que les webmasters savaient ce qu'ils faisaient. Cela permet de traiter le contenu de la bonne manière.
+✅ **SOLUTION** : L'entête ```X-Content-Type-Options``` est un marqueur utilisé par le serveur pour indiquer que les types MIME annoncés dans les en-têtes Content-Type ne doivent pas être modifiées et/ou suivies. Cela permet de se détacher du sniffing de type MIME. 
 
 #### Paramètres existants : 
-* ```nosniff``` : Bloque une requête si la destination de la requête est de type <u>"style" et le MIME n'est pas de type text/css</u>, ou <u>"script" et le MIME n'est pas de type JavaScript MIME type</u>, et permet le blocage de la lecture croisée pour les types MIME <u>text/html</u>, <u>text/plain</u>, <u>*/*+json</u>, ou <u>*/*+xml</u> (hors image/svg+xml).
+* ```nosniff``` : Permet de refuser le reniflage MIME (bloque une requête si la destination de la requête est de type <u>"style" et le MIME n'est pas de type text/css</u>, ou <u>"script" et le MIME n'est pas de type JavaScript MIME type</u>, et permet le blocage de la lecture croisée pour les types MIME <u>text/html</u>, <u>text/plain</u>, <u>*/*+json</u>, ou <u>*/*+xml</u> (hors image/svg+xml)). 
+
+_Recommandé : Refuser le reniflage MIME (<u>nosniff</u>)._
 
 ***
 
@@ -96,9 +99,6 @@ _Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demande
 
 > Pour vérifier ses en-têtes, on peut utiliser le site [[keycdn|https://tools.keycdn.com/curl]], ou tout simplement aller dans les en-têtes de réponse de Chrome DevTools.
 
-</details>
-
-
 (1) https://https.cio.gov/hsts/
 (2) https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options
 (3) https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options
@@ -109,5 +109,11 @@ _Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demande
 (8) https://www.keycdn.com/blog/x-xss-protection
 (9) https://www.immuniweb.com/blog/http-security-headers-application-security.html
 (10) https://thomasgriffin.com/enable-http-strict-transport-security-hsts-wordpress/
+(11) https://webhint.io/docs/user-guide/hints/hint-x-content-type-options/
+(12) https://www.keycdn.com/support/what-is-mime-sniffing
+
+</details>
+
+
 
 <h6>Toutes les sources concernant la sécurité peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-s%C3%A9curit%C3%A9]].</h6>
