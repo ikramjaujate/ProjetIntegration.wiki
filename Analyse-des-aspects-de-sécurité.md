@@ -1,3 +1,113 @@
-Coming soon
+## Mis en place
+
+## Explication
+
+<details><summary>En-têtes de sécurité HTTP (7)</summary><br>
+
+Les en-têtes de sécurité HTTP permettent d'indiquer au navigateur comment se comporter lorsqu'il traite le contenu d'un site Web. <br>
+Certaines en-têtes sont importantes à mettre en place. <br>
+
+<details><summary>&ensp; Strict Transport Security (1)(5)(6)(7)(10)</summary>
+
+##### ☑️ Sécurité mise en place
+
+❌ **MENACE** : Si un site Web accepte une connexion via HTTP et se redirige vers HTTPS, les visiteurs peuvent d'abord communiquer avec la version non cryptée du site avant d'être redirigés. Cela crée une opportunité pour une attaque de type ```man-in-the-middle``` (rediriger un visiteur vers un site malveillant plutôt que la version sécurisée du site d'origine).
+
+✅ **SOLUTION** : L'en-tête HTTP ```Strict Transport Security``` (HSTS) informe le navigateur qu'il ne doit jamais charger un site en utilisant HTTP et qu'il doit automatiquement convertir toutes les tentatives d'accès au site en utilisant HTTP en requêtes HTTPS. <br><br>
+
+#### Paramètres existants :
+* ```max-age=<expire-time>``` : temps (en secondes) pendant lequel le navigateur doit se souvenir qu'un site ne peut être consulté qu'en utilisant HTTPS. <br>
+* ```includeSubDomains Facultatif``` : Si paramètre spécifié, cette règle s'applique également à tous les sous-domaines du site. <br>
+* ```preload Facultatif``` : Permet d'ajouter le site à une liste de domaines préremplie, ce qui permet d'éviter le site d'être vulnérable aux attaques MITM (man-in-the-middle) lors de la première visite d'un visiteur (ce qui est le cas si ce paramètre n'est pas précisé). Ce paramètre doit être mis sur le domaine principal, et pas un sous-domaine. <br>
+
+_Recommandé : la politique HSTS inclut tous les sous-domaines (<u>includeSubDomains</u>), indique une volonté d'être "préchargée" (<u>preload</u>) dans les navigateurs, et a une durée d'au moins un an (<u>max-age=31536000</u>), ou encore mieux, deux ans._
+
+➝ Un domaine indique aux navigateurs qu'il a activé le HSTS en renvoyant un en-tête HTTP sur une connexion HTTPS.
+
+***
+
+</details>
+
+<details><summary>&ensp; X-Content-Type-Options (2)(3)(7)</summary><br>
+
+##### ☑️ Sécurité mise en place
+
+❌ **MENACE** : sniffing de type MIME, et donc risque de téléchargements clandestins 
+
+✅ **SOLUTION** : L'entête ```X-Content-Type-Options``` est un marqueur utilisé par le serveur pour indiquer que les types MIME annoncés dans les en-têtes Content-Type ne doivent pas être modifiés et/ou suivis. Cela permet de se détacher du sniffing de type MIME, ou, en d'autres termes, c'est une façon de dire que les webmasters savaient ce qu'ils faisaient. Cela permet de traiter le contenu de la bonne manière.
+
+#### Paramètres existants : 
+* ```nosniff``` : Bloque une requête si la destination de la requête est de type <u>"style" et le MIME n'est pas de type text/css</u>, ou <u>"script" et le MIME n'est pas de type JavaScript MIME type</u>, et permet le blocage de la lecture croisée pour les types MIME <u>text/html</u>, <u>text/plain</u>, <u>*/*+json</u>, ou <u>*/*+xml</u> (hors image/svg+xml).
+
+***
+
+</details>
+
+<details><summary>&ensp; X-XSS-Protection (7)(8)</summary><br>
+
+##### ☑️ Sécurité mise en place
+
+❌ **MENACE** : Le cross-site scripting (XSS) est essentiellement un moyen d'injecter du code qui exécutera des actions dans le navigateur de l'utilisateur au nom d'un site web. Parfois, cette action est visible par l'utilisateur et parfois elle peut passer totalement inaperçue en arrière-plan. 
+
+✅ **SOLUTION** : L'en-tête ```X-XSS-Protection``` est conçu pour activer le filtre XSS intégré aux navigateurs Web modernes. Ce filtre est généralement activé par défaut, mais son utilisation permet de le renforcer. <br><br>
+
+#### Valeurs possibles 
+* ```X-XSS-Protection: 0``` = désactive le filtre XSS
+* ```X-XSS-Protection: 1``` = activer le filtre XSS, et si une attaque de type cross-site scripting est détectée, le navigateur va assainir la page, afin d'arrêter l'attaque.
+* ```X-XSS-Protection: 1; mode=block``` =  active le filtre XSS, et si une attaque de type cross-site scripting est détectée, le navigateur va empêcher le rendu de la page, afin d'arrêter l'attaque.
+
+_Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demander au navigateur de bloquer la réponse (<u>mode=block</u>) dans le cas où un script malveillant a été inséré à partir de la saisie de l'utilisateur, au lieu de l'assainir._
+
+***
+
+</details>
+
+<details><summary>&ensp; X-Frame-Options (7)</summary><br>
+
+##### ☑️ Sécurité mise en place
+
+❌ **MENACE** : 
+
+✅ **SOLUTION** : L'en-tête ```X-Frame-Options``` offre une protection contre le détournement de clics en empêchant le chargement des iframes sur le site Web en question. 
+
+***
+
+</details>
+
+<details><summary>&ensp; Expect-CT (7)</summary><br>
+
+❌ **MENACE** : 
+
+✅ **SOLUTION** : L'en-tête ```Expect-CT``` empêche l'utilisation de certificats émis à tort en permettant aux sites Web de signaler et, éventuellement, d'appliquer les exigences de transparence des certificats. Lorsque cet en-tête est activé, le site Web demande au navigateur de vérifier si le certificat apparaît ou non dans les journaux CT publics.
+
+***
+
+</details>
+
+<details><summary>&ensp; Feature-Policy (7)</summary><br>
+
+❌ **MENACE** : 
+
+✅ **SOLUTION** : L'en-tête ```Feature-Policy``` permet d'autoriser ou de refuser les fonctionnalités du navigateur, que ce soit dans son propre cadre ou dans le contenu d'un élément de cadre en ligne (<iframe>).
+
+***
+
+</details>
+
+> Pour vérifier ses en-têtes, on peut utiliser le site [[keycdn|https://tools.keycdn.com/curl]], ou tout simplement aller dans les en-têtes de réponse de Chrome DevTools.
+
+</details>
+
+
+(1) https://https.cio.gov/hsts/
+(2) https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options
+(3) https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options
+(4) https://helmetjs.github.io/
+(5) https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
+(6) https://hstspreload.org/
+(7) https://www.keycdn.com/blog/http-security-headers
+(8) https://www.keycdn.com/blog/x-xss-protection
+(9) https://www.immuniweb.com/blog/http-security-headers-application-security.html
+(10) https://thomasgriffin.com/enable-http-strict-transport-security-hsts-wordpress/
 
 <h6>Toutes les sources concernant la sécurité peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-s%C3%A9curit%C3%A9]].</h6>
