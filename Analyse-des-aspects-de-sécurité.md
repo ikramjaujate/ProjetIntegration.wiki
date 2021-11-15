@@ -120,6 +120,38 @@ _Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demande
 
 </details>
 
+<details><summary>WAF (1)(2)(3)</summary><br>
 
+❌ **MENACE** : la ```falsification intersites```, le ```cross-site-scripting``` (XSS), l'```inclusion de fichiers```, l'```injection SQL```, le ```phishing```, les ```attaques DDOS```, les ```malwares```, entre autres.
+
+✅ **SOLUTION** : Un ```Web Application Firewall``` (WAF) protège le serveur d'applications Web dans le backend des multiples attaques concernant la couche applicative (web).
+La fonction du WAF est de garantir la sécurité du serveur Web en analysant/filtrant/surveillant les paquets de requête HTTP / HTTPS et les modèles de trafic. <br>
+Le WAF examine chaque demande envoyé au serveur, avant qu’elle n’atteigne l’application, de manière à vérifier que cette demande soit en conformité avec les règles du pare-feu. <br><br>
+
+Autrement dit, le WAF est un bouclier est placé entre l'application web et Internet. Un WAF est un type de proxy inversé qui protège le serveur en faisant passer les clients par le WAF avant d'atteindre le serveur.
+
+Il est possible d'implémenter le WAF de 2 manières :
+* En software, c'est alors une application qui est installée sur le système d'exploitation 
+* En hardware, les fonctionnalités du WAF sont alors intégrées dans une solution d’appliance (= ??)
+
+Un WAF peut être mis en œuvre en tant que partie intégrante de l'application sur le même serveur ou indépendamment devant l'application en tant que proxy inverse. Un autre schéma de déploiement fréquent consiste à le cacher en utilisant le mode dit transparent (configuration en pont). Cependant, l'approche en tant que proxy inverse a probablement le plus grand potentiel pour créer une valeur ajoutée pour l'informatique d'une entreprise, car elle peut fournir des services beaucoup plus utiles que le simple filtrage. Ces solutions WAF sont comme des routeurs de réseau, mais uniquement pour le protocole http.
+
+C'est peut-être aussi la raison pour laquelle les produits WAF sous forme d'appliances réseau matérielles sont si populaires. Une solution logicielle peut faire exactement la même chose et offre en outre une plus grande souplesse en cas de changement d'échelle ou de mise à niveau. Néanmoins, cette flexibilité a un coût, car il faut exploiter une infrastructure de serveurs dédiés. Il est donc utile que l'appliance logicielle WAF soit déjà fournie avec son propre système d'exploitation (renforcé).
+
+
+
+Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politiques**. Ces politiques visent à protéger l'application contre les vulnérabilités en filtrant le trafic malveillant. <br><br>
+
+➝ Un bon WAF est un WAF pour lequel les politiques peuvent être modifiées rapidement et avec facilité, ce qui permet alors de réagir plus rapidement aux différents vecteurs d'attaque (exemple : lors d'une attaque DDoS, la limitation du débit peut être rapidement mise en œuvre en modifiant les politiques du WAF).
+
+
+(1) https://www.oracle.com/fr/security/waf-definition-pare-feu.html
+(2) https://www.cloudflare.com/fr-fr/learning/ddos/glossary/web-application-firewall-waf/
+
+(3) https://www.acrosec.jp/what-is-a-waf-used-for/?lang=en
+
+***
+
+</details>
 
 <h6>Toutes les sources concernant la sécurité peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-s%C3%A9curit%C3%A9]].</h6>
