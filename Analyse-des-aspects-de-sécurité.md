@@ -6,6 +6,102 @@ Un premier test a été réalisé afin de voir ce qui avait déjà été mis en 
 
 ## Mis en place
 
+<details><summary>En-têtes de sécurité HTTP</summary><br>
+
+<details><summary>&ensp; contentSecurityPolicy</summary><br>
+
+```js
+app.use(helmet.contentSecurityPolicy({
+  directives: {
+    ...helmet.contentSecurityPolicy.getDefaultDirectives(),
+    'default-src': ['\'self\'' , 'blob:'],
+    'object-src' : ['\'self\'', 'data:'],
+    'img-src' : ['\'self\'', 'data:'],
+    'script-src' : ['\'self\'', '\'unsafe-inline\'', '\'unsafe-eval\''],
+    'script-src-attr': ['\'self\'', '\'unsafe-inline\'', '\'unsafe-eval\''],
+  }
+}));
+```
+</details>
+
+<details><summary>&ensp; Strict-Transport-Security</summary><br>
+
+```js
+app.use(
+  helmet.hsts({
+    maxAge: 63072000, //2ans
+    includeSubDomains: true,
+    preload: false
+  })
+);
+```
+
+<i>Explications [[ici|https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9#%EF%B8%8F-s%C3%A9curit%C3%A9-mise-en-place]].</i>
+</details>
+
+<details><summary>&ensp; X-Content-Type-Options</summary><br>
+
+```js
+app.use(helmet.noSniff());
+```
+</details>
+
+<details><summary>&ensp; X-XSS-Protection</summary><br>
+
+```js
+app.use(helmet.xssFilter());
+```
+</details>
+
+<details><summary>&ensp; X-Frame-Options</summary><br>
+
+```js
+app.use(
+  helmet.frameguard({
+    action: "sameorigin",
+  })
+);
+```
+</details>
+
+<details><summary>&ensp; Referrer-Policy</summary><br>
+
+```js
+app.use(
+  helmet.referrerPolicy({
+    policy: ["strict-origin-when-cross-origin"]
+  })
+ );
+```
+</details>
+
+<details><summary>&ensp; X-Powered-By</summary><br>
+
+```js
+app.use(helmet.hidePoweredBy());
+```
+</details>
+
+<details><summary>&ensp; Permissions Policy</summary><br>
+
+```js
+app.use(permissionsPolicy({
+  features: {
+    fullscreen: ['self']
+  }
+}));
+```
+</details>
+
+<details><summary>&ensp; Expect-CT</summary><br>
+
+```js
+app.use(expectCt({ maxAge: 123 }));
+```
+</details>
+
+</details>
+
 ## Explication
 
 <details><summary>En-têtes de sécurité HTTP (7)</summary><br>
