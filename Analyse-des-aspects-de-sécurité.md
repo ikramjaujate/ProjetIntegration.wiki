@@ -4,7 +4,7 @@
 
 Un premier test a été réalisé afin de voir ce qui avait déjà été mis en place et ce qu'il manque à la sécurité de notre application web. Grâce au site Immuniweb, nous découvrons ceci : 
 
-![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/webSecurityTest1.png)
+![Première Analyse Sécurité](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/webSecurityTest1.png)
 
 Comme indiqué, aucune *politique de confidentialité* n'a été trouvée sur le site, aucun *WAF* (Web Application Firewall) n'est mis en place, certains *headers HTTP* sont manquants/mal configurés ainsi que le *CSP* (Content-Security-Policy).
 
@@ -306,3 +306,13 @@ body payload
 </details>
 
 <h6>Toutes les sources concernant la sécurité peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-s%C3%A9curit%C3%A9]].</h6>
+
+
+## Second test de l'application web (16/11/2021)
+
+<details>
+
+Une fois la sécurité de l'application web corrigée (voir les points ci-dessus), nous avons relancé un test sur le même site (Immuniweb), nous pouvons voir que la sécurité de notre application a bien été améliorée : 
+![Seconde Analyse Sécurité]() 
+
+</details>
