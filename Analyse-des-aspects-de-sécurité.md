@@ -305,6 +305,13 @@ Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politique
 ❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
  
 ✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises).
+
+Sources : 
+- https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
+- https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/
+- https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
+
+
 </details>
 
 <h6>Toutes les sources concernant la sécurité peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-s%C3%A9curit%C3%A9]].</h6>
