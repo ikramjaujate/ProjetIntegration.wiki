@@ -114,6 +114,23 @@ app.use(express.json({ limit: '10kb' }));
 ```
 </details>
 
+<details><summary>Raspberry/VPS</summary><br>
+
+Afin de sécuriser au mieux la connexion SSH, nous avons mis en place : 
+## Connexion
+1. Sécurisation via clé SSH
+1. Empêcher la connexion en root
+1. Empêcher la connexion via mot de passe
+1. Installation d'un fail2ban
+
+## Firewall
+
+Nous avons également mis en place un firewall sur notre vps.
+Différentes règles ont été introduite afin de sécurisé au mieux notre vps
+</details>
+
+
+
 ## Explication
 
 <details><summary>En-têtes de sécurité HTTP (7)</summary><br>
