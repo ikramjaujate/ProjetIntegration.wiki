@@ -8,7 +8,7 @@ Un premier test a été réalisé afin de voir ce qui avait déjà été mis en 
 
 <details><summary>En-têtes de sécurité HTTP</summary><br>
 
-<details><summary>&ensp; contentSecurityPolicy</summary><br>
+<details><summary>&ensp; Content-Security-Policy</summary><br>
 
 ```js
 app.use(helmet.contentSecurityPolicy({
@@ -36,7 +36,6 @@ app.use(
 );
 ```
 
-<i>Explications [[ici|https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9#%EF%B8%8F-s%C3%A9curit%C3%A9-mise-en-place]].</i>
 </details>
 
 <details><summary>&ensp; X-Content-Type-Options</summary><br>
@@ -82,7 +81,7 @@ app.use(helmet.hidePoweredBy());
 ```
 </details>
 
-<details><summary>&ensp; Permissions Policy</summary><br>
+<details><summary>&ensp; Permission Policy</summary><br>
 
 ```js
 app.use(permissionsPolicy({
@@ -102,6 +101,16 @@ app.use(expectCt({ maxAge: 123 }));
 
 </details>
 
+<details><summary>WAF - AFAIRE</summary><br>
+</details>
+
+<details><summary>? - AFAIRE</summary><br>
+
+```js
+app.use(express.json({ limit: '10kb' }));
+```
+</details>
+
 ## Explication
 
 <details><summary>En-têtes de sécurité HTTP (7)</summary><br>
@@ -110,8 +119,6 @@ Les en-têtes de sécurité HTTP permettent d'indiquer au navigateur comment se 
 Certaines en-têtes sont importantes à mettre en place. <br>
 
 <details><summary>&ensp; Strict Transport Security (1)(5)(6)(7)(10)</summary>
-
-##### ☑️ Sécurité mise en place
 
 ❌ **MENACE** : Si un site Web accepte une connexion via HTTP et se redirige vers HTTPS, les visiteurs peuvent d'abord communiquer avec la version non cryptée du site avant d'être redirigés. Cela crée une opportunité pour une attaque de type ```man-in-the-middle``` (rediriger un visiteur vers un site malveillant plutôt que la version sécurisée du site d'origine).
 
@@ -132,8 +139,6 @@ _Recommandé : la politique HSTS inclut tous les sous-domaines (<u>includeSubDom
 
 <details><summary>&ensp; X-Content-Type-Options (2)(3)(7)(11)(12)</summary><br>
 
-##### ☑️ Sécurité mise en place
-
 ❌ **MENACE** : Le reniflage MIME est une technique utilisée par certains navigateurs Web pour examiner le contenu d'une ressource particulière. Le but est de déterminer le format de fichier d'une ressource. (utile dans le cas où il n'y a pas assez d'informations de métadonnées présentes pour une ressource particulière, et donc laissant ainsi la possibilité que le navigateur interprète la ressource de manière incorrecte.)
 Le reniflage MIME peut également entraîner une faille de sécurité. Cette vulnérabilité peut être assez dangereuse tant pour les propriétaires de sites que pour les visiteurs. Un attaquant peut exploiter le reniflage MIME pour envoyer une attaque XSS (Cross Site Scripting). 
 
@@ -149,8 +154,6 @@ _Recommandé : Refuser le reniflage MIME (<u>nosniff</u>)._
 </details>
 
 <details><summary>&ensp; X-XSS-Protection (7)(8)</summary><br>
-
-##### ☑️ Sécurité mise en place
 
 ❌ **MENACE** : Le cross-site scripting (XSS) est essentiellement un moyen d'injecter du code qui exécutera des actions dans le navigateur de l'utilisateur au nom d'un site web. Parfois, cette action est visible par l'utilisateur et parfois elle peut passer totalement inaperçue en arrière-plan. 
 
@@ -169,14 +172,23 @@ _Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demande
 
 <details><summary>&ensp; X-Frame-Options (7)</summary><br>
 
-##### ☑️ Sécurité mise en place
-
 ❌ **MENACE** : 
 
 ✅ **SOLUTION** : L'en-tête ```X-Frame-Options``` offre une protection contre le détournement de clics en empêchant le chargement des iframes sur le site Web en question. 
 
 ***
 
+</details>
+
+<details><summary>&ensp; Referrer-Policy - AFAIRE</summary><br>
+</details>
+
+<details><summary>&ensp; X-Powered-By - AFAIRE</summary><br>
+</details>
+
+<details><summary>&ensp; Permission Policy - AFAIRE</summary><br>
+
+Upgrade de feature policy
 </details>
 
 <details><summary>&ensp; Expect-CT (7)</summary><br>
@@ -247,6 +259,11 @@ Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politique
 
 ***
 
+</details>
+
+<details><summary>? - AFAIRE</summary><br>
+
+body payload
 </details>
 
 <h6>Toutes les sources concernant la sécurité peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-s%C3%A9curit%C3%A9]].</h6>
