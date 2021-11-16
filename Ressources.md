@@ -51,6 +51,8 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 25 Faire remonter l’état. (s. d.). React. Consulté le 29 octobre 2021, à l’adresse https://fr.reactjs.org/docs/lifting-state-up.html
 * 26 How can I change value of prop in react? (2017, 13 juin). Stack Overflow. Consulté le 29 octobre 2021, à l’adresse https://stackoverflow.com/questions/44519475/how-can-i-change-value-of-prop-in-react
 * 27 Khadra, F. (s. d.). Render more than string | React-Toastify. React-Toastify. Consulté le 1 novembre 2021, à l’adresse https://fkhadra.github.io/react-toastify/render-what-you-want/
+* 28 cypress-io. (2019, 20 janvier). Bootstrap modal support seems to have regressed · Issue #3175 · cypress-io/cypress. GitHub. Consulté le 15 novembre 2021, à l’adresse https://github.com/cypress-io/cypress/issues/3175
+
 
 ## ♻ Backend Node
 * 1 https://javascript.plainenglish.io/how-to-write-postgresql-queries-for-node-js-714393c3fc04 ➝ Postgresql dans Node js
@@ -72,6 +74,11 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 17 Helmet. (s. d.). Helmet. Consulté le 13 novembre 2021, à l’adresse https://helmetjs.github.io/
 * 18 Manandhar, G. (2021, 8 janvier). Express Helmet : the must-have seatbelt for a secure Node.js application. Geshan’s Blog. Consulté le 13 novembre 2021, à l’adresse https://geshan.com.np/blog/2021/01/nodejs-express-helmet/
 * 19 Analyse your HTTP response headers. (s. d.). Security Headers. Consulté le 13 novembre 2021, à l’adresse https://securityheaders.com/
+* 20 Expect-CT - HTTP. (s. d.). MDN Web Docs. Consulté le 15 novembre 2021, à l’adresse https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expect-CT
+* 21 expect-ct. (s. d.). Npm. Consulté le 15 novembre 2021, à l’adresse https://www.npmjs.com/package/expect-ct
+* 22 Nalpas, M. (2021, 14 octobre). Referer and Referrer-Policy best practices. Web.Dev. Consulté le 15 novembre 2021, à l’adresse https://web.dev/referrer-best-practices/
+* 23 Referrer-Policy - HTTP. (s. d.). MDN Web Docs. Consulté le 15 novembre 2021, à l’adresse https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy
+* 24 Using Helmet to remove the X-Powered-By header. (s. d.). O’Reilly. Consulté le 15 novembre 2021, à l’adresse https://www.oreilly.com/library/view/nodejs-web-development/9781788626859/5e7681a1-3ff2-4830-a035-d8a8755ce00b.xhtml
 
 ## 🐍 Backend Python
 * 1 https://stackoverflow.com/questions/29882642/how-to-run-a-flask-application ➝ Lancer une application flask
