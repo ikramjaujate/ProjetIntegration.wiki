@@ -115,7 +115,7 @@ app.use(expectCt({ maxAge: 123 }));
 <details><summary>WAF - AFAIRE</summary><br>
 </details>
 
-<details><summary>? - AFAIRE</summary><br>
+<details><summary> Limitation du body payload - AFAIRE</summary><br>
 
 ```js
 app.use(express.json({ limit: '10kb' }));
@@ -300,9 +300,11 @@ Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politique
 
 </details>
 
-<details><summary>? - AFAIRE</summary><br>
+<details><summary> Limitation du body payload </summary><br>
 
-body payload
+❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
+ 
+✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises).
 </details>
 
 <h6>Toutes les sources concernant la sécurité peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Sources#sources-s%C3%A9curit%C3%A9]].</h6>
