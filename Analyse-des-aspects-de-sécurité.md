@@ -1,5 +1,7 @@
 ## Premier test de la sécurité web
 
+<details>
+
 Un premier test a été réalisé afin de voir ce qui avait déjà été mis en place et ce qu'il manque à la sécurité de notre application web. Grâce au site Immuniweb, nous découvrons ceci : 
 
 ![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/webSecurityTest1.png)
@@ -7,6 +9,8 @@ Un premier test a été réalisé afin de voir ce qui avait déjà été mis en 
 Comme indiqué, aucune *politique de confidentialité* n'a été trouvée sur le site, aucun *WAF* (Web Application Firewall) n'est mis en place, certains *headers HTTP* sont manquants/mal configurés ainsi que le *CSP* (Content-Security-Policy).
 
 Lors de cette analyse sécurité, le protocole HTTPS avait déjà été mis en place (certificat SSL) et le VPS est protégé avec Fail2ban.
+
+<details>
 
 ## Mis en place
 
