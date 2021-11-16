@@ -9,6 +9,7 @@
 * 🐱 [[Git|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#-git]]
 *  🔌 [[Electronique|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#-electronique]]
 * 🌐 [[Reste|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#-reste]]
+* [[Scanneur et générateur|https://github.com/ikramjaujate/ProjetIntegration/wiki/Ressources#-reste]]
 
 
 <h5><i>Structure à respecter pour citer une source, selon les directives APA</i> : <br> 
@@ -185,3 +186,18 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 3 Justine, D. (2019, 26 juin). Bibliographie. Scribbr. Consulté le 29 octobre 2021, à l'adresse https://www.scribbr.fr/citation-des-sources/une-bibliographie/
 * 4 Enlever le fond d’une image. (s. d.). PicWish. Consulté le 4 novembre 2021, à l’adresse https://picwish.com/fr/
 * 5 L., L. (2021, 18 octobre). How to Generate SSH Keys on PuTTY. Hostinger Tutorials. Consulté le 6 novembre 2021, à l’adresse https://www.hostinger.com/tutorials/vps/how-to-generate-ssh-keys-on-putty
+
+## Scanneur et générateur
+* 1 Website Vulnerability Scanner. Consulté le 8 novembre 2021, à l'adresse https://pentest-tools.com/website-vulnerability-scanning/website-scanner
+* 2 Website Security Test. Consulté le 8 novembre 2021, à l'adresse https://www.immuniweb.com/websec/
+* 3 Scan your site. Consulté le 10 novembre 2021, à l'adresse https://securityheaders.com/
+* 4 HTTP Header Checker. Consulté le 10 novembre 2021, à l'adresse https://tools.keycdn.com/curl
+* 5 SSL server test. Consulté le 12 novembre 2021, à l'adresse https://www.ssllabs.com/ssltest/index.html
+* 6 Check HSTS preload status and eligibility. Consulté le 12 novembre 2021, à l'adresse https://hstspreload.org/
+* 7 Check your Security headers. Consulté le 12 novembre 2021, à l'adresse https://www.serpworx.com/check-security-headers/
+* 8 Analyse your CSP. Consulté le 14 novembre 2021, à l'adresse https://report-uri.com/home/analyse
+* 9 Expect-CT Header Test. Consulté le 15 novembre 2021, à l'adresse https://gf.dev/expect-ct-test
+* 10 Page Test Speed. Consulté le 15 novembre 2021, à l'adresse https://smallseotools.com/page-speed-test/
+* 11 Pingdom Website Speed Test. Consulté le 15 novembre 2021, à l'adresse https://tools.pingdom.com/
+* 12 Permissions Policy HTTP Header Generator. Consulté le 16 novembre 2021, à l'adresse https://www.permissionspolicy.com/
+
