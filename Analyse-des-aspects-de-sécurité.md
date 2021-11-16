@@ -10,7 +10,7 @@ Comme indiqué, aucune *politique de confidentialité* n'a été trouvée sur le
 
 Lors de cette analyse sécurité, le protocole HTTPS avait déjà été mis en place (certificat SSL) et le VPS est protégé avec Fail2ban.
 
-<details>
+</details>
 
 ## Mis en place
 
