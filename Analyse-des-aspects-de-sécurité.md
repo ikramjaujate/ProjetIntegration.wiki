@@ -131,6 +131,17 @@ Nous avons également mis en place un firewall sur notre vps.
 Différentes règles ont été introduite afin de sécurisé au mieux notre vps
 </details>
 
+<details><summary>Reverse Proxy</summary><br>
+
+Un reverse-proxy est un intermédiaire de communication réseau permettant de transmettre une requête au serveur cible en fonction du nom de domaine de cette requête.
+
+Dans notre cas, nous allons utitliser CADDY
+## Caddy :
+Il s'agit d'un serveur web utilisé en tant que reverse-proxy et gestionnaire des certificats https. 
+> Il expose les ports 80 et 443
+ 
+</details>
+
 
 
 ## Explication
