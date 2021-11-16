@@ -200,4 +200,4 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 10 Page Test Speed. Consulté le 15 novembre 2021, à l'adresse https://smallseotools.com/page-speed-test/
 * 11 Pingdom Website Speed Test. Consulté le 15 novembre 2021, à l'adresse https://tools.pingdom.com/
 * 12 Permissions Policy HTTP Header Generator. Consulté le 16 novembre 2021, à l'adresse https://www.permissionspolicy.com/
-
+* 13 RapidSec — Web Security Automation. (s. d.). Https://App.Rapidsec.Com. Consulté le 16 novembre 2021, à l’adresse https://app.rapidsec.com/orgs/7fa0fad0-0cb3-46bd-97ba-16c4f2d39d1f/projects/70162b2b-00c1-496e-86c6-7758d44527ca/stages/452d046c-f17a-48d8-9182-538b5fb80cbb/sites/29cca4f3-eb63-4b97-8454-1d3ffa0e1423/csp?configVersion=-1
