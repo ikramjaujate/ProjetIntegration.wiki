@@ -18,6 +18,8 @@ Lors de cette analyse sécurité, le protocole HTTPS avait déjà été mis en p
 
 <details><summary>&ensp; Content-Security-Policy</summary><br>
 
+Voici ce qui a été mis en place pour le Content-Security-Policy ainsi qu'une analyse de cette implémentation : 
+
 ```js
 app.use(function(req, res, next) {
   res.setHeader(
@@ -33,6 +35,10 @@ prefetch-src 'self'; worker-src 'self';"
   next();
 });
 ```
+
+![Analyse CSP implémenté](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/CSPTest.png)
+
+
 </details>
 
 <details><summary>&ensp; Strict-Transport-Security</summary><br>
