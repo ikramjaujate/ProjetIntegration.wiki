@@ -136,7 +136,24 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 34 Enzyme. (s. d.). Shallow Rendering · Enzyme. Consulté le 11 novembre 2021, à l’adresse https://enzymejs.github.io/enzyme/docs/api/shallow.html
 * 35 Jest utilities for Styled Components. (2021, 9 novembre). GitHub. Consulté le 11 novembre 2021, à l’adresse https://github.com/styled-components/jest-styled-components
 * 36 How to use enzyme ShallowWrapper to find a React Component stored as a prop in another React Component? (2017, août 23). Stack Overflow. Consulté le 11 novembre 2021, à l’adresse https://stackoverflow.com/questions/45849936/how-to-use-enzyme-shallowwrapper-to-find-a-react-component-stored-as-a-prop-in-a
-
+* 37 Gagliardi, V. (2021, 3 novembre). Configuring code coverage in Jest, the right way. VALENTINO GAGLIARDI. Consulté le 14 novembre 2021, à l’adresse https://www.valentinog.com/blog/jest-coverage/
+* 38 Enzyme. (s. d.). get(index). Consulté le 14 novembre 2021, à l’adresse https://enzymejs.github.io/enzyme/docs/api/ShallowWrapper/get.html
+* 39 Enzyme. (s. d.). at(index). Consulté le 14 novembre 2021, à l’adresse https://enzymejs.github.io/enzyme/docs/api/ShallowWrapper/at.html
+* 40 How to test default props functions is attached to component or not ? | React | Jest | Enzyme. (2018, 21 septembre). Stack Overflow. Consulté le 14 novembre 2021, à l’adresse https://stackoverflow.com/questions/52448482/how-to-test-default-props-functions-is-attached-to-component-or-not-react
+* 41 Enzyme. (s. d.). hasClass(className). Consulté le 14 novembre 2021, à l’adresse https://enzymejs.github.io/enzyme/docs/api/ReactWrapper/hasClass.html
+* 42 Harlow, A. (2019, 25 novembre). Testing Forms in React using Enzyme and Jest. DEV Community. Consulté le 14 novembre 2021, à l’adresse https://dev.to/austinbh/testing-forms-in-react-using-enzyme-and-jest-2983
+* 43 How to set defaultProps for function? (2016, 16 février). Stack Overflow. Consulté le 14 novembre 2021, à l’adresse https://stackoverflow.com/questions/35436162/how-to-set-defaultprops-for-function
+* 44 Invoke a function with enzyme when function is passed down as prop - React. (2018, 2 mars). Stack Overflow. Consulté le 14 novembre 2021, à l’adresse https://stackoverflow.com/questions/49064334/invoke-a-function-with-enzyme-when-function-is-passed-down-as-prop-react
+* 45 Simulate click - enzyme. (2017, août 10). Stack Overflow. Consulté le 14 novembre 2021, à l’adresse https://stackoverflow.com/questions/45615424/simulate-click-enzyme
+* 46 Bikerboyroy (2017, 26 avril). Testing a function (was clicked) when passed as a prop. GitHub. Consulté le 14 novembre 2021, à l’adresse https://github.com/enzymejs/enzyme/issues/915
+* 47 Yang, X. (2019, août 11). Effective Unit Testing of React Components With Jest And Enzyme. Xiaoyun Yang. Consulté le 14 novembre 2021, à l’adresse https://xiaoyunyang.github.io/post/effective-unit-testing-of-react-components-with-jest-and-enzyme/#spying-on-async-functions
+* 48 Iqbal, M. (2019, 11 juillet). How to Test React Components : the Complete Guide. FreeCodeCamp. Consulté le 14 novembre 2021, à l’adresse https://www.freecodecamp.org/news/testing-react-hooks/
+* 49 Bekkhus, S. (2021, septembre 13). Snapshot Testing. Jest. Consulté le 14 novembre 2021, à l’adresse https://jestjs.io/docs/snapshot-testing
+* 50 Mistry, B. (2018, 24 juillet). Fasten Your Helmet.js (Part 1) : Securing Your Express HTTP Headers. Veracode. Consulté le 13 novembre 2021, à l’adresse https://www.veracode.com/blog/secure-development/fasten-your-helmetjs-part-1-securing-your-express-http-headers
+* 51 promise & mocha : done() in before or not? (2017, août 8). Stack Overflow. Consulté le 14 novembre 2021, à l’adresse https://stackoverflow.com/questions/45573072/promise-mocha-done-in-before-or-not
+* 52 Chinda, G. (2020, 13 novembre). Mocha.js, the JavaScript test framework : A tutorial. LogRocket Blog. Consulté le 14 novembre 2021, à l’adresse https://blog.logrocket.com/a-quick-and-complete-guide-to-mocha-testing-d0e0ea09f09d/
+* 53 Ribeiro Pereira, C. (2016, 19 mai). Testing APIs with Mocha. Jscrambler. Consulté le 14 novembre 2021, à l’adresse https://blog.jscrambler.com/testing-apis-mocha-2/
+* 54 Zaza, S. (2020, 21 septembre). Test a Node RESTful API with Mocha and Chai. DigitalOcean. Consulté le 14 novembre 2021, à l’adresse https://www.digitalocean.com/community/tutorials/test-a-node-restful-api-with-mocha-and-chai
 
 ## ♾ DevOps
 * 1 https://semaphoreci.com/cicd ➝ Continuous Integration
