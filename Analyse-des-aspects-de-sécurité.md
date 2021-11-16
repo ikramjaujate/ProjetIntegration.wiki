@@ -313,6 +313,6 @@ body payload
 <details>
 
 Une fois la sécurité de l'application web corrigée (voir les points ci-dessus), nous avons relancé un test sur le même site (Immuniweb), nous pouvons voir que la sécurité de notre application a bien été améliorée : 
-![Seconde Analyse Sécurité]() 
+![Seconde Analyse Sécurité](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/webSecurityTest2.png) 
 
 </details>
