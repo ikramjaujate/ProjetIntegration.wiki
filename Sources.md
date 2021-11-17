@@ -187,24 +187,3 @@
 * (6) Wikipedia contributors. (2020, 12 juin). Open Web Application Security Project. Wikipédia. Consulté le 13 novembre 2021, à l’adresse https://fr.wikipedia.org/wiki/Open_Web_Application_Security_Project#Top_Ten_OWASP
 
 </details>
-
-### Sources Body Load
-
-<details>
-<summary>&ensp; Voir plus</summary>
-
-* (1) Déni de service : qu’est-ce que c’est ? (s. d.). Futura Tech. Consulté le 15 novembre 2021, à l’adresse https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
-* (2) J.I.T.E.N. (2016, 11 juillet). node.js — Qu’est-ce que body-analyseur fait avec express? it-swarm-fr.com. Consulté le 15 novembre 2021, à l’adresse https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/
-* (3) Dev, A. (2019, juillet 12). How to make your NodeJS application or API secure. Medium. Consulté le 15 novembre 2021, à l’adresse https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
-
-</details>
-
-### Sources Limitation requete utilisateur
-
-<details>
-<summary>&ensp; Voir plus</summary>
-
-* (1) Déni de service : qu’est-ce que c’est ? (s. d.). Futura. Consulté le 15 novembre 2021, à l’adresse https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
-* (2) Dev, A. (2019, juillet 12). How to make your NodeJS application or API secure. Medium. Consulté le 15 novembre 2021, à l’adresse https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
-
-</details>
