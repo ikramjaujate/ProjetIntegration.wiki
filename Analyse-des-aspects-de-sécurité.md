@@ -48,22 +48,10 @@ Certaines en-têtes sont importantes à mettre en place. <br>
 
 Voici ce qui a été mis en place pour le Content-Security-Policy ainsi qu'une analyse de cette implémentation : 
 
-```js
-app.use(function(req, res, next) {
-  res.setHeader(
-    "Content-Security-Policy",
-    "frame-ancestors 'self'; upgrade-insecure-requests;  default-src 'self'; 
-script-src 'sha256-taE1esL2Z5EmqZ+029XVYXt4sxKUw336oUN3SAp4XZs=' 'self' 
-'report-sample' https://projet.4x4vert.be; style-src 'self' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 
-'sha256-mkh8535AFt6ogczZfol78HZgvhGGEDTCXpPucFH37Jo=' 'report-sample' projet.4x4vert.be; 
-object-src 'none'; frame-src 'self'; child-src 'self'; font-src 'self'; connect-src 'self'; 
-manifest-src 'self' projet.4x4vert.be; base-uri 'self'; form-action 'self'; media-src 'self'; 
-prefetch-src 'self'; worker-src 'self';"
-  ),
-  next();
-});
-```
+1e scan + CSP headers ;
+[https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/CSP-HEADERS.png](SCP-SCAN)
 
+2e scan;
 ![Analyse CSP implémenté](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/CSPTest.png)
 
 ***
