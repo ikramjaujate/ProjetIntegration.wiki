@@ -54,6 +54,10 @@
 Durant ce sprint, nous allons également commencer la réalisation des tests unitaires et de la mise en place d'un linter. 
 Nous avons prévu plus de tâches/US pour ce sprint-ci car celui-ci dure 3 semaines.
 
+## Daily scrum meeting - Alexandre derwa : 
+
+
+
 
 ## Sprint Review - *Corentin Dallenogare* :
 ### Comment s'est passé la démonstration ? 
