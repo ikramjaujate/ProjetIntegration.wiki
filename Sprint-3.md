@@ -53,3 +53,42 @@
 ### Aspects intéressants du déroulement
 Durant ce sprint, nous allons également commencer la réalisation des tests unitaires et de la mise en place d'un linter. 
 Nous avons prévu plus de tâches/US pour ce sprint-ci car celui-ci dure 3 semaines.
+
+
+## Sprint Review - *Corentin Dallenogare* :
+### Comment s'est passé la démonstration ? 
+Dans l'ensemble, la demonstration s'est bien passée. 
+
+👉🏼 **Démonstration des leds** : Corentin a montré que lorsque la caméra de la webcam le reconnait, la led verte s'allume. Dans le cas contraire, la led rouge s'allume.  
+_Remarques_ :  _Pas de remarques_
+
+👉🏼 **US23** :  
+_Remarques_ : 
+
+  
+👉🏼 **US 10/11** :    
+_Remarque_  : _Pas de remarques_
+
+👉🏼 **US 5** :    
+_Remarque_ :  
+ 
+
+### Impact sur le projet et avis du client  
+  
+  
+  
+**Page Acceuil** :     
+  
+📍   
+📍 
+  
+**Barre de Navigation** :  
+      
+📍 
+📍 
+
+**Page Grades** :  
+      
+
+**Notes générales** :   
+   
