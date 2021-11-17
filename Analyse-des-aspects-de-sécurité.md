@@ -135,12 +135,11 @@ app.use(helmet.noSniff());
 * ```X-XSS-Protection: 1``` = activer le filtre XSS, et si une attaque de type cross-site scripting est détectée, le navigateur va assainir la page, afin d'arrêter l'attaque.
 * ```X-XSS-Protection: 1; mode=block``` =  active le filtre XSS, et si une attaque de type cross-site scripting est détectée, le navigateur va empêcher le rendu de la page, afin d'arrêter l'attaque.
 
-_Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demander au navigateur de bloquer la réponse (<u>mode=block</u>) dans le cas où un script malveillant a été inséré à partir de la saisie de l'utilisateur, au lieu de l'assainir._
-
+_Recommandé : Désactiver le filtre, car de nombreux navigateurs ont choisi de supprimer l'en-tête en raison des problèmes de sécurité involontaires qu'il crée._
 
 ☑️ Mis en place : 
 ```js
-app.use(helmet.xssFilter());
+app.use(helmet.xssFilter()); //définit "X-XSS-Protection : 0"
 ```
 
 ***
@@ -278,7 +277,7 @@ app.use(permissionsPolicy({
 <details><summary>&ensp; Expect-CT</summary>
 ([[7|https://www.keycdn.com/blog/http-security-headers]])([[25|https://docs.report-uri.com/setup/ect/]])<br><br>
 
-✅ **SOLUTION** : L'en-tête ```Expect-CT``` empêche l'utilisation de certificats émis à tort en permettant aux sites Web de signaler et, éventuellement, d'appliquer les exigences de transparence des certificats. Lorsque cet en-tête est activé, le site Web demande au navigateur de vérifier si le certificat apparaît ou non dans les journaux CT (CT = transparence des certificats) publics. <br>
+L'en-tête ```Expect-CT``` empêche l'utilisation de certificats émis à tort en permettant aux sites Web de signaler et, éventuellement, d'appliquer les exigences de transparence des certificats. Lorsque cet en-tête est activé, le site Web demande au navigateur de vérifier si le certificat apparaît ou non dans les journaux CT (CT = transparence des certificats) publics. <br>
 La CT s'agit d'une exigence selon laquelle tous les certificats émis doivent être enregistrés dans un journal public et vérifiable afin qu'aucun certificat ne puisse exister en secret. Les sites Web doivent prouver que leurs certificats ont été enregistrés dans CT en fournissant des horodatages de certificats signés (SCT). L'en-tête Expect-CT permet de savoir si le site rempli cette obligation. <br>
 
 ### Paramètres possibles
@@ -319,45 +318,6 @@ Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politique
 
 </details>
 
-<details><summary> Limitation du body payload</summary>
-([[1|https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/]])([[2|https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/]])([[3|https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68]])<br><br>
-
-❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
- 
-✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises), limiter le nombre de requêtes utilisateur. <br>
-
-☑️ Mis en place : 
-```js
-app.use(express.json({ limit: '10kb' }));
-```
-
-***
-
-</details>
-
-<details><summary> Limitation des requêtes utilisateurs</summary>
-([[1|https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/]])([[2|https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68]])<br><br>
-
-❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
- 
-✅ **SOLUTION** : Limiter le nombre de requêtes utilisateur, une fois le nombre de requêtes épuisé, on peut le bloquer pendant un certain temps.
-
-
-Afin de réaliser ceci, on peut installer le *rate-limit* avec ```npm install express-rate-limit``` puis on le configure comme suivant : <br>
-☑️ Mis en place ??
-```js
-limit = rateLimit({
-   max: 100,// max requests
-   windowMs: 60 * 60 * 1000, // 1 Hour
-   message: 'Too many requests' // message to send
-});
-app.use('/routeName', limit); // Setting limiter on specific route
-```
-
-***
-
-</details>
-
 
 <details><summary>Raspberry/VPS</summary><br>
 
@@ -386,18 +346,6 @@ Il s'agit d'un serveur web utilisé en tant que reverse-proxy et gestionnaire de
 > Il expose les ports 80 et 443
  
 </details>
-
-<details><summary> Configurer xss-clean - AFAIRE</summary><br>
-
-Afin de réaliser ceci, on peut installer le *xss-clean* avec ```npm install xss-clean``` puis on le configure comme suivant : 
-
-```js
-// Data Sanitization against XSS
-app.use(xss());
-```
-
-</details>
-
 
 <details><summary>Sécurisation database</summary><br>
 
