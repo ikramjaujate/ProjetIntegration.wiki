@@ -160,6 +160,8 @@ Afin de sécuriser au mieux la connexion SSH, nous avons mis en place :
 
 Nous avons également mis en place un firewall sur notre vps.
 Différentes règles ont été introduite afin de sécurisé au mieux notre vps
+
+![firewall](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/firewall.png)
 </details>
 
 <details><summary>Reverse Proxy</summary><br>
@@ -193,17 +195,17 @@ Afin de sécuriser la base de donnée, nous avons mis en place plusieurs chose :
 
 > L'utilisateur créer a un nom et mot de passe généré alléatoirement. 
 > L'utilisateur dispose uniquement des droits sur les tables de la base de donnée 'ProjetIntegration'
-
+![utilisateur](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/database-users.png)
 > L'utilisateur dispose des droits minimaux sur les tables
 > L'utilisateur ne peut pas DROP les tables ni supprimer la base de donnée
-
+![tabes](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/database-table.png)
 ## Sécurisation des ports
 
 > Les ports de la base de donnée ne sont pas exposés. De ce fait, elle n'est pas accessible de l'extérieur.
 
 ## Protection contre les attaques d'injection
 
-> La base de donnée est protègée contre les injections SQL.
+> La base de donnée est protégée contre les injections SQL.
  
 </details>
 
