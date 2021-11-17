@@ -191,7 +191,7 @@ Afin de sécuriser la base de donnée, nous avons mis en place plusieurs chose :
 > L'utilisateur créer a un nom et mot de passe généré alléatoirement. 
 > L'utilisateur dispose uniquement des droits sur les tables de la base de donnée 'ProjetIntegration'
 
-
+> L'utilisateur dispose des droits minimaux sur les tables
 > L'utilisateur ne peut pas DROP les tables ni supprimer la base de donnée
 
 ## Sécurisation des ports
