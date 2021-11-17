@@ -49,7 +49,7 @@ Certaines en-têtes sont importantes à mettre en place. <br>
 Voici ce qui a été mis en place pour le Content-Security-Policy ainsi qu'une analyse de cette implémentation : 
 
 1e scan + CSP headers ;
-[https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/CSP-HEADERS.png](SCP-SCAN)
+![SCAN_CSP](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/CSP-HEADERS.png)
 
 2e scan;
 ![Analyse CSP implémenté](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/CSPTest.png)
