@@ -14,6 +14,19 @@ Lors de cette analyse sécurité, le protocole HTTPS avait déjà été mis en p
 
 ## Mis en place
 
+<details><summary>TLS</summary>
+Le protocole TLS, également nommé SSL/TLS, a introduit le chiffrement des contenus envoyés. Pour s’en tenir à la comparaison mentionnée ci-dessus, ce chiffrement correspond à une enveloppe scellée que seul le destinataire légitime peut ouvrir. <br>
+<br>
+
+TLS signifie `Transport Layer Security` , c’est-à-dire `sécurité de la couche de transport`. Ce terme fait référence à la couche de transport du modèle TCP/IP. Le protocole TLS permet de chiffrer les flux de données sur Internet afin que ces données ne puissent être lues que par les destinataires autorisés
+<br>
+<br>
+
+> TLS chiffre tout le trafic qui est envoyé sur TCP en utilisant une méthode de chiffrement symétrique.
+
+![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/ssl.png)
+</details>
+
 <details><summary>En-têtes de sécurité HTTP</summary><br>
 
 <details><summary>&ensp; Content-Security-Policy</summary><br>
