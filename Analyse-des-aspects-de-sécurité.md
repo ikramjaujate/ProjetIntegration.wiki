@@ -78,6 +78,9 @@ app.use(
   })
 );
 ```
+
+➝ Le header X-Frame-Options est remplacé par la directive ```frame-ancestors``` de CSP, mais certains scans s'attendent toujours à trouver ce header ; nous avons donc tout de même configuré ce header, ainsi que la directive du CSP, avec la même valeur.
+
 </details>
 
 <details><summary>&ensp; Referrer-Policy</summary><br>
@@ -269,9 +272,9 @@ _Recommandé : Refuser le reniflage MIME (<u>nosniff</u>)._
 
 <details><summary>&ensp; X-XSS-Protection (7)(8)</summary><br>
 
-❌ **MENACE** : Le cross-site scripting (XSS) est essentiellement un moyen d'injecter du code qui exécutera des actions dans le navigateur de l'utilisateur au nom d'un site web. Parfois, cette action est visible par l'utilisateur et parfois elle peut passer totalement inaperçue en arrière-plan. 
+❌ **MENACE** : Le cross-site scripting (XSS) est majoritairement un moyen d'injecter du code qui exécutera des actions dans le navigateur de l'utilisateur au nom d'un site web. Cette action peut soit être visible par l'utilisateur, soit elle peut passer inaperçue en arrière plan. 
 
-✅ **SOLUTION** : L'en-tête ```X-XSS-Protection``` est conçu pour activer le filtre XSS intégré aux navigateurs Web modernes. Ce filtre est généralement activé par défaut, mais son utilisation permet de le renforcer. <br><br>
+✅ **SOLUTION** : L'en-tête ```X-XSS-Protection``` est conçu pour activer le filtre XSS intégré aux navigateurs Web modernes. Ce filtre est généralement activé par défaut, mais préciser cette en-tête permet de le renforcer. <br><br>
 
 #### Valeurs possibles 
 * ```X-XSS-Protection: 0``` = désactive le filtre XSS
@@ -284,42 +287,118 @@ _Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demande
 
 </details>
 
-<details><summary>&ensp; X-Frame-Options (7)</summary><br>
+<details><summary>&ensp; X-Frame-Options (7)(13)(14)(15)</summary><br>
 
-❌ **MENACE** : 
+❌ **MENACE** : Le  ```click-jacking```, qui consiste à inciter un utilisateur à cliquer sur quelque chose de différent de ce qu'il perçoit. Cela peut donc potentiellement révéler des informations confidentielles ou permettre à des tiers de prendre le contrôle de son ordinateur en le faisant cliquer sur des objets qui ont l'air inoffensifs.
 
-✅ **SOLUTION** : L'en-tête ```X-Frame-Options``` offre une protection contre le détournement de clics en empêchant le chargement des iframes sur le site Web en question. 
+✅ **SOLUTION** : L'en-tête ```X-Frame-Options``` offre une protection contre le click-jacking en empêchant le chargement des iframes sur le site Web en question. La balise iframe est une balise permettant d'afficher sur une page web le contenu d'une autre page. Il serait donc possible pour un pirate d'embarquer la page web qu'il souhaite dans un iframe et d'en modifier le comportement. Ainsi, il pourrait duper l'internaute et récupérer des identifiants et mots de passe par exemple. <br><br>
 
-***
+### Valeurs possibles 
 
-</details>
+* ```X-Frame-Options: "deny"``` = interdit tout chargement de la page à l'intérieur d'un iframe (même depuis le site même)
+* ```X-Frame-Options: "sameorigin"``` = inclusion autorisée seulement si la page appelante possède la même origine (= même domaine, même protocole, même port)
+* ```X-Frame-Options: "allow-from <url>"``` = autorise les domaines précisés à inclure la page dans un iframe (directive devenue obsolète car ne fonctionne plus dans les navigateurs modernes)
 
-<details><summary>&ensp; Referrer-Policy - AFAIRE</summary><br>
-</details>
-
-<details><summary>&ensp; X-Powered-By - AFAIRE</summary><br>
-</details>
-
-<details><summary>&ensp; Permission Policy - AFAIRE</summary><br>
-
-Upgrade de feature policy
-</details>
-
-<details><summary>&ensp; Expect-CT (7)</summary><br>
-
-❌ **MENACE** : 
-
-✅ **SOLUTION** : L'en-tête ```Expect-CT``` empêche l'utilisation de certificats émis à tort en permettant aux sites Web de signaler et, éventuellement, d'appliquer les exigences de transparence des certificats. Lorsque cet en-tête est activé, le site Web demande au navigateur de vérifier si le certificat apparaît ou non dans les journaux CT publics.
+➝ Cette sécurité n'est assurée que si l'utilisateur qui accède au document utilise un navigateur qui prend en charge X-Frame-Options.
 
 ***
 
 </details>
 
-<details><summary>&ensp; Feature-Policy (7)</summary><br>
+<details><summary>&ensp; Referrer-Policy (16)(17)(18)(19)(20)</summary><br>
+
+L'en-tête ```HTTP Referrer-Policy``` contrôle la quantité d'informations de référence (envoyées via l'en-tête Referer) à inclure dans les demandes.
+L'en-tête de requête Referer contient l'adresse de la page à l'origine de la requête (lorsque l'on suit un lien, cette en-tête possède l'URL de la page qui contient ce lien). Cette en-tête permet donc aux serveurs d'identifier d'où viennent les visiteurs et d'utiliser ces données à des fins d'analyse, de journalisation ou de mise en cache optimisée, par exemple. 
+
+### Valeurs possibles 
+
+* ```Referrer-Policy : no-referrer``` = En-tête Referer entièrement omise, aucune information de référence n'est envoyée
+* ```Referrer-Policy : no-referrer-when-downgrade``` = Valeur par défaut ; l'origine + le chemin + la chaîne de requête de l'URL sont envoyés en tant que référent quand le niveau de sécurité du protocole reste le même (HTTP→HTTP, HTTPS→HTTPS) ou s'améliore (HTTP→HTTPS), mais pas envoyé vers des destinations moins sécurisées (HTTPS→HTTP)
+* ```Referrer-Policy : origin``` = N'envoye que l'origine du document comme référent (exemple = un document à l'adresse https://example.com/page.html enverra le référent https://example.com/)
+* ```Referrer-Policy : origin-when-cross-origin``` = Envoie l'origine + le chemin + la chaîne de requête lors d'une demande de type _same-origin_, mais n'envoie que l'origine du document dans les autres cas
+* ```Referrer-Policy : same-origin``` = Un référent sera envoyé pour les origines du même site, mais les demandes d'origine croisée n'enverront aucune information de référent
+* ```Referrer-Policy : strict-origin``` = Envoie uniquement l'origine du document en tant que référent lorsque HTTPS→HTTPS, mais ne l'envoie pas lorsque HTTPS→HTTP
+* ```Referrer-Policy : strict-origin-when-cross-origin``` = Envoie l'origine + le chemin + la chaîne de requête lors de l'exécution d'une requête a la même origine, envoie uniquement l'origine lorsque HTTPS→HTTPS, et n'envoie aucun en-tête lorsque HTTPS→HTTP
+* ```Referrer-Policy : unsafe-url``` = Envoie l'origine + le chemin + la chaîne de requête lors de l'exécution de toute requête, quel que soit le niveau de sécurité
+
+</details>
+
+<details><summary>&ensp; X-Powered-By (21)</summary><br>
+
+L'en-tête ```HTTP X-Powered-By``` informe le client (navigateur) du logiciel qui "alimente" un serveur web.
+
+
+La désactivation de cette en-tête réduit la précision de l'empreinte digitale du logiciel du serveur web et ajoute une couche de complexité pour unattaquant, car cela permet d'éviter de donner trop d'informations à ce dernier concernant la technologie utilisée dans le site web.
+
+_Recommandé : désactiver ce header._
+
+</details>
+
+<details><summary>&ensp; Permission Policy - AFAIRE (22)(23)(24)</summary><br>
+
+L'en-tête ```HTTP Permission Policy``` vise à contrôler (à autoriser ou restreindre) les fonctionnalités des navigateurs qui le prennent en compte lorsqu'ils servent le contenu de notre site. Le but final est d'éviter que des fonctionnalités inutiles pour le site soient exploitées de manière malicieuse. <br>
+Cette en-tête est une mise à jour de l'en-tête ```Feature-Policy```.
+
+### Paramètres possibles 
+
+Pour chacun des paramètres ci-dessous, il existe 4 directives possibles ; ```*``` (permettre la fonctionnalité, quelle que soit son origine), ```'self'``` (permettre d'autoriser les fonctionnalités seulement si elles proviennent du même domaine), ```src``` (définir une source pour laquelle la fonctionnalité est activée), et ```()``` (interdire purement et simplement l'utilisation de la fonctionnalité) ; 
+
+* accelerometer
+* ambient-light-sensor
+* autoplay 
+* battery 
+* camera
+* display-capture
+* document-domain
+* encrypted-media
+* fullscreen
+* geolocation
+* gyroscope
+* layout-animations
+* legacy-image-formats
+* magnetometer
+* microphone
+* midi
+* notifications
+* oversized-images
+* payment
+* picture-in-picture
+* publickey-credentials-get
+* push
+* speaker
+* sync-xhr
+* usb
+* vibrate
+* vr (encore actif, mais déprécié)
+* wake-lock
+* xr-spatial-tracking
+
+***
+
+</details>
+
+<details><summary>&ensp; Expect-CT (7)(25)</summary><br>
 
 ❌ **MENACE** : 
 
-✅ **SOLUTION** : L'en-tête ```Feature-Policy``` permet d'autoriser ou de refuser les fonctionnalités du navigateur, que ce soit dans son propre cadre ou dans le contenu d'un élément de cadre en ligne (<iframe>).
+✅ **SOLUTION** : L'en-tête ```Expect-CT``` empêche l'utilisation de certificats émis à tort en permettant aux sites Web de signaler et, éventuellement, d'appliquer les exigences de transparence des certificats. Lorsque cet en-tête est activé, le site Web demande au navigateur de vérifier si le certificat apparaît ou non dans les journaux CT (CT = transparence des certificats) publics.
+La CT s'agit d'une exigence selon laquelle tous les certificats émis doivent être enregistrés dans un journal public et vérifiable afin qu'aucun certificat ne puisse exister en secret. Les sites Web doivent prouver que leurs certificats ont été enregistrés dans CT en fournissant des horodatages de certificats signés (SCT). L'en-tête Expect-CT permet de savoir si le site rempli cette obligation.
+
+### Paramètres possibles
+
+* ```max-age``` = nombre de secondes après la réception du champ d'en-tête Expect-CT pendant lesquelles l'agent utilisateur doit considérer l'hôte du message reçu comme un hôte Expect-CT connu
+* ```report-uri="<uri>"``` = URI où l'agent utilisateur doit signaler les échecs de Expect-CT - paramètre facultatif
+* ```enforce``` = Signale à l'agent utilisateur que la conformité à la politique de CT doit être appliquée (plutôt que de seulement signaler la conformité) et que l'agent utilisateur doit refuser les futures connexions qui violent sa politique de CT - paramètre facultatif
+
+
+maxAge: 86400,
+    enforce: true,
+    reportUri: "https://example.com/report",
+
+
+(25) https://docs.report-uri.com/setup/ect/
+
+
 
 ***
 
@@ -339,6 +418,19 @@ Upgrade de feature policy
 (10) https://thomasgriffin.com/enable-http-strict-transport-security-hsts-wordpress/
 (11) https://webhint.io/docs/user-guide/hints/hint-x-content-type-options/
 (12) https://www.keycdn.com/support/what-is-mime-sniffing
+(13) https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
+(14) https://www.justegeek.fr/proteger-son-site-web-avec-len-tete-x-frame-options/
+(15) https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
+(16) https://searchengineland.com/need-know-referrer-policy-276185
+(17) https://newbedev.com/http/headers/referrer-policy
+(18) https://newbedev.com/http/headers/referer
+(19) https://www.secpoint.com/scan-for-security-headers-enabled.html
+(20) https://www.addictivetips.com/vpn/change-referer-header-settings/
+(21) https://headerinspector.com/library/?header=x-powered-by
+(22) https://www.justegeek.fr/mettre-en-place-permissions-policy-len-tete-http-qui-remplace-le-feature-policy/
+(23) https://www.w3.org/TR/permissions-policy-1/
+(24) https://www.permissionspolicy.com/
+
 
 </details>
 
