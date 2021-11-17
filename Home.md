@@ -5,4 +5,4 @@ L'ensemble des fonctionnalités seront gérées depuis une [[application web|]].
 
 <br>
 
-Ce projet est défendu par ```Cécile Bonnet```, ```Aurélien Brille```, ```Corentin Dallenagore```, ```Alexandre Derwa```, ```Julie Fino```, ```Ikram Jaujate```, et ```Clémentine Sacré```.
+Ce projet est défendu par ```Cécile Bonnet```, ```Aurélien Brille```, ```Corentin Dallenogare```, ```Alexandre Derwa```, ```Julie Fino```, ```Ikram Jaujate```, et ```Clémentine Sacré```.
