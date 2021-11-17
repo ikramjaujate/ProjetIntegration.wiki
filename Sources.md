@@ -122,6 +122,8 @@
 
 ## ```Sources Sécurité```
 
+### Analyse Sécurité
+
 <details>
 <summary>&ensp; Voir plus</summary>
 
@@ -136,5 +138,73 @@
 * (9) Almasi, F. (2020, 10 février). How to Set Up Protected Routes in Your React Application. Medium. Consulté le 11 novembre 2021, à l’adresse https://javascript.plainenglish.io/how-to-set-up-protected-routes-in-your-react-application-a3254deda380
 * (10) Perris, R. (2020, 28 octobre). 10 React security best practices. Snyk. Consulté le 11 novembre 2021, à l’adresse https://snyk.io/blog/10-react-security-best-practices/
 * (11) Swadia, S. (2021, 28 octobre). How to Secure Your React.js Application. FreeCodeCamp.Org. Consulté le 11 novembre 2021, à l’adresse https://www.freecodecamp.org/news/best-practices-for-security-of-your-react-js-application/
+
+</details>
+
+### Sources headers
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* (1) HTTP Strict Transport Security. (s. d.). The HTTPS-Only Standard. Consulté le 13 novembre 2021, à l’adresse https://https.cio.gov/hsts/
+* (2) X-Content-Type-Options - HTTP. (2021, 17 novembre). MDN Web Docs. Consulté le 13 novembre 2021, à l’adresse https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options
+* (4) Helmet. (s. d.-b). Helmet. Consulté le 13 novembre 2021, à l’adresse https://helmetjs.github.io/
+* (5) Strict-Transport-Security - HTTP. (2021, août 14). MDN Web Docs. Consulté le 13 novembre 2021, à l’adresse https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
+* (6) HSTS Preload List Submission. (s. d.). HSTS Preload. Consulté le 13 novembre 2021, à l’adresse https://hstspreload.org/
+* (7) Jackson, B. (2019, 19 juin). Hardening Your HTTP Security Headers. KeyCDN. Consulté le 13 novembre 2021, à l’adresse https://www.keycdn.com/blog/http-security-headers
+* (8) Jackson, B. (2017, 9 janvier). X-XSS-Protection - Preventing Cross-Site Scripting Attacks. KeyCDN. Consulté le 13 novembre 2021, à l’adresse https://www.keycdn.com/blog/x-xss-protection
+* (9) Application Security Series. (2018, 28 juin). HTTP Security Headers - How to improve your web application overall security with just a few steps. ImmuniWeb. Consulté le 13 novembre 2021, à l’adresse https://www.immuniweb.com/blog/http-security-headers-application-security.html
+* (10) Griffin, T. (2021, 11 juin). How to Enable HTTP Strict Transport Security (HSTS) in WordPress. Thomas Griffin. Consulté le 13 novembre 2021, à l’adresse https://thomasgriffin.com/enable-http-strict-transport-security-hsts-wordpress/
+* (11) Use `X-Content-Type-Options` header. (s. d.). Webhint Documentation. Consulté le 13 novembre 2021, à l’adresse https://webhint.io/docs/user-guide/hints/hint-x-content-type-options/
+* (12) What Is MIME Sniffing? (2018, 4 octobre). KeyCDN. Consulté le 13 novembre 2021, à l’adresse https://www.keycdn.com/support/what-is-mime-sniffing
+* (13) X-Frame-Options - HTTP. (s. d.). MDN Web Docs. Consulté le 13 novembre 2021, à l’adresse https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
+* (14) SANDSTORM. (2018, 2 octobre). Protéger son site web avec l’en-tête X-Frame-Options. JusteGeek. Consulté le 17 novembre 2021, à l’adresse https://www.justegeek.fr/proteger-son-site-web-avec-len-tete-x-frame-options/
+* (15) X-Frame-Options - HTTP. (s. d.-b). MDN Web Docs. Consulté le 17 novembre 2021, à l’adresse https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
+* (16) Stox, P. (2017, 8 juin). What you need to know about Referrer Policy. Search Engine Land. Consulté le 17 novembre 2021, à l’adresse https://searchengineland.com/need-know-referrer-policy-276185
+* (17) Http Referrer-Policy example. (s. d.). NewbeDEV. Consulté le 17 novembre 2021, à l’adresse https://newbedev.com/http/headers/referrer-policy
+* (18) Http Referer example. (s. d.). NewbeDEV. Consulté le 17 novembre 2021, à l’adresse https://newbedev.com/http/headers/referer
+* (19) How to Scan if Security Headers are enabled. (s. d.). SecpInt. Consulté le 17 novembre 2021, à l’adresse https://www.secpoint.com/scan-for-security-headers-enabled.html
+* (20) Anthony, J. (2020, 5 décembre). How to Change Referer Header Settings : Why It’s Useful. AddictiveTips. https://www.addictivetips.com/vpn/change-referer-header-settings/
+* (21) Lerner, R. (s. d.). HeaderInspector.com. Headerinspector. Consulté le 17 novembre 2021, à l’adresse https://headerinspector.com/library/?header=x-powered-by
+* (22) Sandstorm. (2020, 2 décembre). Mettre en place Permissions-Policy, l’en-tête HTTP qui remplace le Feature-Policy. JusteGeek. Consulté le 17 novembre 2021, à l’adresse https://www.justegeek.fr/mettre-en-place-permissions-policy-len-tete-http-qui-remplace-le-feature-policy/
+* (23) Permissions Policy. (2020, 16 juillet). W3. Consulté le 17 novembre 2021, à l’adresse https://www.w3.org/TR/permissions-policy-1/
+* (24) Permissions Policy HTTP Header Generator. (s. d.). Permission Policy. Consulté le 17 novembre 2021, à l’adresse https://www.permissionspolicy.com/
+* (25) Expect-CT. (s. d.). Report URI Documentation. Consulté le 17 novembre 2021, à l’adresse https://docs.report-uri.com/setup/ect/
+
+</details>
+
+
+### Sources WAF
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* (1) Qu’est-ce qu’un WAF ? (s. d.). oracle. Consulté le 13 novembre 2021, à l’adresse https://www.oracle.com/fr/security/waf-definition-pare-feu.html
+* (2) Qu’est-ce qu’un WAF ? | Le pare-feu applicatif Web expliqué. (s. d.). Cloudflare. Consulté le 13 novembre 2021, à l’adresse https://www.cloudflare.com/fr-fr/learning/ddos/glossary/web-application-firewall-waf/
+* (3) What is the purpose of a WAF? (2018, 4 juillet). Acrosec. Consulté le 13 novembre 2021, à l’adresse https://www.acrosec.jp/what-is-a-waf-used-for/?lang=en
+* (4) Web Application Firewall (WAF). (s. d.). Techopedia.Com. Consulté le 13 novembre 2021, à l’adresse https://www.techopedia.com/definition/29828/web-application-firewall-waf
+* (5) What is a Web Application Firewall (WAF)? (s. d.). f5. Consulté le 13 novembre 2021, à l’adresse https://www.f5.com/services/resources/glossary/web-application-firewall
+* (6) Wikipedia contributors. (2020, 12 juin). Open Web Application Security Project. Wikipédia. Consulté le 13 novembre 2021, à l’adresse https://fr.wikipedia.org/wiki/Open_Web_Application_Security_Project#Top_Ten_OWASP
+
+</details>
+
+### Sources Body Load
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* (1) Déni de service : qu’est-ce que c’est ? (s. d.). Futura Tech. Consulté le 15 novembre 2021, à l’adresse https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
+* (2) J.I.T.E.N. (2016, 11 juillet). node.js — Qu’est-ce que body-analyseur fait avec express? it-swarm-fr.com. Consulté le 15 novembre 2021, à l’adresse https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/
+* (3) Dev, A. (2019, juillet 12). How to make your NodeJS application or API secure. Medium. Consulté le 15 novembre 2021, à l’adresse https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
+
+</details>
+
+### Sources Limitation requete utilisateur
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* (1) Déni de service : qu’est-ce que c’est ? (s. d.). Futura. Consulté le 15 novembre 2021, à l’adresse https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
+* (2) Dev, A. (2019, juillet 12). How to make your NodeJS application or API secure. Medium. Consulté le 15 novembre 2021, à l’adresse https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
 
 </details>
