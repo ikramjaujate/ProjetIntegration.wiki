@@ -128,6 +128,20 @@ app.use(express.json({ limit: '10kb' }));
 ```
 </details>
 
+<details><summary> Limitation des requêtes utilisateurs - AFAIRE</summary><br>
+
+```js
+limit = rateLimit({
+   max: 100,// max requests
+   windowMs: 60 * 60 * 1000, // 1 Hour
+   message: 'Too many requests' // message to send
+});
+app.use('/routeName', limit); // Setting limiter on specific route
+```
+
+</details>
+
+
 <details><summary>Raspberry/VPS</summary><br>
 
 Afin de sécuriser au mieux la connexion SSH, nous avons mis en place : 
@@ -310,7 +324,7 @@ Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politique
 
 ❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
  
-✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises).
+✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises), limiter le nombre de requêtes utilisateur 
 
 Sources : 
 - https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
