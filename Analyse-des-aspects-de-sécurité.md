@@ -130,6 +130,8 @@ app.use(express.json({ limit: '10kb' }));
 
 <details><summary> Limitation des requêtes utilisateurs - AFAIRE</summary><br>
 
+Afin de réaliser ceci, on peut installer le *rate-limit* avec ```npm install express-rate-limit``` puis on le configure comme suivant : 
+
 ```js
 limit = rateLimit({
    max: 100,// max requests
@@ -331,6 +333,18 @@ Sources :
 - https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/
 - https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
 
+
+</details>
+
+<details><summary> Limitation des requêtes utilisateurs </summary><br>
+
+❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
+ 
+✅ **SOLUTION** : Limiter le nombre de requêtes utilisateur, une fois le nombre de requêtes épuisé, on peut le bloquer pendant un certain temps.
+
+Sources : 
+- https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
+- https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
 
 </details>
 
