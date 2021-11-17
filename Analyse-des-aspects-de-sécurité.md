@@ -170,6 +170,17 @@ Il s'agit d'un serveur web utilisé en tant que reverse-proxy et gestionnaire de
  
 </details>
 
+<details><summary> Configurer xss-clean - AFAIRE</summary><br>
+
+Afin de réaliser ceci, on peut installer le *xss-clean* avec ```npm install xss-clean``` puis on le configure comme suivant : 
+
+```js
+// Data Sanitization against XSS
+app.use(xss());
+```
+
+</details>
+
 
 
 ## Explication
