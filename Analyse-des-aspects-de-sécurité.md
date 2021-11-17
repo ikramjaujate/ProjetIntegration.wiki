@@ -311,11 +311,40 @@ app.use(expectCt({ maxAge: 123 }));
 
 </details>
 
-<details><summary>WAF - AFAIRE</summary><br>
+<details><summary>WAF - AFAIRE</summary>
+([[1|https://www.oracle.com/fr/security/waf-definition-pare-feu.html]])([[2|https://www.cloudflare.com/fr-fr/learning/ddos/glossary/web-application-firewall-waf/]])([[3|https://www.acrosec.jp/what-is-a-waf-used-for/?lang=en]])([[4|https://www.techopedia.com/definition/29828/web-application-firewall-waf]])([[5|https://www.f5.com/services/resources/glossary/web-application-firewall]])([[6|https://fr.wikipedia.org/wiki/Open_Web_Application_Security_Project#Top_Ten_OWASP]])<br><br>
+
+❌ **MENACE** : les ```attaques DDOS```, les ```malwares```, ou encore les top 10 de l'OSWAP (= liste fondamentale des vulnérabilités applicatives les plus connues, dont entre autres attaques par injection (injection SQL, shell...), ```authentification défaillante``` (casser la gestion de l’authentification et de la session (comme vol de session ou récupération de mots de passe)), ```exposition de données sensibles``` (failles de sécurité liées aux données sensibles (mots de passe, numéros de carte de paiement, données personnelles et nécessité de chiffrer ces données), ```Cross Site Scripting``` (XSS) (injection de contenu dans une page, provoquant des actions non désirées sur une page Web)), entre autres.
+
+✅ **SOLUTION** : Un ```Web Application Firewall``` (WAF) protège le serveur d'applications Web dans le backend des multiples attaques concernant la couche applicative (web).
+La fonction du WAF est de garantir la sécurité du serveur Web en analysant/filtrant/surveillant les paquets de requête HTTP / HTTPS et les modèles de trafic. <br>
+Le WAF examine chaque demande envoyé au serveur, avant qu’elle n’atteigne l’application, de manière à vérifier que cette demande soit en conformité avec les règles du pare-feu. <br><br>
+
+Autrement dit, le WAF est un bouclier est placé entre l'application web et Internet. Un WAF est un type de proxy inversé qui protège le serveur en faisant passer les clients par le WAF avant d'atteindre le serveur.
+Le WAF constitue une première ligne de défense fiable pour les applications.
+
+Il est possible d'implémenter le WAF de 2 manières :
+* En software, c'est alors une application qui est installée sur le système d'exploitation 
+* En hardware, les fonctionnalités du WAF sont alors intégrées dans une solution d’appliance (= ??)
+
+
+Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politiques**. Ces politiques visent à protéger l'application contre les vulnérabilités en filtrant le trafic malveillant. <br><br>
+
+➝ Un bon WAF est un WAF pour lequel les politiques peuvent être modifiées rapidement et avec facilité, ce qui permet alors de réagir plus rapidement aux différents vecteurs d'attaque (exemple : lors d'une attaque DDoS, la limitation du débit peut être rapidement mise en œuvre en modifiant les politiques du WAF).
+
+***
+
 </details>
 
-<details><summary> Limitation du body payload - AFAIRE</summary><br>
+<details><summary> Limitation du body payload</summary>
+([[1|https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/]])([[2|https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/]])([[3|https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68]])<br><br>
 
+
+❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
+ 
+✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises), limiter le nombre de requêtes utilisateur 
+
+☑️ Mis en place : 
 ```js
 app.use(express.json({ limit: '10kb' }));
 ```
@@ -324,10 +353,16 @@ app.use(express.json({ limit: '10kb' }));
 
 </details>
 
-<details><summary> Limitation des requêtes utilisateurs - AFAIRE</summary><br>
+<details><summary> Limitation des requêtes utilisateurs</summary>
+([[1|https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/]])([[2|https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68]])<br><br>
+
+❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
+ 
+✅ **SOLUTION** : Limiter le nombre de requêtes utilisateur, une fois le nombre de requêtes épuisé, on peut le bloquer pendant un certain temps.
+
 
 Afin de réaliser ceci, on peut installer le *rate-limit* avec ```npm install express-rate-limit``` puis on le configure comme suivant : 
-
+☑️ Mis en place ??
 ```js
 limit = rateLimit({
    max: 100,// max requests
