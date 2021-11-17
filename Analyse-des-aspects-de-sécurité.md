@@ -182,6 +182,48 @@ app.use(xss());
 </details>
 
 
+<details><summary>Sécurisation database</summary><br>
+
+Afin de sécuriser la base de donnée, nous avons mis en place plusieurs chose : 
+
+## Création d'un utilisateur
+
+> L'utilisateur créer a un nom et mot de passe généré alléatoirement. 
+> L'utilisateur dispose uniquement des droits sur les tables de la base de donnée 'ProjetIntegration'
+
+
+> L'utilisateur ne peut pas DROP les tables ni supprimer la base de donnée
+
+## Sécurisation des ports
+
+> Les ports de la base de donnée ne sont pas exposés. De ce fait, elle n'est pas accessible de l'extérieur.
+
+## Protection contre les attaques d'injection
+
+> La base de donnée est protègée contre les injections SQL.
+ 
+</details>
+
+
+<details><summary>Isolation des services</summary><br>
+
+Afin d'isoler au mieux notre VPS, nous avons mis en place plusieurs sécuritées
+
+## Firewall :
+> Il s'agit d'un firewall présent sur OVH. Nous pouvons autoriser et refuser des connexions spécifiques.
+
+## FAil2Ban
+
+> Il s'agit d'un service s'installant sur le vps. Celui-ci blackliste une adresse IP si celle-ci se trompe plusieurs fois lors de la connexion.
+
+## Sécurisation du SSH
+
+Afin de sécuriser au mieux le SSH, nous avons : 
+1. Désactiver la connexion en root
+1. Désactiver la connexion via mot de passe
+1. Activer la connexion via clé SSH
+
+</details>
 
 ## Explication
 
