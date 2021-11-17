@@ -245,12 +245,12 @@ Afin de sécuriser au mieux le SSH, nous avons :
 
 ## Explication
 
-<details><summary>En-têtes de sécurité HTTP (7)</summary><br>
+<details><summary>En-têtes de sécurité HTTP ([[7|https://www.keycdn.com/blog/http-security-headers]])</summary><br>
 
 Les en-têtes de sécurité HTTP permettent d'indiquer au navigateur comment se comporter lorsqu'il traite le contenu d'un site Web. <br>
 Certaines en-têtes sont importantes à mettre en place. <br>
 
-<details><summary>&ensp; Strict Transport Security (1)(5)(6)(7)(10)</summary>
+<details><summary>&ensp; Strict Transport Security ([[1|https://https.cio.gov/hsts/]])([[5|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security]])([[6|https://hstspreload.org/]])([[7|https://www.keycdn.com/blog/http-security-headers]])([[10|https://thomasgriffin.com/enable-http-strict-transport-security-hsts-wordpress/]])</summary>
 
 ❌ **MENACE** : Si un site Web accepte une connexion via HTTP et se redirige vers HTTPS, les visiteurs peuvent d'abord communiquer avec la version non cryptée du site avant d'être redirigés. Cela crée une opportunité pour une attaque de type ```man-in-the-middle``` (rediriger un visiteur vers un site malveillant plutôt que la version sécurisée du site d'origine).
 
@@ -269,7 +269,7 @@ _Recommandé : la politique HSTS inclut tous les sous-domaines (<u>includeSubDom
 
 </details>
 
-<details><summary>&ensp; X-Content-Type-Options (2)(3)(7)(11)(12)</summary><br>
+<details><summary>&ensp; X-Content-Type-Options ([[2|https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options]])([[7|https://www.keycdn.com/blog/http-security-headers]])([[11|https://webhint.io/docs/user-guide/hints/hint-x-content-type-options/]])([[12|https://www.keycdn.com/support/what-is-mime-sniffing]])</summary><br>
 
 ❌ **MENACE** : Le reniflage MIME est une technique utilisée par certains navigateurs Web pour examiner le contenu d'une ressource particulière. Le but est de déterminer le format de fichier d'une ressource. (utile dans le cas où il n'y a pas assez d'informations de métadonnées présentes pour une ressource particulière, et donc laissant ainsi la possibilité que le navigateur interprète la ressource de manière incorrecte.)
 Le reniflage MIME peut également entraîner une faille de sécurité. Cette vulnérabilité peut être assez dangereuse tant pour les propriétaires de sites que pour les visiteurs. Un attaquant peut exploiter le reniflage MIME pour envoyer une attaque XSS (Cross Site Scripting). 
@@ -285,7 +285,7 @@ _Recommandé : Refuser le reniflage MIME (<u>nosniff</u>)._
 
 </details>
 
-<details><summary>&ensp; X-XSS-Protection (7)(8)</summary><br>
+<details><summary>&ensp; X-XSS-Protection ([[7|https://www.keycdn.com/blog/http-security-headers]])([[8|https://www.keycdn.com/blog/x-xss-protection]])</summary><br>
 
 ❌ **MENACE** : Le cross-site scripting (XSS) est majoritairement un moyen d'injecter du code qui exécutera des actions dans le navigateur de l'utilisateur au nom d'un site web. Cette action peut soit être visible par l'utilisateur, soit elle peut passer inaperçue en arrière plan. 
 
@@ -302,7 +302,7 @@ _Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demande
 
 </details>
 
-<details><summary>&ensp; X-Frame-Options (7)(13)(14)(15)</summary><br>
+<details><summary>&ensp; X-Frame-Options ([[7|https://www.keycdn.com/blog/http-security-headers]])([[13|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options]])([[14|https://www.justegeek.fr/proteger-son-site-web-avec-len-tete-x-frame-options/]])([[15|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options]])</summary><br>
 
 ❌ **MENACE** : Le  ```click-jacking```, qui consiste à inciter un utilisateur à cliquer sur quelque chose de différent de ce qu'il perçoit. Cela peut donc potentiellement révéler des informations confidentielles ou permettre à des tiers de prendre le contrôle de son ordinateur en le faisant cliquer sur des objets qui ont l'air inoffensifs.
 
@@ -320,7 +320,7 @@ _Recommandé : Activer la protection XSS (<u>X-XSS-Protection: 1</u>) et demande
 
 </details>
 
-<details><summary>&ensp; Referrer-Policy (16)(17)(18)(19)(20)</summary><br>
+<details><summary>&ensp; Referrer-Policy ([[16|https://searchengineland.com/need-know-referrer-policy-276185]])([[17|https://newbedev.com/http/headers/referrer-policy]])([[18|https://newbedev.com/http/headers/referer]])([[19|https://www.secpoint.com/scan-for-security-headers-enabled.html]])([[20|https://www.addictivetips.com/vpn/change-referer-header-settings/]])</summary><br>
 
 L'en-tête ```HTTP Referrer-Policy``` contrôle la quantité d'informations de référence (envoyées via l'en-tête Referer) à inclure dans les demandes.
 L'en-tête de requête Referer contient l'adresse de la page à l'origine de la requête (lorsque l'on suit un lien, cette en-tête possède l'URL de la page qui contient ce lien). Cette en-tête permet donc aux serveurs d'identifier d'où viennent les visiteurs et d'utiliser ces données à des fins d'analyse, de journalisation ou de mise en cache optimisée, par exemple. 
@@ -338,7 +338,7 @@ L'en-tête de requête Referer contient l'adresse de la page à l'origine de la 
 
 </details>
 
-<details><summary>&ensp; X-Powered-By (21)</summary><br>
+<details><summary>&ensp; X-Powered-By ([[21|https://headerinspector.com/library/?header=x-powered-by]])</summary><br>
 
 L'en-tête ```HTTP X-Powered-By``` informe le client (navigateur) du logiciel qui "alimente" un serveur web.
 
@@ -349,7 +349,7 @@ _Recommandé : désactiver ce header._
 
 </details>
 
-<details><summary>&ensp; Permission Policy - AFAIRE (22)(23)(24)</summary><br>
+<details><summary>&ensp; Permission Policy - AFAIRE ([[22|https://www.justegeek.fr/mettre-en-place-permissions-policy-len-tete-http-qui-remplace-le-feature-policy/]])([[23|https://www.w3.org/TR/permissions-policy-1/]])([[24|https://www.permissionspolicy.com/]])</summary><br>
 
 L'en-tête ```HTTP Permission Policy``` vise à contrôler (à autoriser ou restreindre) les fonctionnalités des navigateurs qui le prennent en compte lorsqu'ils servent le contenu de notre site. Le but final est d'éviter que des fonctionnalités inutiles pour le site soient exploitées de manière malicieuse. <br>
 Cette en-tête est une mise à jour de l'en-tête ```Feature-Policy```.
@@ -392,7 +392,7 @@ Pour chacun des paramètres ci-dessous, il existe 4 directives possibles ; ```*`
 
 </details>
 
-<details><summary>&ensp; Expect-CT (7)(25)</summary><br>
+<details><summary>&ensp; Expect-CT ([[7|https://www.keycdn.com/blog/http-security-headers]])([[25|https://docs.report-uri.com/setup/ect/]])</summary><br>
 
 ❌ **MENACE** : 
 
@@ -410,46 +410,15 @@ maxAge: 86400,
     enforce: true,
     reportUri: "https://example.com/report",
 
-
-(25) https://docs.report-uri.com/setup/ect/
-
-
-
 ***
 
 </details>
 
 > Pour vérifier ses en-têtes, on peut utiliser le site [[keycdn|https://tools.keycdn.com/curl]], ou tout simplement aller dans les en-têtes de réponse de Chrome DevTools.
 
-(1) https://https.cio.gov/hsts/
-(2) https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options
-(3) https://developer.mozilla.org/fr/docs/Web/HTTP/Headers/X-Content-Type-Options
-(4) https://helmetjs.github.io/
-(5) https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
-(6) https://hstspreload.org/
-(7) https://www.keycdn.com/blog/http-security-headers
-(8) https://www.keycdn.com/blog/x-xss-protection
-(9) https://www.immuniweb.com/blog/http-security-headers-application-security.html
-(10) https://thomasgriffin.com/enable-http-strict-transport-security-hsts-wordpress/
-(11) https://webhint.io/docs/user-guide/hints/hint-x-content-type-options/
-(12) https://www.keycdn.com/support/what-is-mime-sniffing
-(13) https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
-(14) https://www.justegeek.fr/proteger-son-site-web-avec-len-tete-x-frame-options/
-(15) https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
-(16) https://searchengineland.com/need-know-referrer-policy-276185
-(17) https://newbedev.com/http/headers/referrer-policy
-(18) https://newbedev.com/http/headers/referer
-(19) https://www.secpoint.com/scan-for-security-headers-enabled.html
-(20) https://www.addictivetips.com/vpn/change-referer-header-settings/
-(21) https://headerinspector.com/library/?header=x-powered-by
-(22) https://www.justegeek.fr/mettre-en-place-permissions-policy-len-tete-http-qui-remplace-le-feature-policy/
-(23) https://www.w3.org/TR/permissions-policy-1/
-(24) https://www.permissionspolicy.com/
-
-
 </details>
 
-<details><summary>WAF (1)(2)(3)</summary><br>
+<details><summary>WAF ([[1|https://www.oracle.com/fr/security/waf-definition-pare-feu.html]])([[2|https://www.cloudflare.com/fr-fr/learning/ddos/glossary/web-application-firewall-waf/]])([[3|https://www.acrosec.jp/what-is-a-waf-used-for/?lang=en]])([[4|https://www.techopedia.com/definition/29828/web-application-firewall-waf]])([[5|https://www.f5.com/services/resources/glossary/web-application-firewall]])([[6|https://fr.wikipedia.org/wiki/Open_Web_Application_Security_Project#Top_Ten_OWASP]])</summary><br>
 
 ❌ **MENACE** : les ```attaques DDOS```, les ```malwares```, ou encore les top 10 de l'OSWAP (= liste fondamentale des vulnérabilités applicatives les plus connues, dont entre autres attaques par injection (injection SQL, shell...), ```authentification défaillante``` (casser la gestion de l’authentification et de la session (comme vol de session ou récupération de mots de passe)), ```exposition de données sensibles``` (failles de sécurité liées aux données sensibles (mots de passe, numéros de carte de paiement, données personnelles et nécessité de chiffrer ces données), ```Cross Site Scripting``` (XSS) (injection de contenu dans une page, provoquant des actions non désirées sur une page Web)), entre autres.
 
@@ -469,42 +438,25 @@ Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politique
 
 ➝ Un bon WAF est un WAF pour lequel les politiques peuvent être modifiées rapidement et avec facilité, ce qui permet alors de réagir plus rapidement aux différents vecteurs d'attaque (exemple : lors d'une attaque DDoS, la limitation du débit peut être rapidement mise en œuvre en modifiant les politiques du WAF).
 
-
-(1) https://www.oracle.com/fr/security/waf-definition-pare-feu.html
-(2) https://www.cloudflare.com/fr-fr/learning/ddos/glossary/web-application-firewall-waf/
-
-(3) https://www.acrosec.jp/what-is-a-waf-used-for/?lang=en
-(4) https://www.techopedia.com/definition/29828/web-application-firewall-waf
-(5) https://www.f5.com/services/resources/glossary/web-application-firewall
-(6) https://fr.wikipedia.org/wiki/Open_Web_Application_Security_Project#Top_Ten_OWASP
-
 ***
 
 </details>
 
-<details><summary> Limitation du body payload </summary><br>
+<details><summary> Limitation du body payload ([[1|https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/]])([[2|https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/]])([[3|https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68]])</summary><br>
 
 ❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
  
 ✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises), limiter le nombre de requêtes utilisateur 
 
-Sources : 
-- https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
-- https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/
-- https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
-
+***
 
 </details>
 
-<details><summary> Limitation des requêtes utilisateurs </summary><br>
+<details><summary> Limitation des requêtes utilisateurs ([[1|https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/]])([[2|https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68]])</summary><br>
 
 ❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
  
 ✅ **SOLUTION** : Limiter le nombre de requêtes utilisateur, une fois le nombre de requêtes épuisé, on peut le bloquer pendant un certain temps.
-
-Sources : 
-- https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/
-- https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68
 
 </details>
 
