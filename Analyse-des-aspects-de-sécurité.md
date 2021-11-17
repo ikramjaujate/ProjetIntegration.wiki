@@ -75,7 +75,7 @@ prefetch-src 'self'; worker-src 'self';"
 
 ❌ **MENACE** : Si un site Web accepte une connexion via HTTP et se redirige vers HTTPS, les visiteurs peuvent d'abord communiquer avec la version non cryptée du site avant d'être redirigés. Cela crée une opportunité pour une attaque de type ```man-in-the-middle``` (rediriger un visiteur vers un site malveillant plutôt que la version sécurisée du site d'origine).
 
-✅ **SOLUTION** : L'en-tête HTTP ```Strict Transport Security``` (HSTS) informe le navigateur qu'il ne doit jamais charger un site en utilisant HTTP et qu'il doit automatiquement convertir toutes les tentatives d'accès au site en utilisant HTTP en requêtes HTTPS. <br><br>
+✅ **SOLUTION** : L'en-tête HTTP ```Strict Transport Security``` (HSTS) informe le navigateur qu'il ne doit jamais charger un site en utilisant HTTP et qu'il doit automatiquement convertir toutes les tentatives d'accès au site en utilisant HTTP en requêtes HTTPS. <br>
 
 #### Paramètres existants :
 * ```max-age=<expire-time>``` : temps (en secondes) pendant lequel le navigateur doit se souvenir qu'un site ne peut être consulté qu'en utilisant HTTPS. <br>
@@ -128,7 +128,7 @@ app.use(helmet.noSniff());
 
 ❌ **MENACE** : Le cross-site scripting (XSS) est majoritairement un moyen d'injecter du code qui exécutera des actions dans le navigateur de l'utilisateur au nom d'un site web. Cette action peut soit être visible par l'utilisateur, soit elle peut passer inaperçue en arrière plan. 
 
-✅ **SOLUTION** : L'en-tête ```X-XSS-Protection``` est conçu pour activer le filtre XSS intégré aux navigateurs Web modernes. Ce filtre est généralement activé par défaut, mais préciser cette en-tête permet de le renforcer. <br><br>
+✅ **SOLUTION** : L'en-tête ```X-XSS-Protection``` est conçu pour activer le filtre XSS intégré aux navigateurs Web modernes. Ce filtre est généralement activé par défaut, mais préciser cette en-tête permet de le renforcer. <br>
 
 #### Valeurs possibles 
 * ```X-XSS-Protection: 0``` = désactive le filtre XSS
@@ -152,10 +152,9 @@ app.use(helmet.xssFilter());
 
 ❌ **MENACE** : Le  ```click-jacking```, qui consiste à inciter un utilisateur à cliquer sur quelque chose de différent de ce qu'il perçoit. Cela peut donc potentiellement révéler des informations confidentielles ou permettre à des tiers de prendre le contrôle de son ordinateur en le faisant cliquer sur des objets qui ont l'air inoffensifs.
 
-✅ **SOLUTION** : L'en-tête ```X-Frame-Options``` offre une protection contre le click-jacking en empêchant le chargement des iframes sur le site Web en question. La balise iframe est une balise permettant d'afficher sur une page web le contenu d'une autre page. Il serait donc possible pour un pirate d'embarquer la page web qu'il souhaite dans un iframe et d'en modifier le comportement. Ainsi, il pourrait duper l'internaute et récupérer des identifiants et mots de passe par exemple. <br><br>
+✅ **SOLUTION** : L'en-tête ```X-Frame-Options``` offre une protection contre le click-jacking en empêchant le chargement des iframes sur le site Web en question. La balise iframe est une balise permettant d'afficher sur une page web le contenu d'une autre page. Il serait donc possible pour un pirate d'embarquer la page web qu'il souhaite dans un iframe et d'en modifier le comportement. Ainsi, il pourrait duper l'internaute et récupérer des identifiants et mots de passe par exemple. <br>
 
 ### Valeurs possibles 
-
 * ```X-Frame-Options: "deny"``` = interdit tout chargement de la page à l'intérieur d'un iframe (même depuis le site même)
 * ```X-Frame-Options: "sameorigin"``` = inclusion autorisée seulement si la page appelante possède la même origine (= même domaine, même protocole, même port)
 * ```X-Frame-Options: "allow-from <url>"``` = autorise les domaines précisés à inclure la page dans un iframe (directive devenue obsolète car ne fonctionne plus dans les navigateurs modernes)
@@ -181,10 +180,9 @@ app.use(
 ([[16|https://searchengineland.com/need-know-referrer-policy-276185]])([[17|https://newbedev.com/http/headers/referrer-policy]])([[18|https://newbedev.com/http/headers/referer]])([[19|https://www.secpoint.com/scan-for-security-headers-enabled.html]])([[20|https://www.addictivetips.com/vpn/change-referer-header-settings/]])<br><br>
 
 L'en-tête ```HTTP Referrer-Policy``` contrôle la quantité d'informations de référence (envoyées via l'en-tête Referer) à inclure dans les demandes.
-L'en-tête de requête Referer contient l'adresse de la page à l'origine de la requête (lorsque l'on suit un lien, cette en-tête possède l'URL de la page qui contient ce lien). Cette en-tête permet donc aux serveurs d'identifier d'où viennent les visiteurs et d'utiliser ces données à des fins d'analyse, de journalisation ou de mise en cache optimisée, par exemple. 
+L'en-tête de requête Referer contient l'adresse de la page à l'origine de la requête (lorsque l'on suit un lien, cette en-tête possède l'URL de la page qui contient ce lien). Cette en-tête permet donc aux serveurs d'identifier d'où viennent les visiteurs et d'utiliser ces données à des fins d'analyse, de journalisation ou de mise en cache optimisée, par exemple. <br>
 
 ### Valeurs possibles 
-
 * ```Referrer-Policy : no-referrer``` = En-tête Referer entièrement omise, aucune information de référence n'est envoyée
 * ```Referrer-Policy : no-referrer-when-downgrade``` = Valeur par défaut ; l'origine + le chemin + la chaîne de requête de l'URL sont envoyés en tant que référent quand le niveau de sécurité du protocole reste le même (HTTP→HTTP, HTTPS→HTTPS) ou s'améliore (HTTP→HTTPS), mais pas envoyé vers des destinations moins sécurisées (HTTPS→HTTP)
 * ```Referrer-Policy : origin``` = N'envoye que l'origine du document comme référent (exemple = un document à l'adresse https://example.com/page.html enverra le référent https://example.com/)
@@ -210,8 +208,7 @@ app.use(
 <details><summary>&ensp; X-Powered-By</summary>
 ([[21|https://headerinspector.com/library/?header=x-powered-by]]) <br><br>
 
-L'en-tête ```HTTP X-Powered-By``` informe le client (navigateur) du logiciel qui "alimente" un serveur web.
-
+L'en-tête ```HTTP X-Powered-By``` informe le client (navigateur) du logiciel qui "alimente" un serveur web. <br>
 
 La désactivation de cette en-tête réduit la précision de l'empreinte digitale du logiciel du serveur web et ajoute une couche de complexité pour unattaquant, car cela permet d'éviter de donner trop d'informations à ce dernier concernant la technologie utilisée dans le site web.
 
@@ -226,14 +223,13 @@ app.use(helmet.hidePoweredBy());
 
 </details>
 
-<details><summary>&ensp; Permission Policy - AFAIRE</summary>
+<details><summary>&ensp; Permission Policy</summary>
 ([[22|https://www.justegeek.fr/mettre-en-place-permissions-policy-len-tete-http-qui-remplace-le-feature-policy/]])([[23|https://www.w3.org/TR/permissions-policy-1/]])([[24|https://www.permissionspolicy.com/]])<br><br>
 
 L'en-tête ```HTTP Permission Policy``` vise à contrôler (à autoriser ou restreindre) les fonctionnalités des navigateurs qui le prennent en compte lorsqu'ils servent le contenu de notre site. Le but final est d'éviter que des fonctionnalités inutiles pour le site soient exploitées de manière malicieuse. <br>
-Cette en-tête est une mise à jour de l'en-tête ```Feature-Policy```.
+Cette en-tête est une mise à jour de l'en-tête ```Feature-Policy```. <br>
 
 ### Paramètres possibles 
-
 Pour chacun des paramètres ci-dessous, il existe 4 directives possibles ; ```*``` (permettre la fonctionnalité, quelle que soit son origine), ```'self'``` (permettre d'autoriser les fonctionnalités seulement si elles proviennent du même domaine), ```src``` (définir une source pour laquelle la fonctionnalité est activée), et ```()``` (interdire purement et simplement l'utilisation de la fonctionnalité) ; 
 
 * accelerometer
@@ -282,25 +278,17 @@ app.use(permissionsPolicy({
 <details><summary>&ensp; Expect-CT</summary>
 ([[7|https://www.keycdn.com/blog/http-security-headers]])([[25|https://docs.report-uri.com/setup/ect/]])<br><br>
 
-❌ **MENACE** : 
-
-✅ **SOLUTION** : L'en-tête ```Expect-CT``` empêche l'utilisation de certificats émis à tort en permettant aux sites Web de signaler et, éventuellement, d'appliquer les exigences de transparence des certificats. Lorsque cet en-tête est activé, le site Web demande au navigateur de vérifier si le certificat apparaît ou non dans les journaux CT (CT = transparence des certificats) publics.
-La CT s'agit d'une exigence selon laquelle tous les certificats émis doivent être enregistrés dans un journal public et vérifiable afin qu'aucun certificat ne puisse exister en secret. Les sites Web doivent prouver que leurs certificats ont été enregistrés dans CT en fournissant des horodatages de certificats signés (SCT). L'en-tête Expect-CT permet de savoir si le site rempli cette obligation.
+✅ **SOLUTION** : L'en-tête ```Expect-CT``` empêche l'utilisation de certificats émis à tort en permettant aux sites Web de signaler et, éventuellement, d'appliquer les exigences de transparence des certificats. Lorsque cet en-tête est activé, le site Web demande au navigateur de vérifier si le certificat apparaît ou non dans les journaux CT (CT = transparence des certificats) publics. <br>
+La CT s'agit d'une exigence selon laquelle tous les certificats émis doivent être enregistrés dans un journal public et vérifiable afin qu'aucun certificat ne puisse exister en secret. Les sites Web doivent prouver que leurs certificats ont été enregistrés dans CT en fournissant des horodatages de certificats signés (SCT). L'en-tête Expect-CT permet de savoir si le site rempli cette obligation. <br>
 
 ### Paramètres possibles
-
 * ```max-age``` = nombre de secondes après la réception du champ d'en-tête Expect-CT pendant lesquelles l'agent utilisateur doit considérer l'hôte du message reçu comme un hôte Expect-CT connu
 * ```report-uri="<uri>"``` = URI où l'agent utilisateur doit signaler les échecs de Expect-CT - paramètre facultatif
 * ```enforce``` = Signale à l'agent utilisateur que la conformité à la politique de CT doit être appliquée (plutôt que de seulement signaler la conformité) et que l'agent utilisateur doit refuser les futures connexions qui violent sa politique de CT - paramètre facultatif
 
-
-maxAge: 86400,
-    enforce: true,
-    reportUri: "https://example.com/report",
-
 ☑️ Mis en place : 
 ```js
-app.use(expectCt({ maxAge: 123 }));
+app.use(expectCt({ maxAge: 86400}));
 ```
 
 ***
@@ -311,22 +299,17 @@ app.use(expectCt({ maxAge: 123 }));
 
 </details>
 
-<details><summary>WAF - AFAIRE</summary>
+<details><summary>WAF</summary>
 ([[1|https://www.oracle.com/fr/security/waf-definition-pare-feu.html]])([[2|https://www.cloudflare.com/fr-fr/learning/ddos/glossary/web-application-firewall-waf/]])([[3|https://www.acrosec.jp/what-is-a-waf-used-for/?lang=en]])([[4|https://www.techopedia.com/definition/29828/web-application-firewall-waf]])([[5|https://www.f5.com/services/resources/glossary/web-application-firewall]])([[6|https://fr.wikipedia.org/wiki/Open_Web_Application_Security_Project#Top_Ten_OWASP]])<br><br>
 
 ❌ **MENACE** : les ```attaques DDOS```, les ```malwares```, ou encore les top 10 de l'OSWAP (= liste fondamentale des vulnérabilités applicatives les plus connues, dont entre autres attaques par injection (injection SQL, shell...), ```authentification défaillante``` (casser la gestion de l’authentification et de la session (comme vol de session ou récupération de mots de passe)), ```exposition de données sensibles``` (failles de sécurité liées aux données sensibles (mots de passe, numéros de carte de paiement, données personnelles et nécessité de chiffrer ces données), ```Cross Site Scripting``` (XSS) (injection de contenu dans une page, provoquant des actions non désirées sur une page Web)), entre autres.
 
 ✅ **SOLUTION** : Un ```Web Application Firewall``` (WAF) protège le serveur d'applications Web dans le backend des multiples attaques concernant la couche applicative (web).
 La fonction du WAF est de garantir la sécurité du serveur Web en analysant/filtrant/surveillant les paquets de requête HTTP / HTTPS et les modèles de trafic. <br>
-Le WAF examine chaque demande envoyé au serveur, avant qu’elle n’atteigne l’application, de manière à vérifier que cette demande soit en conformité avec les règles du pare-feu. <br><br>
+Le WAF examine chaque demande envoyé au serveur, avant qu’elle n’atteigne l’application, de manière à vérifier que cette demande soit en conformité avec les règles du pare-feu. <br>
 
 Autrement dit, le WAF est un bouclier est placé entre l'application web et Internet. Un WAF est un type de proxy inversé qui protège le serveur en faisant passer les clients par le WAF avant d'atteindre le serveur.
 Le WAF constitue une première ligne de défense fiable pour les applications.
-
-Il est possible d'implémenter le WAF de 2 manières :
-* En software, c'est alors une application qui est installée sur le système d'exploitation 
-* En hardware, les fonctionnalités du WAF sont alors intégrées dans une solution d’appliance (= ??)
-
 
 Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politiques**. Ces politiques visent à protéger l'application contre les vulnérabilités en filtrant le trafic malveillant. <br><br>
 
@@ -339,10 +322,9 @@ Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politique
 <details><summary> Limitation du body payload</summary>
 ([[1|https://www.futura-sciences.com/tech/definitions/internet-deni-service-2433/]])([[2|https://www.it-swarm-fr.com/fr/node.js/quest-ce-que-body-analyseur-fait-avec-express/825575205/]])([[3|https://itnext.io/make-security-on-your-nodejs-api-the-priority-50da8dc71d68]])<br><br>
 
-
 ❌ **MENACE** : Les attaques de déni de service ayant pour but de perturber/paralyser le fonctionnement d'un serveur.
  
-✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises), limiter le nombre de requêtes utilisateur 
+✅ **SOLUTION** : Limiter le body payload avec un body-parser (analyse les données codées JSON, tampon, chaîne et URL soumises), limiter le nombre de requêtes utilisateur. <br>
 
 ☑️ Mis en place : 
 ```js
@@ -361,7 +343,7 @@ app.use(express.json({ limit: '10kb' }));
 ✅ **SOLUTION** : Limiter le nombre de requêtes utilisateur, une fois le nombre de requêtes épuisé, on peut le bloquer pendant un certain temps.
 
 
-Afin de réaliser ceci, on peut installer le *rate-limit* avec ```npm install express-rate-limit``` puis on le configure comme suivant : 
+Afin de réaliser ceci, on peut installer le *rate-limit* avec ```npm install express-rate-limit``` puis on le configure comme suivant : <br>
 ☑️ Mis en place ??
 ```js
 limit = rateLimit({
