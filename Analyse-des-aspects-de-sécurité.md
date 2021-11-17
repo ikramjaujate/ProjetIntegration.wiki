@@ -222,58 +222,6 @@ app.use(helmet.hidePoweredBy());
 
 </details>
 
-<details><summary>&ensp; Permission Policy</summary>
-([[22|https://www.justegeek.fr/mettre-en-place-permissions-policy-len-tete-http-qui-remplace-le-feature-policy/]])([[23|https://www.w3.org/TR/permissions-policy-1/]])([[24|https://www.permissionspolicy.com/]])<br><br>
-
-L'en-tête ```HTTP Permission Policy``` vise à contrôler (à autoriser ou restreindre) les fonctionnalités des navigateurs qui le prennent en compte lorsqu'ils servent le contenu de notre site. Le but final est d'éviter que des fonctionnalités inutiles pour le site soient exploitées de manière malicieuse. <br>
-Cette en-tête est une mise à jour de l'en-tête ```Feature-Policy```. <br>
-
-### Paramètres possibles 
-Pour chacun des paramètres ci-dessous, il existe 4 directives possibles ; ```*``` (permettre la fonctionnalité, quelle que soit son origine), ```'self'``` (permettre d'autoriser les fonctionnalités seulement si elles proviennent du même domaine), ```src``` (définir une source pour laquelle la fonctionnalité est activée), et ```()``` (interdire purement et simplement l'utilisation de la fonctionnalité) ; 
-
-* accelerometer
-* ambient-light-sensor
-* autoplay 
-* battery 
-* camera
-* display-capture
-* document-domain
-* encrypted-media
-* fullscreen
-* geolocation
-* gyroscope
-* layout-animations
-* legacy-image-formats
-* magnetometer
-* microphone
-* midi
-* notifications
-* oversized-images
-* payment
-* picture-in-picture
-* publickey-credentials-get
-* push
-* speaker
-* sync-xhr
-* usb
-* vibrate
-* vr (encore actif, mais déprécié)
-* wake-lock
-* xr-spatial-tracking
-
-☑️ Mis en place : 
-```js
-app.use(permissionsPolicy({
-  features: {
-    fullscreen: ['self']
-  }
-}));
-```
-
-***
-
-</details>
-
 <details><summary>&ensp; Expect-CT</summary>
 ([[7|https://www.keycdn.com/blog/http-security-headers]])([[25|https://docs.report-uri.com/setup/ect/]])<br><br>
 
