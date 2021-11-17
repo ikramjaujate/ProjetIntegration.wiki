@@ -27,6 +27,17 @@ TLS signifie `Transport Layer Security` , c’est-à-dire `sécurité de la couc
 ![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/ssl.png)
 </details>
 
+<details><summary>Hashage des mots de passe</summary>
+
+
+Dans le cadre de la connexion, nous avons utilisé un hashage sur les mots de passe. Pour faire ceci, nous avons utilisé `bcrypt`.
+
+Une chaîne de hachage bcrypt est de la forme :
+
+![](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/encrypt.png)
+
+</details>
+
 <details><summary>En-têtes de sécurité HTTP</summary><br>
 
 <details><summary>&ensp; Content-Security-Policy</summary><br>
