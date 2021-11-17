@@ -57,38 +57,50 @@ Nous avons prévu plus de tâches/US pour ce sprint-ci car celui-ci dure 3 semai
 
 ## Sprint Review - *Corentin Dallenogare* :
 ### Comment s'est passé la démonstration ? 
-Dans l'ensemble, la demonstration s'est bien passée. 
+Dans l'ensemble, la démonstration s'est bien passée. Quelques petites remarques vont nous aider à améliorer l'expérience utilisateur.
 
-👉🏼 **Démonstration des leds** : Corentin a montré que lorsque la caméra de la webcam le reconnait, la led verte s'allume. Dans le cas contraire, la led rouge s'allume.  
+👉🏼 **US 21 : Démonstration des leds** : Corentin a montré que lorsque la caméra de la webcam le reconnait, la led verte s'allume. Dans le cas contraire, la led rouge s'allume.  
 _Remarques_ :  _Pas de remarques_
 
-👉🏼 **US23** :  
+👉🏼 **US10 recevoir des photos des personnes** :  Il est possible de prendre des photo des personnes présentent devant la porte via un bouton
 _Remarques_ : 
 
-  
-👉🏼 **US 10/11** :    
-_Remarque_  : _Pas de remarques_
+👉🏼 **US11 connaître rapidement l’état de ma caméra** :  Il est possible de visionner ses caméra à distance
+_Remarques_ : 
+> pourquoi utiliser cam2 comme url?
+> Donner un titre à la page
+> Potentiellement donner une description de page, si nécessaire
+> Mettre des boutons visible afin d'accéder aux fonctionnalités
+> Ajouter une barre pour scroller
+> Réfléchir à l'option de recherche. Est elle plus importante que l'option de tri?
 
-👉🏼 **US 5** :    
+👉🏼 **US 4 ajouter/créer des utilisateurs** :    Il est possible d'ajouter des utilisateurs directement via la page web. Nous pouvons spécifier le grade et les photos 
 _Remarque_ :  
+> Il vaut mieux qu'un seul bouton pour envoyer les photo et le formulaire
+> On envoie formulaire via l'url, il est recommandé de le faire via le body
+> Définir le nom de la page
+> Mettre plutôt un logo 'poubelle' pour la suppression d'une personne
+> Que se passe t'il si nous avons 2 personnes avec le même nom et prénom?
  
 
 ### Impact sur le projet et avis du client  
   
   
   
-**Page Acceuil** :     
+**Page Utilisateurs** :     
   
-📍   
-📍 
+📍   Modification du logo de suppression
+📍   Réflexion si nous avons  2 personnes avec le même nom et prénom
   
-**Barre de Navigation** :  
+**Home** :  
       
-📍 
-📍 
+📍   La page regroupe maintenant toutes les caméras
+📍   Futur ajout d'option de recherche
 
-**Page Grades** :  
-      
+
 
 **Notes générales** :   
    
+📍   Il faut penser à mettre toutes les parties ensemble (raspberry + application web)
+📍   Il faut bien sécuriser le backend pour éviter les problèmes
+📍   Bien sécuriser les routes
