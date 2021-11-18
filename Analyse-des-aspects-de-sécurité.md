@@ -249,6 +249,10 @@ Le WAF constitue une première ligne de défense fiable pour les applications.
 Un WAF fonctionne grâce à un ensemble de règles souvent appelées **politiques**. Ces politiques visent à protéger l'application contre les vulnérabilités en filtrant le trafic malveillant. <br><br>
 
 ➝ Un bon WAF est un WAF pour lequel les politiques peuvent être modifiées rapidement et avec facilité, ce qui permet alors de réagir plus rapidement aux différents vecteurs d'attaque (exemple : lors d'une attaque DDoS, la limitation du débit peut être rapidement mise en œuvre en modifiant les politiques du WAF).
+`app.use(Waf.WafMiddleware(wafrules.DefaultSettings));
+
+
+`
 
 ***
 
