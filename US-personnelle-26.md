@@ -44,9 +44,7 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
 - [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur une carte d'un utilisateur, un pop-up s'affiche avec toutes les infos sur ce dernier.
 - [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté du grade de l'utilisateur choisi, je puisse choisir un autre grade.
 - [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté le nom de l'utilisateur choisi, je puisse attribuer un nouveau nom à ce dernier.
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté la photo de l'utilisateur choisi, je puisse choisir une nouvelle ou aucune à ce dernier.
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je scroll vers le bas dans la carte de l'utilisateur, je puisse voir toutes les photos lui appartenant.
-- [ ] En tant qu'administrateur, je m’attends à pouvoir ajouter des nouvelles photos à l'utilisateur.
+- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je click sur le bouton ayant les nombre de photo dans la carte de l'utilisateur, je puisse voir toutes les photos lui appartenant.
 - [ ] En tant qu'administrateur, je m’attends à pouvoir éliminer des photos de l'utilisateur.
 - [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône 🗑 situé dans la carte de l'utilisateur, je puisse éliminer définitivement ce dernier.
 
