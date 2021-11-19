@@ -186,6 +186,9 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 3 Justine, D. (2019, 26 juin). Bibliographie. Scribbr. Consulté le 29 octobre 2021, à l'adresse https://www.scribbr.fr/citation-des-sources/une-bibliographie/
 * 4 Enlever le fond d’une image. (s. d.). PicWish. Consulté le 4 novembre 2021, à l’adresse https://picwish.com/fr/
 * 5 L., L. (2021, 18 octobre). How to Generate SSH Keys on PuTTY. Hostinger Tutorials. Consulté le 6 novembre 2021, à l’adresse https://www.hostinger.com/tutorials/vps/how-to-generate-ssh-keys-on-putty
+* 6 Borges, E. (2019, 18 avril). Top 13 Online Vulnerability Scanning Tools. SecurityTrails. Consulté le 17 novembre 2021, à l’adresse https://securitytrails.com/blog/online-vulnerability-scanning-tools
+* 7 Kumar, C. (2021, 14 janvier). 12 Online Free Tools to Scan Website Security Vulnerabilities & Malware. Geekflare. Consulté le 17 novembre 2021, à l’adresse https://geekflare.com/online-scan-website-security-vulnerabilities/
+* 8 Rydstedt, G. (s. d.). Clickjacking | OWASP. OWASP. Consulté le 17 novembre 2021, à l’adresse https://owasp.org/www-community/attacks/Clickjacking
 
 ## Scanneur et générateur
 * 1 Website Vulnerability Scanner. Consulté le 8 novembre 2021, à l'adresse https://pentest-tools.com/website-vulnerability-scanning/website-scanner
@@ -201,3 +204,7 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 11 Pingdom Website Speed Test. Consulté le 15 novembre 2021, à l'adresse https://tools.pingdom.com/
 * 12 Permissions Policy HTTP Header Generator. Consulté le 16 novembre 2021, à l'adresse https://www.permissionspolicy.com/
 * 13 RapidSec — Web Security Automation. (s. d.). Https://App.Rapidsec.Com. Consulté le 16 novembre 2021, à l’adresse https://app.rapidsec.com/orgs/7fa0fad0-0cb3-46bd-97ba-16c4f2d39d1f/projects/70162b2b-00c1-496e-86c6-7758d44527ca/stages/452d046c-f17a-48d8-9182-538b5fb80cbb/sites/29cca4f3-eb63-4b97-8454-1d3ffa0e1423/csp?configVersion=-1
+* 14 SEO Spam Detector. (s. d.). Astra. Consulté le 17 novembre 2021, à l’adresse https://securityscan.getastra.com/seo-spam
+* 15 Malware Scan. (s. d.). Astra. Consulté le 17 novembre 2021, à l’adresse https://securityscan.getastra.com/malware-scanner
+* 16 Security Audit. (s. d.). Astra. Consulté le 17 novembre 2021, à l’adresse https://securityscan.getastra.com/security-audit
+* 17 OWASP ZAP Online Scan. (s. d.). HostedScan Security. Consulté le 17 novembre 2021, à l’adresse https://hostedscan.com/owasp-vulnerability-scan/
