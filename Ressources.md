@@ -53,6 +53,7 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 26 How can I change value of prop in react? (2017, 13 juin). Stack Overflow. Consulté le 29 octobre 2021, à l’adresse https://stackoverflow.com/questions/44519475/how-can-i-change-value-of-prop-in-react
 * 27 Khadra, F. (s. d.). Render more than string | React-Toastify. React-Toastify. Consulté le 1 novembre 2021, à l’adresse https://fkhadra.github.io/react-toastify/render-what-you-want/
 * 28 cypress-io. (2019, 20 janvier). Bootstrap modal support seems to have regressed · Issue #3175 · cypress-io/cypress. GitHub. Consulté le 15 novembre 2021, à l’adresse https://github.com/cypress-io/cypress/issues/3175
+* 29 Implementing Dark Mode In React Apps Using styled-components. (2020, 2 mai). Smashing Magazine. Consulté le 21 novembre 2021, à l’adresse https://www.smashingmagazine.com/2020/04/dark-mode-react-apps-styled-components/
 
 
 ## ♻ Backend Node
@@ -189,6 +190,12 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 6 Borges, E. (2019, 18 avril). Top 13 Online Vulnerability Scanning Tools. SecurityTrails. Consulté le 17 novembre 2021, à l’adresse https://securitytrails.com/blog/online-vulnerability-scanning-tools
 * 7 Kumar, C. (2021, 14 janvier). 12 Online Free Tools to Scan Website Security Vulnerabilities & Malware. Geekflare. Consulté le 17 novembre 2021, à l’adresse https://geekflare.com/online-scan-website-security-vulnerabilities/
 * 8 Rydstedt, G. (s. d.). Clickjacking | OWASP. OWASP. Consulté le 17 novembre 2021, à l’adresse https://owasp.org/www-community/attacks/Clickjacking
+* 9 Cravit, R. (2019, août 21). How to Use Color Blind Friendly Palettes to Make Your Charts Accessible. Venngage. Consulté le 21 novembre 2021, à l’adresse https://venngage.com/blog/color-blind-friendly-palette/#4
+* 10 Saunders, W. (2021, 25 février). Designing & Testing Websites for Color Blindness Accessibility. TestLodge Blog. Consulté le 21 novembre 2021, à l’adresse https://blog.testlodge.com/color-blindness-accessibility/
+* 11 Brinkmann, M. (2018, 4 janvier). Run color blindness tests on your websites. GHacks Technology News. Consulté le 21 novembre 2021, à l’adresse https://www.ghacks.net/2017/03/02/run-color-blindness-tests-on-your-websites/
+* 12 WebAIM. (s. d.). WAVE Evaluation Tool. Chrome Web Store. Consulté le 21 novembre 2021, à l’adresse https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh/related?ucbcb=1
+* 13 Mangan, T. (2021, 28 octobre). Red-green color blindness. All About Vision. Consulté le 31 octobre 2021, à l’adresse https://www.allaboutvision.com/conditions/color-blindness/red-green-color-blindness/
+
 
 ## Scanneur et générateur
 * 1 Website Vulnerability Scanner. Consulté le 8 novembre 2021, à l'adresse https://pentest-tools.com/website-vulnerability-scanning/website-scanner
