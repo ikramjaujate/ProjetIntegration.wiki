@@ -642,6 +642,7 @@ je souhaite pouvoir gérer mes données personnelles <br>
 ```
 Système permettant de modifier ses données personnelles, telles que :
   - modification du mot de passe
+  - modification du username
   - activation/désactivation d'un mode de couleur sombre
   - activation/désactivation d'un mode de couleur adapté aux daltoniens
 ```
@@ -649,9 +650,11 @@ Système permettant de modifier ses données personnelles, telles que :
 * 📌 ```Tâches techniques et non techniques``` : 
 
 ```
-  - Implémenter la page web reprenant les différentes modifications possibles du profil utilisateur 
+  - implémenter la page web reprenant les différentes modifications possibles du profil utilisateur 
   - permettre la modification du mot de passe (se change dans la DB)
-  - Système de notification par mail lorsque le mot de passe change
+  - Permettre la modification du nom utilisateur
+  - Bouton pour switch vers le mode daltonien
+  - Bouton pour switch vers le mode sombre
 ```
 
 * 🔓 ```Critères d'acceptation``` :
@@ -660,13 +663,11 @@ Système permettant de modifier ses données personnelles, telles que :
   - En tant qu'utilisateur, je m’attends à ce que lorsque je change mon mot de passe, celui-ci soit 
   changé dans la base de données et la prochaine fois que je me connecte, mon nouveau mot de passe 
   soit demandé.
-  - En tant qu'utilisateur, je m'attends à ce que lorsque je change mon mot de passe, je sois informé 
-  par mail.
-  - En tant qu'utilisateur, je m'attends à ce que lorsque je reçoive un mail m'informant que mon 
-  mot de passe a changé, je puisse appeler de l'aide dans le cas où ce n'est pas moi qui ai modifié 
-  mon mot de passe.
+  - En tant qu'utilisateur, je m’attends à ce que lorsque je change mon username, celui-ci soit changé 
+  dans la base de données et la prochaine fois que je me connecte, je doive me connecter avec mon 
+  nouveau nom d'utilisateur.
   - En tant qu'utilisateur, je m'attends à ce que lorsque je modifie le thème du site, les couleurs 
-  du site s'adaptent.
+  du site s'adaptent, même quand je change de page.
 ```
 
 * 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Alexandre, Clémentine* - Vérificateur *Cécile*
