@@ -56,7 +56,10 @@ Nous avons prévu plus de tâches/US pour ce sprint-ci car celui-ci dure 3 semai
 
 ## Daily scrum meeting - Alexandre derwa : 
 
+### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le Daily Scrum et en dehors .
 
+
+### Avez-vous eu l'occasion d'Organiser parfois des Daily Scrum Meetings ? Alternatives ?
 
 
 ## Sprint Review - *Corentin Dallenogare* :
