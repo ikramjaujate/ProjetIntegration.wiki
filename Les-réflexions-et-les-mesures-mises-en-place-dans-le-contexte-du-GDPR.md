@@ -10,8 +10,8 @@ Dans le cas de notre projet, lorsqu’un employé est embauché dans la sociét�
 
 ### La sécurité des données client
 
-**Peut-on retrouver la personne physique avec les informations contenues dans la base de données ?** Oui. <br/>
-**Qu’allons-nous faire pour y remédier ?** <br/>
+*Peut-on retrouver la personne physique avec les informations contenues dans la base de données ?* Oui. <br/>
+*Qu’allons-nous faire pour y remédier ?* <br/>
 Les informations seront chiffrées dans les bases de données et passées sous forme d’id. De cette manière même si une base de données fuite, il n’y aura pas suffisamment d’information pour retrouver une personne. 
 
 ### La sauvegarde des données personnelles doit être limité dans le temps
