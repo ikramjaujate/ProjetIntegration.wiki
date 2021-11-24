@@ -63,9 +63,13 @@ _Quand ?_
 
 Un peu tout les jours, lorsque quelqu'un à une question il le met dans le groupe. 
 
-_Qui ? _
+_Qui ?_
 
 Tout le groupe discute sur la conversation de groupe messenger et le serveur discord. C'est aussi grâce à cela que nous arrivons à établir un certain rythme de travail
+
+_Daily scrum ? _
+
+
 Lorsqu'il faut organiser un Daily scrum, il me suffisait d'envoyer un message sur le groupe messenger pour organiser un jour et une heure de rendez-vous pour un appel vidéo. Ensuite toute les informations s'échangaient lors de la discussion vidéo via le serveur discord.
 Et lorsque nous avions l'occasion et la nécessité , nous discutions après les cours en présentiel ou lors des temps de midi. Cela est bien plus efficace pour organiser des discussions structurées et dynamique.
 
