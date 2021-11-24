@@ -58,15 +58,20 @@ Nous avons prévu plus de tâches/US pour ce sprint-ci car celui-ci dure 3 semai
 
 ### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le Daily Scrum et en dehors .
 La plupart du temps nous utilisons des outils de communication en ligne tel que messenger et discord pour communiquer durant le sprint. C'est sur ces moyens de communications que toute l'organisation se met en place pour les appels vidéos et autres. 
+
 _Quand ?_
+
 Un peu tout les jours, lorsque quelqu'un à une question il le met dans le groupe. 
+
 _Qui ? _
+
 Tout le groupe discute sur la conversation de groupe messenger et le serveur discord. C'est aussi grâce à cela que nous arrivons à établir un certain rythme de travail
 Lorsqu'il faut organiser un Daily scrum, il me suffisait d'envoyer un message sur le groupe messenger pour organiser un jour et une heure de rendez-vous pour un appel vidéo. Ensuite toute les informations s'échangaient lors de la discussion vidéo via le serveur discord.
 Et lorsque nous avions l'occasion et la nécessité , nous discutions après les cours en présentiel ou lors des temps de midi. Cela est bien plus efficace pour organiser des discussions structurées et dynamique.
 
 
 ### Avez-vous eu l'occasion d'Organiser parfois des Daily Scrum Meetings ? Alternatives ?
+
 Oui j'ai pu organiser un Daily scrum meeting lors du sprint. Celui ci visait à remarquer l'avancement de chacun afin de faire des correction sur notre organisation. C'est à dire que si quelqu'un était en retard sur une US, une autre personne du groupe étant déjà avancé pouvait aider l'autre personne. Ainsi grâce au Daily Scrum meeting nous avons pu voir une vue d'ensemble sur l'avancement du sprint et sur les taches réalisés par chacun.
 
 
