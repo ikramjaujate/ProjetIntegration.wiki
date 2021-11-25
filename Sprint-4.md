@@ -35,26 +35,28 @@
 ```Durée totale : 41H00```
 
 
-## Daily scrum meeting - Alexandre derwa : 
+## Daily scrum meeting - Ikram Jaujate : 
 
-### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le Daily Scrum et en dehors .
-La plupart du temps nous utilisons des outils de communication en ligne tel que messenger et discord pour communiquer durant le sprint. C'est sur ces moyens de communications que toute l'organisation se met en place pour les appels vidéos et autres. 
+### Communication dans le groupe
+Dans la même lignée que les sprints précédents, la plupart des échanges se sont faites via messenger et/ou Discord, ce qui nous permet de répondre rapidement et efficacement aux personnes du groupe en cas de doute ou de problème quelconque.
 
 _Quand ?_
 
-Un peu tout les jours, lorsque quelqu'un à une question il le met dans le groupe. 
+En permanence. Les membres du groupe peuvent poser toutes les questions qu'ils souhaitent.
 
 _Qui ?_
 
-Tout le groupe discute sur la conversation de groupe messenger et le serveur discord. C'est aussi grâce à cela que nous arrivons à établir un certain rythme de travail
+Tout le monde participe aux conversations sur Discord / messenger et nous nous entraidons. Grâce à cette façon de travailler, la communication entre les membres du groupe reste fluide, ce qui nous permet de maintenir ce rythme de travail.
 
-_Daily scrum ?_
+### Daily Scrum Meeting
 
+Aujourd'hui, avec tous les projets que nous avons, il est de plus en plus difficile de trouver un moment où nous sommes tous disponibles. Le jeudi est donc un jour clé pour voir ce qui a été réalisé et pour décider de la suite des événements.
 
-Lorsqu'il faut organiser un Daily scrum, il me suffisait d'envoyer un message sur le groupe messenger pour organiser un jour et une heure de rendez-vous pour un appel vidéo. Ensuite toute les informations s'échangaient lors de la discussion vidéo via le serveur discord.
-Et lorsque nous avions l'occasion et la nécessité , nous discutions après les cours en présentiel ou lors des temps de midi. Cela est bien plus efficace pour organiser des discussions structurées et dynamique.
+Les daily scrum : 
 
+` Mercredi 10 novembre` : Topo sur ce qui a été réalisé, rappel sur les différentes parties du wiki à remplir  et distribution de ces tâches.
 
-### Avez-vous eu l'occasion d'Organiser parfois des Daily Scrum Meetings ? Alternatives ?
+`Mercredi 24 novembre` : Topo sur ce qui a été réalisé, préparation de la démo de jeudi 25/11 (ce qui va être montré, dit ainsi que nos éventuelles questions).
 
-Oui j'ai pu organiser un Daily scrum meeting lors du sprint. Celui ci visait à remarquer l'avancement de chacun afin de faire des correction sur notre organisation. C'est à dire que si quelqu'un était en retard sur une US, une autre personne du groupe étant déjà avancé pouvait aider l'autre personne. Ainsi grâce au Daily Scrum meeting nous avons pu voir une vue d'ensemble sur l'avancement du sprint et sur les taches réalisés par chacun.
+S'agissant d'un groupe qui fonctionne généralement bien et dans lequel chacun est responsable, il n'est pas nécessaire d'organiser plus de réunions que celles organisée.
+
