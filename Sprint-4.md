@@ -58,5 +58,5 @@ Les daily scrum :
 
 `Mercredi 24 novembre` : Topo sur ce qui a été réalisé, préparation de la démo de jeudi 25/11 (ce qui va être montré, dit ainsi que nos éventuelles questions).
 
-S'agissant d'un groupe qui fonctionne généralement bien et dans lequel chacun est responsable, il n'est pas nécessaire d'organiser plus de réunions que celles organisée.
+S'agissant d'un groupe qui fonctionne généralement bien et dans lequel chacun est responsable, il n'est pas nécessaire d'organiser plus de réunions que celles organisées.
 
