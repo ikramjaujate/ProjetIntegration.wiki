@@ -129,3 +129,33 @@ _Remarque_ :
 📍   Il faut penser à mettre toutes les parties ensemble (raspberry + application web)
 📍   Il faut bien sécuriser le backend pour éviter les problèmes
 📍   Bien sécuriser les routes
+
+
+## Sprint Retrospective - _Brille Aurélien_
+
+Pour ce 3e sprint nous avons eu une semaine de plus pour le réaliser, ce qui à permis à tous de prendre plus de temps pour réaliser les choses qui nous étaient attribuées et de rattraper certains retards.
+
+### Points positifs et négatifs ;
+
+🟢 Nous avons donc eu plus de temps pour aider les autres lorsque quelque chose n'allait pas car en 3 semaines (dont une de "congé") nous avons pu répartir mieux la travail pour ce sprint.
+
+
+🟢 L'esprit d'équipe était fort présent. Nous avons passé beaucoup de temps sur Discord en petit groupe, ou plus grand, pour permettre d'avancer et finaliser toutes les tâches du sprint 3 et celles non-finies des sprints précédent.
+
+
+🟢 Nous avons également pu prendre un peu de repos grâce à cette semaine, nous permettant d'être plus en forme et motivé pour la suite. Également pour prendre du recul sur le projet et voir ce qu'il nous manquait à faire ou ce qui n'allait pas.
+
+🔴 Quelques soucis sur les merges persistaient encore (bien que moins important) mais nous avons eu quelques problèmes pour certains.
+
+
+🔴 Vu que nous avions une semaine de vacances, il était plus difficile de trouver des dates pour travailler en groupe car personne n'était jamais disponible tous ensemble pour réaliser telle ou telle tâche. Le travail fourni pendant cette période à surement un peu été ralenti. Cela n'empêche que tout à été réalisé en temps et en heure.
+
+### À améliorer ;
+
+* La planification de nos rendez-vous : il est arrivé assez souvent d'avoir des problèmes de réunion de groupe.
+
+### Conclusion
+
+En conclusion ce sprint s'est très bien déroulé, tout le monde se rend bien compte que le projet avance vite et chacun arrive à garder le rythme. De manière générale le groupe est très à l'écoute de chacun, tout le monde se parle et discute de ses problèmes. Les remarques des professeurs ont bien été écoutées en appliquées.
+À nous de continuer dans cette optique jusqu'à la fin du projet
+
