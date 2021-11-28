@@ -1,3 +1,83 @@
+
+### 34. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non.
+
+## 🧔🏽 Responsable
+
+Le responsable de cette tache est **Corentin Dallenogare**. <br/>
+La personne en charge de la valider est **François Charlier**.<br/>
+
+## ⏰ Durées
+Durée estimée par le responsable : **6 heures** <br>
+Durée estimée par le responsable et le vérificateur : **12 heures**<br/>
+
+## 📃 Description
+> Etant donné que je suis un administrateur, je souhaite visionner mes photos lorsque celles-ci ont été entregistrée.
+Je souhaite également avoir un bouton enregistrer et supprimer afin de garder uniquement les photos utiles. <br>
+Je veux pouvoir agrandir les photos afin d'observer les détails de celles-ci.
+
+## 👥 Définition des utilisateurs
+
+- **Administrateur** : Utilisateur en charge de la gestion des portes du bâtiment
+
+
+## 📌 Preconditions :
+
+- Il doit être possible de prendre des photos
+- Des photos ont été enregistrées
+
+
+## 📷 Exemple générique
+
+En tant qu'administrateur   **je clique sur l'onglet gallerie**<br/>
+Je veux          **recevoir une liste de photos**<br/>
+Afin de          ** visionner celles-ci**<br/>
+
+
+### Scénario 1 : Une ou plusieurs photos existent
+
+Etant donné qu' **au moins une photo existe**<br/>
+Lorsque **je me rend sur la page gallerie**<br/>
+Alors **les différentes photos sont affichées**
+
+
+### Scénario 2 : Aucunes photos existe
+
+Etant donné qu' **aucunes photos exister**<br/>
+Lorsque **je me rend sur la page gallerie**<br/>
+Alors **rien ne s'affiche**
+
+### Scénario 3 : L'administrateur clique sur la photo
+
+Etant donné qu' **au moins une photo existe**<br/>
+Lorsque **l'administrateur clique sur la photo**<br/>
+Alors **La photo est agrandie **
+
+## 🔓 Critères de validation 
+
+- [ ]  En tant qu'administrateur, je m’attends a obtenir une liste de photos
+- [ ]  En tant qu'administrateur, je m’attends a pouvoir aggrandir les photos
+- [ ]  En tant qu'administrateur, je m’attends a pouvoir supprimerles photos
+- [ ]  En tant qu'administrateur, je m’attends a pouvoir télécharger les photos
+- [ ]  En tant qu'administrateur, je m’attends a obtenir la date et le nom des photos
+
+## 🛠 Tâches techniques 
+
+* Implémenter L'API retournant les photos enregistrées
+
+
+## 🖼 Maquette
+
+
+![maquette](https://github.com/ikramjaujate/ProjetIntegration/raw/main/Resources/Maquettes/Images.png)
+
+
+
+
+
+
+
+
+
 ### 28. En tant qu’administrateur, je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat afin d'être alerté si quelqu'un tente de rentrer chez moi.
 
 ## 🧔🏽 Responsable
