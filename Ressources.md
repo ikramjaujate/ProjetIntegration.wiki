@@ -54,7 +54,8 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 27 Khadra, F. (s. d.). Render more than string | React-Toastify. React-Toastify. Consulté le 1 novembre 2021, à l’adresse https://fkhadra.github.io/react-toastify/render-what-you-want/
 * 28 cypress-io. (2019, 20 janvier). Bootstrap modal support seems to have regressed · Issue #3175 · cypress-io/cypress. GitHub. Consulté le 15 novembre 2021, à l’adresse https://github.com/cypress-io/cypress/issues/3175
 * 29 Implementing Dark Mode In React Apps Using styled-components. (2020, 2 mai). Smashing Magazine. Consulté le 21 novembre 2021, à l’adresse https://www.smashingmagazine.com/2020/04/dark-mode-react-apps-styled-components/
-
+* 30 atlassian. (2021, 22 mars). GitHub - atlassian/react-beautiful-dnd: Beautiful and accessible drag and drop for lists with React. GitHub. Consulté le 28 novembre 2021, à l’adresse https://github.com/atlassian/react-beautiful-dnd
+* 31 Hossain, A. (2020, 3 mai). Advanced ReactJS : Drag and drop to re order a list with react beautiful dnd library. YouTube. Consulté le 28 novembre 2021, à l’adresse https://www.youtube.com/watch?v=y1w6C9A5a2A
 
 ## ♻ Backend Node
 * 1 https://javascript.plainenglish.io/how-to-write-postgresql-queries-for-node-js-714393c3fc04 ➝ Postgresql dans Node js
@@ -93,6 +94,7 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 3 https://www.telerik.com/kendo-react-ui/colorpicker/ ➝ React color picker
 * 4 https://www.w3schools.com/cssref/css_selectors.asp ➝ CSS selecteurs
 * 5 https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp ➝ Navbar dropdown
+* 6 CSS for grabbing cursors (drag & drop). (2011, 17 avril). Stack Overflow. Consulté le 28 novembre 2021, à l’adresse https://stackoverflow.com/questions/5697067/css-for-grabbing-cursors-drag-drop
 
 ## 🛢 DB
 * 1 https://stackoverflow.com/questions/4678862/joining-results-from-two-separate-databases ➝ Pointer vers une autre DB
