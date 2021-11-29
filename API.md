@@ -75,7 +75,13 @@ Description des API :
 </tr>
 </table>
 <table>
-
+<tr>
+        <th>Description</th>
+        <th>Méthode</th>
+        <th>Chemin</th>
+        <th>Input</th>
+        <th>Output</th>
+    </tr>
 <tr>
         <td>Ajoute un nouvel utilisateur dans la base de données</td>
         <td>PUT</td>
