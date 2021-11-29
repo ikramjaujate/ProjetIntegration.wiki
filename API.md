@@ -1,6 +1,6 @@
-# API
+# API 
 
-Différentes API à implémenter : 
+Description des API : 
 
 <table>
     <tr>
@@ -59,6 +59,23 @@ Différentes API à implémenter :
         <td> IdGrade, nameGrade </td>
         <td></td>
     </tr>
+<tr>
+        <td>Modifie les actions d'une caméra pour un grade</td>
+        <td>POST</td>
+        <td>/grades/:idGrade/action</td>
+        <td> IdGrade, action, camera</td>
+        <td></td>
+    </tr>
+<tr>
+        <td>Modifie les notification pour une caméra d'un grade</td>
+        <td>POST</td>
+        <td>/grades/:idGrade/notification</td>
+        <td> IdGrade, notification , camera</td>
+        <td></td>
+</tr>
+</table>
+<table>
+
 <tr>
         <td>Ajoute un nouvel utilisateur dans la base de données</td>
         <td>PUT</td>
