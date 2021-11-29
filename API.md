@@ -89,10 +89,50 @@
         <th>Output</th>
     </tr>
 <tr>
+        <td>Récupère toutes les caméras et leurs état</td>
+        <td>GET</td>
+        <td>/cameras</td>
+        <td> id_camera, name_camera, name_status </td>
+        <td></td>
+    </tr>
+<tr>
+        <td>Récupère les screenshot prit par l'utilisateur via l'application </td>
+        <td>GET</td>
+        <td>/pictureScreenshoot</td>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
+
+### API de la page members 
+
+<table>
+<tr>
+        <th>Description</th>
+        <th>Méthode</th>
+        <th>Chemin</th>
+        <th>Input</th>
+        <th>Output</th>
+    </tr>
+<tr>
         <td>Ajoute un nouvel utilisateur dans la base de données</td>
         <td>PUT</td>
         <td>/client</td>
         <td> IdGrade, firstName, lastName </td>
         <td> STATUS CODE : 200</td>
+    </tr>
+<tr>
+        <td>Récupère toutes les informations des membres présent dans la db</td>
+        <td>GET</td>
+        <td>/members</td>
+        <td> id_member, id_grade; first_name, last_name, name_grade, name_color </td>
+        <td></td>
+    </tr>
+<tr>
+        <td>Permet de supprimer un membre via son ID</td>
+        <td>DELETE</td>
+        <td>/members/:idMember</td>
+        <td></td>
+        <td>STATUS CODE : 200</td>
     </tr>
 </table>
