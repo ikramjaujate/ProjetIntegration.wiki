@@ -1,6 +1,8 @@
 ## Description des API : 
 
-### API de la page grade
+Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous retrouverez toutes les API développées triée par page ci-dessous.
+
+### Page des grades 
 <table>
     <tr>
         <th>Description</th>
@@ -78,7 +80,7 @@
 ***
 
 
-### API de la page cameras
+### Page des caméras
 
 <table>
 <tr>
@@ -104,7 +106,7 @@
     </tr>
 </table>
 
-### API de la page members 
+### Page des membres
 
 <table>
 <tr>
