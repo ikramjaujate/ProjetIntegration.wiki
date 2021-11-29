@@ -1,7 +1,6 @@
-# API 
+## Description des API : 
 
-Description des API : 
-
+### API de la page grade
 <table>
     <tr>
         <th>Description</th>
@@ -74,6 +73,7 @@ Description des API :
         <td></td>
 </tr>
 </table>
+### API de la page cameras
 <table>
 <tr>
         <th>Description</th>
