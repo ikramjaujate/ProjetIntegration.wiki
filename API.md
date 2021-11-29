@@ -131,14 +131,74 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
         <td>Récupère toutes les informations des membres présent dans la db</td>
         <td>GET</td>
         <td>/members</td>
-        <td> id_member, id_grade; first_name, last_name, name_grade, name_color </td>
+        <td> id_member, id_grade, first_name, last_name, name_grade, name_color </td>
         <td></td>
     </tr>
 <tr>
         <td>Permet de supprimer un membre via son ID</td>
         <td>DELETE</td>
         <td>/members/:idMember</td>
-        <td></td>
+        <td>idMember</td>
         <td>STATUS CODE : 200</td>
     </tr>
+<tr>
+        <td>Retrouver les informations d'un membre via son ID</td>
+        <td>GET</td>
+        <td>/members/:idMember</td>
+        <td>idMember</td>
+        <td>id_member, id_grade, first_name, last_name, name_grade, name_color </td>
+    </tr>
+<tr>
+        <td>Retrouver le nom et prenom d'un membre via son ID</td>
+        <td>GET</td>
+        <td>/membres/:idMember/name</td>
+        <td>idMember</td>
+        <td>first_name, last_name</td>
+    </tr>
+<tr>
+        <td>Retrouver les photos d'un membre en particulier</td>
+        <td>GET</td>
+        <td>/membres/:idMember/photos</td>
+        <td>idMember</td>
+        <td>album of pictures</td>
+    </tr>
+<tr>
+        <td>Compter le nombre de photos d'un membre</td>
+        <td>GET</td>
+        <td>/membres/:idMember/photos/count</td>
+        <td>idMember</td>
+        <td>Number of picture (int)</td>
+    </tr>
+<tr>
+        <td>Modifie le prénom et nom d'un membre en particiulier</td>
+        <td>PUT</td>
+        <td>/membres/:idMember/update</td>
+        <td>idMember, first_name, last_name</td>
+        <td></td>
+    </tr>
+<tr>
+        <td>Supprime une photo d'un membre</td>
+        <td>DELETE</td>
+        <td>/membres/:idMember/eliminate/photo</td>
+        <td>idMember, photo</td>
+        <td></td>
+    </tr>
+<tr>
+        <td>Récupère le grade d'un membre en particulier</td>
+        <td>GET</td>
+        <td>/membres/:idMember/grade</td>
+        <td>idMember</td>
+        <td>Grade</td>
+    </tr>
+<tr>
+        <td>Met à jour le grade d'un membre</td>
+        <td>PUT</td>
+        <td>/membres/:idGrade</td>
+        <td>idMember, user</td>
+        <td>Grade</td>
+    </tr>
+
+
+***
+
 </table>
