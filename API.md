@@ -73,7 +73,13 @@
         <td></td>
 </tr>
 </table>
+
+
+***
+
+
 ### API de la page cameras
+
 <table>
 <tr>
         <th>Description</th>
