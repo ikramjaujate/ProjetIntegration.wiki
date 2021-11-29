@@ -2,7 +2,7 @@
 
 Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous retrouverez toutes les API développées triée par page ci-dessous.
 
-### Page des grades 
+> ### ▶ Page des grades 
 <table>
     <tr>
         <th>Description</th>
@@ -80,7 +80,7 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
 ***
 
 
-### Page des caméras
+> ### ▶ Page des caméras
 
 <table>
 <tr>
@@ -106,7 +106,11 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
     </tr>
 </table>
 
-### Page des membres
+
+***
+
+
+> ### ▶ Page des membres
 
 <table>
 <tr>
