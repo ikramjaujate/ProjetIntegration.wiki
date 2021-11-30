@@ -8,7 +8,7 @@ Ci dessous vous pourrez retrouver la liste des différentes routes utiliser pour
 | Retourne l'HTML de la page des [grades](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-grades) | `/grade` | GET | HTML de la page |
 | Retourne l'HTML de la page des [caméras](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-cam%C3%A9ras) | `/cameras` | GET | HTML de la page  |
 | Retourne l'HTML de la page des [membres](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-membres) | `/members` | GET | HTML de la page |
-| Retourne l'HTML de la page du login | `/privatedata` | GET | HTML de la page |
+| Retourne l'HTML de la page du [login](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-du-login) | `/privatedata` | GET | HTML de la page |
 
 
 
