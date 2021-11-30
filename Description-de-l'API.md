@@ -8,11 +8,14 @@ Ci dessous vous pourrez retrouver la liste des différentes routes que nous avon
 
 | Description  | Chemin | Méthode | Réponse |
 | ------------- | ------------- | ------------- | ------------- |
-| Retourne l'HTML de la page acceuil | `/home` | GET | HTML de la page |
+| Retourne l'HTML de la page acceuil pour tout chemin autre que les routes ci dessous (*) | `/home` | GET | HTML de la page d'accueil |
 | Retourne l'HTML de la page des [grades](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-grades) | `/grade` | GET | HTML de la page |
 | Retourne l'HTML de la page des [caméras](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-cam%C3%A9ras) | `/cameras` | GET | HTML de la page  |
 | Retourne l'HTML de la page des [membres](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-membres) | `/members` | GET | HTML de la page |
 | Retourne l'HTML de la page du [login](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-du-login) | `/login` | GET | HTML de la page |
+
+### (*)Si l'utilisateur choisit d'écrire un autre chemin que les 3 routes ci dessus("/grade", "/cameras", "/membre")et qu'il est loggé sur le site web, il sera automatiquement redirigé vers la page d'accueil "/home". 
+
 
 ## Requètes API 
 
