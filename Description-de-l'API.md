@@ -8,10 +8,11 @@ Ci dessous vous pourrez retrouver la liste des différentes routes que nous avon
 
 | Description  | Chemin | Méthode | Réponse |
 | ------------- | ------------- | ------------- | ------------- |
+| Retourne l'HTML de la page acceuil | `/home` | GET | HTML de la page |
 | Retourne l'HTML de la page des [grades](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-grades) | `/grade` | GET | HTML de la page |
 | Retourne l'HTML de la page des [caméras](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-cam%C3%A9ras) | `/cameras` | GET | HTML de la page  |
 | Retourne l'HTML de la page des [membres](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-membres) | `/members` | GET | HTML de la page |
-| Retourne l'HTML de la page du [login](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-du-login) | `/privatedata` | GET | HTML de la page |
+| Retourne l'HTML de la page du [login](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-du-login) | `/login` | GET | HTML de la page |
 
 ## Requètes API 
 
@@ -229,6 +230,28 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
         <th>Input</th>
         <th>Output</th>
     </tr>
+<tr>
+        <td>Permet à l'utilisateur de s'identifier</td>
+        <td>POST</td>
+        <td>/login</td>
+        <td>username, password</td>
+        <td></td>
+    </tr>
+<tr>
+        <td>Crypte le nouveau mot de passe de connexion choisit par l'utilisateur</td>
+        <td>POST</td>
+        <td>/:user/password</td>
+        <td>username, oldpassword, newpassword</td>
+        <td>new crypted password</td>
+    </tr>
+<tr>
+        <td>Modifie le nom d'utilisateur en vérifiant le mot de passe</td>
+        <td>POST</td>
+        <td>/:user/username</td>
+        <td>username, password, user/td>
+        <td>newpassword</td>
+    </tr>
+
 
 </table>
 
