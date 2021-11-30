@@ -1,7 +1,10 @@
 ## Description de la technologie : 
 
-Nous avons décidé d'utiliser Express comme module NodeJS car il est très pratique et assez facile d'utilisation puisque nous l'avons utiliser l'année passée. 
-Ci dessous vous pourrez retrouver la liste des différentes routes utiliser pour le site web.
+Nous avons décidé d'utiliser Express comme module NodeJS car il est très pratique et assez facile d'utilisation puisque nous l'avons utiliser l'année passée.
+Les API dépendent des routes et afin que l'utilisateur puisse accéder aux différentes pages du site web nous avons du créer des routes pour chaque page du site web.
+Ci dessous vous pourrez retrouver la liste des différentes routes que nous avons défini dans le backend.
+
+## Routes
 
 | Description  | Chemin | Méthode | Réponse |
 | ------------- | ------------- | ------------- | ------------- |
@@ -10,7 +13,7 @@ Ci dessous vous pourrez retrouver la liste des différentes routes utiliser pour
 | Retourne l'HTML de la page des [membres](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-membres) | `/members` | GET | HTML de la page |
 | Retourne l'HTML de la page du [login](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-du-login) | `/privatedata` | GET | HTML de la page |
 
-
+## Requètes API 
 
 Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous retrouverez toutes les API développées triée par page ci-dessous.
 
