@@ -12,9 +12,10 @@ Ci dessous vous pourrez retrouver la liste des différentes routes que nous avon
 | Retourne l'HTML de la page des [grades](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-grades) | `/grade` | GET | HTML de la page |
 | Retourne l'HTML de la page des [caméras](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-cam%C3%A9ras) | `/cameras` | GET | HTML de la page  |
 | Retourne l'HTML de la page des [membres](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-des-membres) | `/members` | GET | HTML de la page |
-| Retourne l'HTML de la page du [login](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-du-login) | `/login` | GET | HTML de la page |
+| Retourne l'HTML de la page du [login](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API#-page-du-login)(**) | `/login` | GET | HTML de la page |
 
-### (*)Si l'utilisateur choisit d'écrire un autre chemin que les 3 routes ci dessus("/grade", "/cameras", "/membre")et qu'il est loggé sur le site web, il sera automatiquement redirigé vers la page d'accueil "/home". 
+### (*)Si l'utilisateur choisit d'écrire un autre chemin que les 3 routes ci dessus dans l'url("/grade", "/cameras", "/membre")et qu'il est loggé sur le site web, il sera automatiquement redirigé vers la page d'accueil "https://projet.4x4vert.be/home". 
+### (**)Si l'utilisateur choisit d'écrire n'importe quel autre chemin dans l'url du site sans être loggé au siteweb, il sera automatiquement redirigé vers la page "[https://projet.4x4vert.be/login](https://projet.4x4vert.be/testingtheredirect)"
 
 
 ## Requètes API 
