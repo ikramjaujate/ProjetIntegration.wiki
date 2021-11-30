@@ -4,7 +4,7 @@ Nous avons décidé d'utiliser Express comme module NodeJS car il est très prat
 Les API dépendent des routes et afin que l'utilisateur puisse accéder aux différentes pages du site web nous avons du créer des routes pour chaque page du site web.
 Ci dessous vous pourrez retrouver la liste des différentes routes que nous avons défini dans le backend.
 
-## Routes
+## Les routes du site web
 
 | Description  | Chemin | Méthode | Réponse |
 | ------------- | ------------- | ------------- | ------------- |
