@@ -62,7 +62,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Bonnes-pratiques"> Bonnes pratiques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Structure-Backend"> Structure Backend </a>  
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Conception-DB"> Conception DB </a>  
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/API"> API </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API"> Description de l'API </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Sch%C3%A9mas-techniques"> Schémas techniques </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Liste-de-mat%C3%A9riel"> Liste de Matériel </a>
 
