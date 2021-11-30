@@ -93,7 +93,8 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
 </table>
 
 
-***
+
+
 
 
 > ### ▶ Page des caméras
@@ -122,8 +123,6 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
     </tr>
 </table>
 
-
-***
 
 
 > ### ▶ Page des membres
@@ -214,10 +213,10 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
         <td>Grade</td>
     </tr>
 
-
-***
-
 </table>
+
+
+
 
 
 > ### ▶ Page du login
