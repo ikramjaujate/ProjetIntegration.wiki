@@ -1,6 +1,9 @@
 Nous avons réaliser 3 séries de tests : 
 
 ## Tests unitaires
+
+
+"""Tout d'abord le test unitaire est le premier test à effectuer sur son produit car il va tester séparément chaque "portion"(ou unité). Ainsi il sera possible de détecter les petites erreurs locales et il est important que chaque unité soit testée scrupuleusement. Pour réaliser les différents tests sur ces unités , on y définit des valeurs d'entrée et de sortie du test et si les valeurs prévues ne sont pas les mêmes que celles qu'on reçoit l'erreur est détectée et corrigée. Et donc via le test unitaire, on s'assure que l'unité testée répond aux spécifications fonctionnelles et qu'elle fonctionne correctement en toute circonstance.""""
  
 Comme prévu, nous avons établi des test unitaire afin de vérifier le bon fonctionnement de chaque partie de notre application WEB. 
 Pour cela nous avons choisi d'utiliser le framework de testing "[jest](https://jestjs.io/)" car il est parfait pour tester des component de React. Avec **Jest** il est facile de lancer une batterie de test en même temps et d'avoir une vue d'ensemble sur les résultats. En plus la documentation est très complète, claire et puisque beaucoup de gens l'utilisent il est facile de trouver des solutions aux problèmes rencontrés durant l'implémentation des tests.
