@@ -22,6 +22,11 @@ La synthaxe de tout nos fichiers de test unitaire est définie ainsi : `componen
 
 ![Résultats des tests unitaire](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/resultatUnitTest.png)
 
+### Pour finir voici le code coverage des différents fichiers que nous avons testé : 
+
+![test coverage](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/unitTestCoverage.png)
+
+
 
 _Qu'avez-vous réalisé comme tests ? Quand ? De Quel type ? Quel code coverage est obtenu?_
 
