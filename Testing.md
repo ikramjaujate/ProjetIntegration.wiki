@@ -15,6 +15,7 @@ Et ensuite importer les données installées dans chaque fichier de test unitair
  
 ![Configuration type d'un fichier de test unitaire](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/configUnitTest.png)
 
+Avec la commande `import { shallow } from 'enzyme'` nous utilisons le rendu "shallow" afin de créer une snapshot du component à tester. Cela permetra d'avoir une copie instantannée du component et ainsi d'isoler le component de son enfant. Grâce à cette isolation, les tests sont protégés contre les changements ou les bugs venant du component enfant.
 La synthaxe de tout nos fichiers de test unitaire est définie ainsi : `component.test.js`
 
 ### Et enfin voici un exemple des les résultats obtenu pour nos 5 fichiers de test unitaire en utilisant **Jest** combiné à **Enzyme** : 
