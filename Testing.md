@@ -15,7 +15,7 @@ Et ensuite importer les données installées dans chaque fichier de test unitair
  
 ![Configuration type d'un fichier de test unitaire](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/configUnitTest.png)
 
-La synthaxe de tout nos fichiers de test unitaire est définie ainsi : `fonctionnalite.test.js`
+La synthaxe de tout nos fichiers de test unitaire est définie ainsi : `component.test.js`
 
 ### Et enfin voici un exemple des les résultats obtenu pour nos 5 fichiers de test unitaire en utilisant **Jest** combiné à **Enzyme** : 
 
