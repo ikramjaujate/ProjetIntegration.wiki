@@ -17,9 +17,9 @@ Et ensuite importer les données installées dans chaque fichier de test unitair
 
 La synthaxe de tout nos fichiers de test unitaire est définie ainsi : `fonctionnalite.test.js`
 
-Et enfin voici les résultats obtenu pour nos 5 fichiers de test unitaire : 
+### Et enfin voici un exemple des les résultats obtenu pour nos 5 fichiers de test unitaire en utilisant **Jest** combiné à **Enzyme** : 
 
-
+![Résultats des tests unitaire](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/resultatUnitTest.png)
 
 
 _Qu'avez-vous réalisé comme tests ? Quand ? De Quel type ? Quel code coverage est obtenu?_
