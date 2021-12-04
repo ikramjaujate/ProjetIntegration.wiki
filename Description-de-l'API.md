@@ -259,4 +259,21 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
 </table>
 
 
+## Documentation de l'API
+
+Afin de documenter l'API nous avons opter pour une documentation de chaque API dans le code sous cette forme : 
+
+
+
+
+Ainsi chaque API à sa description directement dans le code ce qui facilite la compréhension des requètes.
+De plus une description complémentaire des différentes requètes et leurs réponses est disponible ici(lien pas encore créer) 
+
+
+
+Ainsi une personne inconue au projet peut facilement comprendre les requète et les API 
+
+
+
+
 
