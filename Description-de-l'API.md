@@ -264,13 +264,16 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
 
 Pour tester les différentes API de notre site web, nous avons établi un system de test automatique qui se lance automatiquement via le code workflow présent dans le fichier `ProjetIntegration/.github/workflows/node.yml`. <br>
 On y créer une base de donnée fictive dans un conteneur et ainsi nous pouvons tester chaque requètes pour chaque api.  <br>
-Voici un exemple de test sur une requète d'API : 
+> Voici un exemple de test sur une requète d'API : 
+![test API](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/caputetestAPI.png)
 
+Vous pouvez trouvez plus d'informations sur les test d'api ici (lien à mettre)
 
 ## Documentation de l'API
 
-Afin de documenter l'API nous avons opter pour une documentation de chaque API dans le code sous cette forme : 
-
+Afin de documenter l'API nous avons opter pour une documentation de chaque API selon les règles classique de documentation contenant les informations de bases(auteur, paramètre et la méthode)
+ 
+> Voici un exemple d'une de nos documentation d'API 
 ![documentation API](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/caputedocuAPI.png)
 
 
