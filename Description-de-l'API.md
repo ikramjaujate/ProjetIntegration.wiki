@@ -265,7 +265,8 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
 Pour tester les différentes API de notre site web, nous avons établi un system de test automatique qui se lance automatiquement via le code workflow présent dans le fichier `ProjetIntegration/.github/workflows/node.yml`. <br>
 On y créer une base de donnée fictive dans un conteneur et ainsi nous pouvons tester chaque requètes pour chaque api.  <br>
 > Voici un exemple de test sur une requète d'API : 
-![test API](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/caputetestAPI.png)
+
+> ![test API](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/caputetestAPI.png)
 
 Vous pouvez trouvez plus d'informations sur les test d'api ici (lien à mettre)
 
@@ -273,8 +274,9 @@ Vous pouvez trouvez plus d'informations sur les test d'api ici (lien à mettre)
 
 Afin de documenter l'API nous avons opter pour une documentation de chaque API selon les règles classique de documentation contenant les informations de bases(auteur, paramètre et la méthode)
  
-> Voici un exemple d'une de nos documentation d'API 
-![documentation API](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/caputedocuAPI.png)
+> Voici un exemple d'une de nos documentation d'API
+
+> ![documentation API](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/caputedocuAPI.png)
 
 
 Ainsi chaque API à sa description directement dans le code ce qui facilite la compréhension des requètes.
@@ -282,9 +284,8 @@ De plus une description complémentaire des différentes requètes et leurs rép
 
 ## Règles de nommages 
 
-
-Ainsi une personne inconue au projet peut facilement comprendre les requète et les API 
-
+Afin de rendre le code universel et facile à comprendre nous avons établi des règles de nommages. <br>
+Vous pouvez trouver les différentes règles de nommages dans la section bonne pratique ou en cliquant sur ce [lien](https://github.com/ikramjaujate/ProjetIntegration/wiki/Bonnes-pratiques#nommage-des-api--doc) 
 
 
 
