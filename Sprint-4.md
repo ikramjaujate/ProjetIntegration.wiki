@@ -63,7 +63,7 @@ S'agissant d'un groupe qui fonctionne généralement bien et dans lequel chacun 
 
 ## Sprint Review - _Aurélien Brille_
 
-# Comment s'est passé la démonstration ?
+### Comment s'est passé la démonstration ?
 
 La démonstration était très efficace et structurée, nous avons pu présenter tout ce que nous souhaitions présenter. Les remarques données ont été notées et bien prises en compte. 
 
