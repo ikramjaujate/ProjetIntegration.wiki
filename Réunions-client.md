@@ -5,8 +5,8 @@
 * [[Troisième réunion|https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client#troisi%C3%A8me-r%C3%A9union--24102021]] - 24/10/2021
 * [[Quatrième réunion|https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client#quatri%C3%A8me-r%C3%A9union--15112021]] - 15/11/2021
 * [[Cinquième réunion|https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client#cinqui%C3%A8me-r%C3%A9union--06122021]] - 06/12/2021
-* [[Sixième réunion|https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client#sixi%C3%A8me-r%C3%A9union--?122021]] - ?/12/2021
-* [[Septième réunion|https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client#septie%C3%A8me-r%C3%A9union--?122021]] - ?/12/2021
+* [[Sixième réunion|https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client#sixi%C3%A8me-r%C3%A9union--122021]] - ?/12/2021
+* [[Septième réunion|https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client#septi%C3%A8me-r%C3%A9union--122021]] - ?/12/2021
 
 ## Première réunion : 22/09/2021
 
