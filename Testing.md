@@ -57,6 +57,12 @@ Chai est une libraire pour Node.js égalemeent et qui permet de faire des affirm
 
 Avec ces deux libraires, nous pouvons désormais choisir quel route de l'API tester, donner une description sur le test afin de suivre nos tests en console et enfin déterminer les affirmations que l'on devrait obtenir (ou non). IL est également possible de faire passer un JSON en paramètre afin de simuler une interaction sur le site web.
 
+### Installation
+ 
+Pour l'installation des librairies, il suffit de faire les commandes ´npm install chai´ et ´npm install mocha´
+
+### Écriture des tests
+
 Voici un test d'intégration classique sur une route de l'API en méthode PUT.
 ![test](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/integration_test.png)
 * _Describe_ permet de préciser la route et la méthode
@@ -64,7 +70,13 @@ Voici un test d'intégration classique sur une route de l'API en méthode PUT.
 * _chai.request(server)_ va permettre la connexion à notre backend
 * _.end_ permettra de mettre nos affirmations qui permettront de vérifier nos attentes
 
+### Testing
+
 Lorsque tous nos tests ont été realisés, nous pouvons vérifier si ils passent correctement avec la commande 
 `npm run test`
+
+Voici un de nos résultats obtenu ;
+https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/testing_i.png
+On constate que nos 20 tests sont passés et on voit également l'exemple de l'un deux en console, avec la route testée, son titre et si il est validé ou non.
 
 ## Test end-to-end
