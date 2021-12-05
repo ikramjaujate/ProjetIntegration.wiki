@@ -65,6 +65,6 @@ Voici un test d'intégration classique sur une route de l'API en méthode PUT.
 * _.end_ permettra de mettre nos affirmations qui permettront de vérifier nos attentes
 
 Lorsque tous nos tests ont été realisés, nous pouvons vérifier si ils passent correctement avec la commande 
-´npm run test´
+`npm run test`
 
 ## Test end-to-end
