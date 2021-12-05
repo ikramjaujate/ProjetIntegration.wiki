@@ -95,6 +95,8 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 4 https://www.w3schools.com/cssref/css_selectors.asp ➝ CSS selecteurs
 * 5 https://www.w3schools.com/howto/howto_js_responsive_navbar_dropdown.asp ➝ Navbar dropdown
 * 6 CSS for grabbing cursors (drag & drop). (2011, 17 avril). Stack Overflow. Consulté le 28 novembre 2021, à l’adresse https://stackoverflow.com/questions/5697067/css-for-grabbing-cursors-drag-drop
+* 7 W3Schools. (s. d.). CSS Transitions. Consulté le 5 décembre 2021, à l’adresse https://www.w3schools.com/css/css3_transitions.asp
+8 * CSS3 Transition - Fade out effect. (2013, 9 avril). Stack Overflow. Consulté le 4 décembre 2021, à l’adresse https://stackoverflow.com/questions/15907079/css3-transition-fade-out-effect
 
 ## 🛢 DB
 * 1 https://stackoverflow.com/questions/4678862/joining-results-from-two-separate-databases ➝ Pointer vers une autre DB
