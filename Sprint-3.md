@@ -1,7 +1,8 @@
+Scrum Master du Sprint : *Alexandre Derwa*
+
 ## Sprint Planning Meeting - _Julie Fino_
 
 ### Liste des US 
-
 
 <details>
  
