@@ -60,3 +60,52 @@ Les daily scrum :
 
 S'agissant d'un groupe qui fonctionne généralement bien et dans lequel chacun est responsable, il n'est pas nécessaire d'organiser plus de réunions que celles organisées.
 
+
+## Sprint Review - _Aurélien Brille_
+
+# Comment s'est passé la démonstration ?
+
+La démonstration était très efficace et structurée, nous avons pu présenter tout ce que nous souhaitions présenter. Les remarques données ont été notées et bien prises en compte. 
+
+👉🏼 US24 - page du login : l'administrateur est désormais capable de s'identifier pour avoir accès à l'ensemble des fonctionnalités du site.
+
+_Remarques :_
+> 1. Pour sécuriser les identifiants, il faudrait générer automatiquement un mot de passe et un identifiant pour l'utilisateur.
+> 1. Ne surtout pas donner trop d'infos en cas d'erreur de mot de passe et/ou d'identifiant, juste un message d'erreur sans indication.
+> 1. Possibilité de tester la sécurité du login avec l'application vu au laboratoire de sécurité.
+
+👉🏼 US17 - choix de la caméra à voir en live : présentation de la page d'accueil avec le choix de la caméra à visionner.
+
+_Remarques :_
+> 1. Corriger la faute d'orthographe sur "ACCUEIL"
+> 1. Peut-être judicieux d'ajouter un zone de tri et/ou de recherche pour sélectionner rapidement sa caméra dans le cas ou une entreprise en possède beaucoup.
+> 1. Changer le titre et en mettre un plus judicieux ou alors ne pas en mettre du tout, à discuter avec le client.
+
+👉🏼 US30 - modification des données personnelles : présentation du mode daltonien et de la modification du mot de passe admin
+
+_Remarques :_
+> 1. Sur la page membre, le vert sur du rouge n'est pas une combinaison de couleurs adéquates.
+> 1. Afin de pouvoir différencier les grades, on peut rajouter une texture sur la bannière du grade en plus d'une couleur.
+
+👉🏼 US19 & US21 : Détecteur de mouvement et LEDs : présentation de notre module de porte avec un détecteur de mouvement et ouverture de la porte électroniquement lors d'un succès de la reconnaissance.
+
+_Remarques :_ OK
+
+**Autres Remarques ;**
+
+📍 Base de données : 
+1. Les données où sont stockées les données personnelles des utilisateurs doivent être hyper sécurisées.
+1. Les communications entre le site et la base de données doivent être chiffrées.
+1. Si nous chiffrons tout, alors besoin que d'une seule base de données, dans le cas contraire 2 BDD.
+1. Les accès doivent être sécurisés.
+
+📍 RGPD : 
+1. On peut stocker les données des utilisateurs tant que nous justifions leurs usages mais lorsqu'un client quitte l'entreprise il à le droit à l'oubli.
+
+📍 Sécurité : 
+1. Le port 6060 de la caméra sur le Raspberry doit être sécuriser avec tunnel VPN entre notre app et le Raspberry en plus de chiffrer.
+1. Si quelqu'un décide de bloquer la porte physiquement (avec un objet), nous devons être capable d'envoyer une alerte pour prévenir
+
+Avis du client : 
+
+En cours
