@@ -48,18 +48,20 @@ L'intégration a pour but de valider le fait que toutes les parties développée
 
 Nous avons ainsi testé les différentes méthodes (POST, GET et PUT) sur une base de données tests afin que notre base de données officielles reste inchangée.
 
-Ces tests ont été realisé avec Mocha et Chai. Mocha est un framework de testing en javascript et qui tourne sous Node.js
+Ces tests ont été réalisés avec Mocha et Chai. Mocha est un framework de testing en javascript et qui tourne sous Node.js
 . Il test de manière asynchrone et flexible.
 
 
-Chai est une libraire pour Node.js égalemeent et qui permet de faire des affirmations sur les tests.
+Chai est une libraire pour Node.js également et qui permet de faire des affirmations sur les tests.
 ![Chai_assert](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Chai.png)
 
 Avec ces deux libraires, nous pouvons désormais choisir quel route de l'API tester, donner une description sur le test afin de suivre nos tests en console et enfin déterminer les affirmations que l'on devrait obtenir (ou non). IL est également possible de faire passer un JSON en paramètre afin de simuler une interaction sur le site web.
 
 ### Installation
  
-Pour l'installation des librairies, il suffit de faire les commandes ´npm install chai´ et ´npm install mocha´
+Pour l'installation des librairies, il suffit de faire les commandes 
+`npm install chai` et 
+`npm install mocha`
 
 ### Écriture des tests
 
