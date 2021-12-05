@@ -18,6 +18,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Client"> Description et demande du client </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Utilisateurs-cibles"> Utilisateurs cibles </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-client"> Réunions client </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/R%C3%A9unions-professeurs"> Réunions professeurs </a>
 
 <h1> Backlog </h1>
 
