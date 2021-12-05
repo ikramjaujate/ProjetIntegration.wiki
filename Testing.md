@@ -78,7 +78,7 @@ Lorsque tous nos tests ont été realisés, nous pouvons vérifier si ils passen
 `npm run test`
 
 Voici un de nos résultats obtenu ;
-https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/testing_i.png
+![testing result](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/testing_i.png)
 On constate que nos 20 tests sont passés et on voit également l'exemple de l'un deux en console, avec la route testée, son titre et si il est validé ou non.
 
 ## Test end-to-end
