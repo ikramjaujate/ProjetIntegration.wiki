@@ -1,5 +1,9 @@
-### Liste des US 
+Scrum Master du Sprint : *Ikram Jaujate*
 
+## Sprint Planning Meeting - _Cécile Bonnet_ : 
+
+
+### Liste des US 
 
 <details>
  
@@ -35,7 +39,7 @@
 ```Durée totale : 41H00```
 
 
-## Daily scrum meeting - Ikram Jaujate : 
+## Daily Scrum Meeting - *Ikram Jaujate* : 
 
 ### Communication dans le groupe
 Dans la même lignée que les sprints précédents, la plupart des échanges se sont faites via messenger et/ou Discord, ce qui nous permet de répondre rapidement et efficacement aux personnes du groupe en cas de doute ou de problème quelconque.
@@ -109,3 +113,5 @@ _Remarques :_ OK
 Avis du client : 
 
 En cours
+
+## Sprint Retrospective - *Alexandre Derwa*
