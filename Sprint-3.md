@@ -54,7 +54,7 @@
 Durant ce sprint, nous allons également commencer la réalisation des tests unitaires et de la mise en place d'un linter. 
 Nous avons prévu plus de tâches/US pour ce sprint-ci car celui-ci dure 3 semaines.
 
-## Daily scrum meeting - Alexandre derwa : 
+## Daily Scrum Meeting - *Alexandre Derwa* : 
 
 ### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le Daily Scrum et en dehors .
 La plupart du temps nous utilisons des outils de communication en ligne tel que messenger et discord pour communiquer durant le sprint. C'est sur ces moyens de communications que toute l'organisation se met en place pour les appels vidéos et autres. 
@@ -131,7 +131,7 @@ _Remarque_ :
 📍   Bien sécuriser les routes
 
 
-## Sprint Retrospective - _Brille Aurélien_
+## Sprint Retrospective - _Aurélien Brille_
 
 Pour ce 3e sprint nous avons eu une semaine de plus pour le réaliser, ce qui à permis à tous de prendre plus de temps pour réaliser les choses qui nous étaient attribuées et de rattraper certains retards.
 
