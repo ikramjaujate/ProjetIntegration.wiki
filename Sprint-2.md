@@ -1,3 +1,5 @@
+Scrum Master du Sprint : *Julie Fino*
+
 ## Sprint Planning Meeting - _Ikram Jaujate Ouldkhala_ : 
 
 ### US choisies & heures totales
