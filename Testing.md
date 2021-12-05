@@ -43,6 +43,28 @@ _Qu'avez-vous réalisé comme tests ? Quand ? De Quel type ? Quel code coverage 
 
 ## Tests d'intégration
 
+### Description
+L'intégration a pour but de valider le fait que toutes les parties développées indépendamment fonctionnent bien ensemble. Ils surviennent donc après les tests unitaires et permettent de découvrir des erreurs non détectées auparavant. Dans notre cas nous avons donc appliqués nos tests d'intégration sur nos APIs.
 
+Nous avons ainsi testé les différentes méthodes (POST, GET et PUT) sur une base de données tests afin que notre base de données officielles reste inchangée.
+
+Ces tests ont été realisé avec Mocha et Chai. Mocha est un framework de testing en javascript et qui tourne sous Node.js
+. Il test de manière asynchrone et flexible.
+
+
+Chai est une libraire pour Node.js égalemeent et qui permet de faire des affirmations sur les tests.
+![Chai_assert](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/Chai.png)
+
+Avec ces deux libraires, nous pouvons désormais choisir quel route de l'API tester, donner une description sur le test afin de suivre nos tests en console et enfin déterminer les affirmations que l'on devrait obtenir (ou non). IL est également possible de faire passer un JSON en paramètre afin de simuler une interaction sur le site web.
+
+Voici un test d'intégration classique sur une route de l'API en méthode PUT.
+![test](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/integration_test.png)
+* _Describe_ permet de préciser la route et la méthode
+* _it_ permet de donner un nom à notre test et de lui passer un JSON en paramètres
+* _chai.request(server)_ va permettre la connexion à notre backend
+* _.end_ permettra de mettre nos affirmations qui permettront de vérifier nos attentes
+
+Lorsque tous nos tests ont été realisés, nous pouvons vérifier si ils passent correctement avec la commande 
+´npm run test´
 
 ## Test end-to-end
