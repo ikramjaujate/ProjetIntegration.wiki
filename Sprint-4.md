@@ -110,8 +110,52 @@ _Remarques :_ OK
 1. Le port 6060 de la caméra sur le Raspberry doit être sécuriser avec tunnel VPN entre notre app et le Raspberry en plus de chiffrer.
 1. Si quelqu'un décide de bloquer la porte physiquement (avec un objet), nous devons être capable d'envoyer une alerte pour prévenir
 
-Avis du client : 
+### Avis du client : 
 
-En cours
+Suite à la réunion avec le client du 6 décembre pour présenter l'avancement du projet, voici ce que nous avons présenté ;
+
+* Maquette physique de la porte
+* Page Login
+* Page Settings
+
+_Remarques_ :
+
+1. Mettre une résistance entre le Raspberry et la LED.
+1. Vérifier la vidéo mise en ligne
+
+📍 Page Settings
+
+1. En cas de modification du mot de passe, il faudrait déconnecter tous les utilisateurs qui seraient encore connectés excepté la personne qui vient de le modifier.
+
+📍 Pages Members
+
+1. Afficher un identifiant unique afin de distinguer des personnes avec le même nom.
+1. Si le membre possède des photos => supprimer les photos avec de pouvoir le supprimer ou alors tout supprimer en cascade.
+1. Vérifier que l'utilisateur existe avec de le modifier et renvoyer un status code 200.
+1. Corriger les erreurs en console.
+1. Faire attention au message renvoyé par l'API, pas d'informations sensibles dans ces informations.
+1. Finir le design de la page (formulaire nouveau membre, barres de recherche). Important d'avoir quelque chose qui fonctionne sans log.
+
+📍 Pages grades 
+
+1. Enlever la scrollbar lors de la modification d'un grade.
+
+📍 Code
+
+1. Ne pas faire des query dans des query mais faire chaque query dans une fonction et appeler ces fonctions.
+1. Problème car le site se recharge à chaque changement de page.
+1. Il est préférable de ne pas faire d'import conditionnel des components dans notre fichier App.js. Très lourd en ressources, uniquement importer quand besoin (= leasing).
+
+📍 Remarques générales
+
+1. Faire en sorte que tout le site soit dans la même thématique. Trop peu de choses se ressemblent (police, couleurs, ...) => Atomisation du CSS.
+1. Changer le port 22 qui est défini par défaut.
+1. Bien que le port 5430 ne soit pas exposé. Mais ne pas le filtrer car cela donnerait des indices.
+1. Supprimer ou modifier les droits du "user" de Postgres.
+1. S’entraîner à faire des choses en simultané pour vérifier notre site.
+
+==> Notre client nous a surtout conseiller d'arrêter de développer de nouvelles fonctionnalités pour se concentrer plus sur celles qui sont déjà présentes et les corriger/finaliser.
+
+
 
 ## Sprint Retrospective - *Alexandre Derwa*
