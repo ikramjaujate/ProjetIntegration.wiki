@@ -104,7 +104,49 @@ Le client nous a fait plusieurs remarques concernant le projet :
 * Est ce que les parties ont déjà été mises ensemble? Il est temps de tout lier, de faire des liens entre les différentes fonctionnalités
 
 ## Cinquième réunion : 06/12/2021
-```Sprint 4```
+
+Durant ce rendez-vous client, nous avons présenté l'avancement du projet réalisé lors du ```Sprint 4``` : 
+
+* La maquette de notre porte, avec les LEDs et la porte qui coulisse
+* La page login
+* La page settings
+
+Le client nous a fait plusieurs remarques concernant le projet : 
+
+* Mettre une résistance entre la LED et le RaspBerry? (Pas très important; ce n'est pas le + prioritaire)
+* Question du client : la manière donc la vidéo est mise en ligne est bizarre (redemander à Corentin)
+
+📍 **Page settings** 
+* Lors de la modification du mot de passe, il faudrait déconnecter tout le monde (ne pas se concentrer là dessus pour l'instant, pas le + important), mais surtout pas déconnecter la personne en cours
+Pour pouvoir déconnecter les autres ordinateurs, il faudrait rendre le token actuel comme périmé quand on change de mot de passe. Le rendre invalide chez les autres. Le token se base sur le mot de passe lorsqu'on le crée
+* Donc ne surtout pas déconnecter un user quand il modifie son mot de passe
+
+📍 **Page membre** 
+* Pouvoir afficher un identifiant unique pour chaque membre pour pouvoir les différencier directement sur la page membre (comme ça a avait déjà été dit lors d’une autre réunion), car là si il y en a plusieurs avec le même nom et prénom, on ne peut pas s'y retrouver
+* On ne sait pas supprimer le membre si il existe 2 membres avec le même nom ; à revérifier certains membres ne peuvent pas se supprimer 
+* Quand on ouvre 2 pages dans différents endroits, on peut supprimer un utilisateur et le modifier de l’autre côté sans que ça crash. On ne vérifie pas que l’utilisateur existe bien avant de le modifier. On ne teste pas si la requête renvoie bien un 200, on dit juste ok c’est modifié
+* Corriger toutes les erreurs de React qui s’affichent dans la console
+* Dans la route qui supprime un membre, ne pas retourner « message » : ok mais il faut retourner le nombre de colonne impactée et pas juste ok 
+* Revoir les if error pour ne pas retourner des informations sensibles
+* Retravailler le style (les formulaires dans la page membre, les barres de recherches sur la page membres, bouton ordre photo), essayer d’avoir un style commun sur le site. C’est très important d’avoir un bon site sans erreur qui n’a pas forcément encore de log mais qui est agréable à l'utilisation 
+
+📍 **Page grades** 
+* Enlever la scrollbar de la modification d'un grades 
+
+📍 **Code**
+* Pas faire des query dans des query, mais chaque query dans une fonction et appeler chacune des fonctions 
+* Soucis : le site se recharge à chaque changement de page --> pas forcément normal
+* Éviter de faire un import conditionnel dans le fichier App.js de tous les components. Avec ces import, ça importe toutes les pages d’un coup, c’est très lourd. Importer juste quand on a besoin, pas tout au début (= « faire du leasing »)
+
+📍 **Autre** 
+* Bien cadenacer le site dans son ensemble, il est trop détaché rien ne se ressemble il est temps de mettre des liens entre tout. Il aurait fallu choisir un thème des le début, des couleurs, des maquettes, des polices, … créer des dossiers partager où on se partage le boutons comme ça quelqu’un qui crée un bouton tout le monde devra utiliser le même, et ça uniformisera le style. Il faut « automatiser » le CSS pour éviter les différences
+* Changer le port 22 par défaut 
+* Très bien qu’on ne sache pas atteindre le port 5432 qu’en mettant l’IP du port (il n’est pas exposé)
+* Ne pas filtrer le port 5432 alors qu’il n’est pas exposé, ça donne des indices sur le fait qu’on utilise le port 5432
+* Supprimer le user Postgress ou limiter ses droits 
+* S’entraîner à faire des choses en simultané pour vérifier notre site (roder notre backend)
+
+[[Tâche principale à faire actuellement|]] : Arrêter de développer de nouvelle fonctionnalité et harmoniser, homogénéiser l’entièreté du site, supprimer les barres latérales scrollbar, réduire la police, faire en sorte qu’il n’y ai pas de bug
 
 ## Sixième réunion : ?/12/2021
 ```Sprint 5```
