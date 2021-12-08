@@ -159,3 +159,5 @@ _Remarques_ :
 
 
 ## Sprint Retrospective - *Alexandre Derwa*
+
+Lors de ce sprint de 2 semaines nous avons pu réalisé par mal de taches techniques et d'US.
