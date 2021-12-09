@@ -161,3 +161,15 @@ _Remarques_ :
 ## Sprint Retrospective - *Alexandre Derwa*
 
 Lors de ce sprint de 2 semaines nous avons pu réalisé par mal de taches techniques et d'US.
+Néamoins nous nous sommes plus concentré sur des aspects technique avec les taches techniques et le wiki.
+
+🟢 Lacommunication est très bonne au sein de notre groupe, nous mettons souvent en commun nos idées et nos questions ; nous nous entendons très bien, ce qui fait que nous sommes amenés à discuter très souvent, et que nous n'hésitons par à partager nos incertitudes. La plupart des US sont réalisées à plusieurs, et souvent à chaque fois avec des personnes différentes, ce qui permet à chacun de toucher un peu à tout et de se mettre au courant sur la plupart du projet.
+🟢 le nombre de personnes sur une US, il varie entre 1 et 3, nous essayons d'éviter de faire plus sauf cas contraire, et cette organisation nous va très bien, étant donné qu’au delà de 3 personnes, la productivité de chacun diminue.
+🟢 Cette fois les merges et l vérification des branches s'est très bien passée puisque nous n'avions pas beauccoup d'us realisées et donc il n'y a eu aucun conflit
+
+La planification des réunion n'est pas toujours claire pour tout le monde
+
+
+En conclusion, j'ai presque rien à dire car ce sprint s'est super bien déroulé nous avons pu avancer sur des taches techniques et sur le wiki puisque nous avions de l'avance sur le code. 
+Tout le monde à bien bosser et les remarques des professeur et du client sont en général positives.
+
