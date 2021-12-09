@@ -140,4 +140,9 @@ mais donc rajouter capteur pour voir s'il y a qq chose
 - schéma réseau : ajouter nat pour caméra + inquider port 6060
 - PAS BESOIN D'IMPLEMENTER !! : pgsql, afficher une vue (ce qu'on veut comme info), non modifiables (la table est en lecture seule)
 
-## Sprint 5 9/12
+## Sprint 5 9/12 - prise de notes : Julie
+
+
+- Aspect RGPD: on anonymise les photos -> droits à l'oubli -> comment rapidement retrouver les photos d'une personne prise en photo et enregistrée dans la galerie (spécifiquement les photos de cette personne) ? Les screenshots sont supprimés après 7 jours.
+- Comment supprimer les photo d'un membre lorsqu'il souhaite quitter l'entreprise ? Lorsqu'un utilisateur est supprimé, ses photos le sont aussi.
+- Remarque : pense à mettre des titres plus parlant pour chaque page
