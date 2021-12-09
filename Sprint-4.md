@@ -162,7 +162,7 @@ _Remarques_ :
 
 
 ### Introduction 
-Lors de ce sprint de 2 semaines nous avons pu réalisé par mal de taches techniques et d'US.
+Lors de ce sprint de 2 semaines nous avons pu réalisé pas mal de taches diverse. Nous avons prit le temps de finaliser les US qui restaient à faire dans le backlog.
 Néamoins nous nous sommes plus concentré sur des aspects technique avec les taches techniques et la rédaction du wiki.
 
 ### Point positifs et négatifs
