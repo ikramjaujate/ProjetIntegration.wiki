@@ -14,6 +14,7 @@ Durée estimée par le responsable et le vérificateur : **12 heures**<br/>
 > Etant donné que je suis un administrateur, je souhaite visionner mes photos lorsque celles-ci ont été entregistrée.
 Je souhaite également avoir un bouton enregistrer et supprimer afin de garder uniquement les photos utiles. <br>
 Je veux pouvoir agrandir les photos afin d'observer les détails de celles-ci.
+Il sera également possible d'afficher les photo en fonction de leurs date de création.
 
 ## 👥 Définition des utilisateurs
 
@@ -52,6 +53,12 @@ Etant donné qu' **au moins une photo existe**<br/>
 Lorsque **l'administrateur clique sur la photo**<br/>
 Alors **La photo est agrandie **
 
+### Scénario 4 : L'administrateur clique sur le bouton de tri
+
+Etant donné qu' **au moins une photo existe**<br/>
+Lorsque **l'administrateur clique sur le bouton de tri*<br/>
+Alors **La liste de photo est triée **
+
 ## 🔓 Critères de validation 
 
 - [ ]  En tant qu'administrateur, je m’attends a obtenir une liste de photos
@@ -59,6 +66,7 @@ Alors **La photo est agrandie **
 - [ ]  En tant qu'administrateur, je m’attends a pouvoir supprimerles photos
 - [ ]  En tant qu'administrateur, je m’attends a pouvoir télécharger les photos
 - [ ]  En tant qu'administrateur, je m’attends a obtenir la date et le nom des photos
+- [ ]  En tant qu'administrateur, je m’attends a pouvoir trier la liste de photo
 
 ## 🛠 Tâches techniques 
 
