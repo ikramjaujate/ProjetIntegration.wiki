@@ -58,6 +58,45 @@ Problème : faut-il mettre des cookies ? car ce n'est pas un site vitrine du cou
 Solution : pas de cookie
 
 
+* 8/12/2021
+
+julie 
+	fait : avancé sur us perso (notification qd qqun a le mauvais grade et qu'il veut rentré), rse fin
+	question : pour l'instant la reconnaissance se fait sur base des photos en local, donc est ce que le site fonctionne, comment est-ce qu'elle peut tster sa us pour l'instant
+	réponse : soucis car les photos sont juste sur le raspberry
+	réponse : simuler l'accès à la personne, avec un bouton
+	
+
+Alexandre : 
+	fait : documentation (api, page testing unitaires) + implémenter US 39 (pouvoir supprimer des photos enregistrées) - casi finie
+	problèmes : /
+	ne vient pas demain, mais suit pas discord
+
+Corentin :
+	fait : us perso (afficher les photos enregistrées dans une page) terminée et merge, refait la navbar en responsive au niveau du design et du style, aider à droite à gauche des gens
+	problèmes : sur prendre les photos : ça marche en local mais pas sur le raspberry
+	montre sa page demain
+
+cécile : 
+	fait : fin rse, merger gdpr et waf, résolution des bugs de son côté
+	problèmes : bloquer avec le modal au niveau des caméras
+
+ikram :
+	fait : schéma réseau, implémentation de la DB au niveau VPS, début chiffrement pour le dossier des photos et arranger les photos pour la capture des photos sur le VPS
+	problèmes : /
+
+aurélien : 
+	fait : refait css de la page membres elle est responsive elle est finie, fin rse, résumé du sprint review 4
+	à montrer : montrer la sprint review depuis discord
+	problème : bouton radio, il ne sait pas le déselectionner
+
+clem : 
+	fait : page grade pouvoir trier les grades par ordre de priorité, + pouvoir supprimer des grades
+	
+
+à faire : mettre en lien les grades refusées et les photos car il faut que la caméra refuse qqun même si il la reconnait
+problème : repenser l'US de julie car soucis pour l'instant tous les bons liens ne sont pas faites
+à faire : gérer les erreurs dans tout le backend, harmoniser le site, il faut que quelqu'un s'en charge et corriger 2-3 éléments sur navbar
 
 
 ## Sprint Review - _Alexandre Derwa_ :
