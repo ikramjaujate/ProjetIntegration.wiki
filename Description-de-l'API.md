@@ -271,18 +271,18 @@ Nous avons réaliser des API's pour toutes sortes de fonctionnalitées, vous ret
         <th>Output</th>
     </tr>
 <tr>
-        <td>Récupère toutes les caméras et leurs état</td>
+        <td>Récupère toutes les photos de l'utilisateur</td>
         <td>GET</td>
-        <td>/cameras</td>
-        <td> id_camera, name_camera, name_status </td>
+        <td>/photos</td>
         <td></td>
+        <td>renvoie une list de toutes les photos</td>
     </tr>
 <tr>
-        <td>Récupère les screenshot prit par l'utilisateur via l'application </td>
+        <td>Supprime une photo du stockage</td>
         <td>GET</td>
-        <td>/pictureScreenshoot</td>
-        <td></td>
-        <td></td>
+        <td>/photos/:idPhoto</td>
+        <td>idPhoto</td>
+        <td>renvois un numero de status si réussis (200)</td>
     </tr>
 </table>
 
