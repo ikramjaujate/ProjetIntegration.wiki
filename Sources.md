@@ -187,3 +187,13 @@
 * (6) Wikipedia contributors. (2020, 12 juin). Open Web Application Security Project. Wikipédia. Consulté le 13 novembre 2021, à l’adresse https://fr.wikipedia.org/wiki/Open_Web_Application_Security_Project#Top_Ten_OWASP
 
 </details>
+
+### Sources Politique
+
+<details>
+<summary>&ensp; Voir plus</summary>
+
+* Daronnat, C. (2021, octobre). La mise en place du Plan de Reprise d’Activité (PRA) et du Plan de Continuité d’Activité (PCA). Axess Groupe. Consulté le 11 décembre 2021, à l’adresse https://www.axess.fr/blog/cybersecurite/mise-place-pra-pca
+* Tabar, K. (2021, novembre). Comment définir le RTO et le RPO de mon Plan de Reprise d’Activité ? par Kévin Tabar. Axess Groupe. Consulté le 11 décembre 2021, à l’adresse https://www.axess.fr/avis-expert/cybersecurite/definition-rto-rpo
+
+</details>
