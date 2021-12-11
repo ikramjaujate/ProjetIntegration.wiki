@@ -74,6 +74,7 @@
 <h1> Sécurité </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-des-aspects-de-s%C3%A9curit%C3%A9"> Analyse des aspects de sécurité </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Politique"> Politique </a>
 
 <h1> Devops </h1>
 
