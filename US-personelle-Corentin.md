@@ -63,8 +63,8 @@ Alors **La liste de photo est triée **
 
 - [ ]  En tant qu'administrateur, je m’attends a obtenir une liste de photos
 - [ ]  En tant qu'administrateur, je m’attends a pouvoir aggrandir les photos
-- [ ]  En tant qu'administrateur, je m’attends a pouvoir supprimerles photos
-- [ ]  En tant qu'administrateur, je m’attends a pouvoir télécharger les photos
+- [ ]  En tant qu'administrateur, je m’attends a avoir un bouton supprimer
+- [ ]  En tant qu'administrateur, je m’attends a avoir un bouton télécharger
 - [ ]  En tant qu'administrateur, je m’attends a obtenir la date et le nom des photos
 - [ ]  En tant qu'administrateur, je m’attends a pouvoir trier la liste de photo
 
