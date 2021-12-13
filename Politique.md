@@ -7,13 +7,20 @@ Le RTO et RPO interviennent lors du plan de reprise d'activité qui répertorie 
 
 Le plus important est de tout anticiper et d’avoir une vision d’ensemble la plus complète possible pour mieux maîtriser les imprévus.
 
-# Activités critiques qui doivent absolument être continuées
-# Recensement de tous les risques
-# Solutions de maintien
-# Procédures à appliquer selon différents scénarii
-# Ressources nécessaires à la continuité des activités (humaines, matières premières, équipements, sous-traitants, etc.)
-# Délais de reprise à respecter
+### Activités critiques qui doivent absolument être continuées
+### Recensement de tous les risques
+
+Notre server se situant en France chez OVH, les risques les plus importants sont les incendies (comme en mars 2021) ou encore les inondations et autres catastrophes naturelles. 
+
+### Solutions de maintien
+### Procédures à appliquer selon différents scénarii
+### Ressources nécessaires à la continuité des activités (humaines, matières premières, équipements, sous-traitants, etc.)
+### Délais de reprise à respecter
 
 ## RTO (Durée d’interruption maximale admissible)
+
+Il s’agit de la durée maximale d’interruption que l'entreprise peut supporter, avant que la situation ne devienne vraiment critique. Ce temps d’interruption se comptabilise entre le moment où la ressource informatique ne fonctionne plus et la reprise normale de l’activité.
+
+Etant donné notre projet, si notre serveur tombe en panne, cela rend l'accès à l'application web 
 
 ## RPO (Perte de données maximale admissible)
