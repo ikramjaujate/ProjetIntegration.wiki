@@ -5,6 +5,15 @@ Le RTO et RPO interviennent lors du plan de reprise d'activité qui répertorie 
 
 ## DRP (Plan de reprise d'activité)
 
+Le plus important est de tout anticiper et d’avoir une vision d’ensemble la plus complète possible pour mieux maîtriser les imprévus.
+
+# Activités critiques qui doivent absolument être continuées
+# Recensement de tous les risques
+# Solutions de maintien
+# Procédures à appliquer selon différents scénarii
+# Ressources nécessaires à la continuité des activités (humaines, matières premières, équipements, sous-traitants, etc.)
+# Délais de reprise à respecter
+
 ## RTO (Durée d’interruption maximale admissible)
 
 ## RPO (Perte de données maximale admissible)
