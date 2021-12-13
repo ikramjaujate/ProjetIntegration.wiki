@@ -88,7 +88,7 @@
 <h1> RSE </h1>
 
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Lien-projet-&-ODD">Lien projet & ODD</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/GreenIT">Analyse GreenIT</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Synth%C3%A8se-de-l'analyse-RSE-&-D%C3%A9ontologie">Analyse RSE & Déontologie</a>
 
 <h1> A mettre en avant </h1>
 
