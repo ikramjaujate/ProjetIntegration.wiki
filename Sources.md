@@ -195,5 +195,8 @@
 
 * Daronnat, C. (2021, octobre). La mise en place du Plan de Reprise d’Activité (PRA) et du Plan de Continuité d’Activité (PCA). Axess Groupe. Consulté le 11 décembre 2021, à l’adresse https://www.axess.fr/blog/cybersecurite/mise-place-pra-pca
 * Tabar, K. (2021, novembre). Comment définir le RTO et le RPO de mon Plan de Reprise d’Activité ? par Kévin Tabar. Axess Groupe. Consulté le 11 décembre 2021, à l’adresse https://www.axess.fr/avis-expert/cybersecurite/definition-rto-rpo
+* Montérémal, J. (2021, 16 février). Comment faire un plan de reprise d’activité ? Étapes + modèle. appvizer.fr. Consulté le 13 décembre 2021, à l’adresse https://www.appvizer.fr/magazine/services-informatiques/pca/plan-de-reprise-activiteSystem 
+* A. I. T. (2019, 29 mars). Plan de reprise d’activité, disaster recovery planning : définition. Advancia IT SYSTEM. Consulté le 12 décembre 2021, à l’adresse https://blog.advancia-itsystem.com/disaster-recovery-planning-definition/?fbclid=IwAR2AUFwssng_AJCeBZFo-NtD5i3O4TABEG-JtHgJX8PM6o92cCGlQIG8oJE#.YbdeHr3MJPZTechTarget
+* L. R. (2017, 16 janvier). Disaster Recovery (PRA). LeMagIT. Consulté le 12 décembre 2021, à l’adresse https://www.lemagit.fr/definition/Disaster-Recovery?fbclid=IwAR0K3bxkWb3YzRef_zWCiw6idxnEjmi3NbQoJ7_EbWJjHBw744yCTTnVyDg
 
 </details>
