@@ -1,1 +1,0 @@
-à remplir avec les éléments greenit qui seront mis en place sur notre site (même noter les recherches faites concernant les différentes possibilité)
