@@ -1,0 +1,1 @@
+* réactiver le CSP et toute la partie sécurité
