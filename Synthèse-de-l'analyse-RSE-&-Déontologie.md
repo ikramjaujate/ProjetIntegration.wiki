@@ -1,5 +1,7 @@
 ## Problématique choisie à laquelle vous répondez (en une phrase)
 
+L'accessibilité à certains lieux et la sécurité des centres médicaux, nous souhaitons empêcher les fuites des patients et soulager le personnel médical.
+
 ## Argument prouvant la pertinence de votre produit-service.
 
 <details>
@@ -11,7 +13,6 @@ La technologie de reconnaissance en soi devient de plus en plus omniprésente da
 Notre caractère innovant est de **l’adapter aux personnes en difficulté** et d’aider à gérer les bâtiments dans ces domaines-là, et donc de pousser le produit déjà existant encore plus loin et plus précisément. Le point qui va permettre de se démarquer est l’application, qui s’ajuste donc aux besoins de ces différentes personnes.
 
 </details>
-
 
 ## Les ODD auxquels vous répondez
 
