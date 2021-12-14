@@ -56,30 +56,60 @@ Le personnel soignant est débordé et travaille énormément pour veiller sur l
 
 </details>
 
-##
+## Impacts et potentiel
 
 <details>
 <summary>Découvrir</summary>
 
+**POTENTIEL SOCIÉTAL & IMPACTS POSITIFS**  
+ 
+Ce produit pourrait aider un nombre de personnes incalculable, autant en termes de développement de l’autonomie que de diminution de la charge de travail.<br></br>
+À terme, ce produit pourrait également être intéressant pour toutes les entreprises qui utilisent un système de badge, où pour tous les systèmes nécessitant une certaine limitation pour l’accès à certains endroits, mais pour l’instant nous allons nous concentrer sur les différents groupes cités ci-dessus.
+ 
+**IMPACTS ENVIRONNEMENTAUX**
+ 
+Afin de réduire au maximum notre empreinte carbone, nous avons décidé de n’utiliser aucun emballage, que ce soit en plastique ou en carton, pour notre produit. De plus, afin d’éviter un coût supplémentaire pour notre produit, nous avons pris l’initiative de récupérer des caméras et réparer celles-ci, si elles sont défectueuses, afin de les réutiliser pour notre projet. Non seulement ceci réduit le coût du produit mais cela réduit la pollution que notre produit pourrait engendrer.
+ 
+**POTENTIEL ÉCONOMIQUE**
+ 
+Le produit ne devrait pas coûter tellement cher, étant donné qu’il ne nécessiterait que des caméras ainsi que des micro-ordinateurs, ainsi que le coût de l’application. <br></br>
+La mise en place du produit risque également de demander un certain coût, mais le prix pourrait tout à fait rester abordable.
 
+ 
 </details>
 
-##
+## Caractère innovant
 
 <details>
 <summary>Découvrir</summary>
 
+Le concept de base de l’ouverture des portes existe déjà, via des sonnettes intelligentes, comme le “Nest Hello”[2] qui possède donc une caméra qui permet la reconnaissance faciale et donc de reconnaître la personne qui est à la porte .<br></br>
+Le concept de caméra agissant avec un système d’intelligence artificielle afin de reconnaître des visages ne date pas d’aujourd’hui. Par exemple, on peut retrouver ce genre de concept en Chine, ou ces caméras sont utilisées à des fins de surveillance, où le niveau d’IA est déjà très développé. [1] Ce type de caméra est d’ailleurs très répandu, et s’étale vers de nouveaux pays.<br></br>
+La technologie de reconnaissance en soi devient de plus en plus omniprésente dans tous les secteurs d’activité, étant donné qu’elle est considérée comme un moyen très rapide pour la vérification.<br></br>
+Notre caractère innovant est de l’adapter aux personnes en difficulté et d’aider à gérer les bâtiments dans ces domaines-là, et donc de pousser le produit déjà existant encore plus loin et plus précisément. Le point qui va permettre de se démarquer est l’application, qui s’ajuste donc aux besoins de ces différentes personnes.
+ 
+**Risques et freins**
+ 
+la légalité, l’implémentation dans les portes, le niveau de sécurité à mettre en place pour protéger les données, 
+3m entre la cam et raspberry max pour éviter les pertes de données
 
+**Faisabilité**
+ 
+Le projet semble tout à fait réalisable, et pourrait avoir une réelle plus-value si on arrivait à le rendre actif. <br></br>
+Le point le plus dur risque d’être l’implémentation de la caméra qui doit être liée aux rouages de la porte avant d’actionner le loquet, et d’ouvrir la porte automatiquement. Il faudra arriver à faire cela sans que des fils visibles traînent dans tous les coins, étant donné que la caméra doit également être liée à un micro-ordinateur.
+ 
 </details>
-
-##
+ 
+## Synergie entre le client et l'équipe de développeur
 
 <details>
 <summary>Découvrir</summary>
 
-
+Afin de créer un climat de confiance entre les clients et nous, nous nous mettons à leur disposition afin de leurs offrir la meilleure expérience possible tel qu’un service de dépannage 24/7. <br></br>
+De plus, nous nous engageons à respecter le RGPD et de mettre la sécurisation des données confiées par nos clients en haut de nos priorités. 
+Nous souhaitons établir un climat de confiance basé sur la transparence. 
+ 
 </details>
-
 
 ## Business Model
 
