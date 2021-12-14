@@ -1,5 +1,8 @@
 ## Présentation du projet 
 
+<details>
+<summary>Découvrir</summary>
+
 Notre projet porte le nom de CAJACCI et a pour but de fournir à un client, un moyen de sécuriser les portes de son entreprise grâce à la reconnaissance faciale. Cela lui permettra de choisir les personnes qu’il souhaite autoriser à accéder aux différentes pièces de son bâtiment mais permet également une ouverture/fermeture automatique de ses portes. 
  
 Ce projet peut tout aussi bien être implémenté dans d'autres entreprises pour leur sécurité. Chaque entreprise et indépendant souhaitant intégrer notre système se verra recevoir un code d’accès unique permettant de gérer ses caméras et clients via une interface d’administration web. 
@@ -12,3 +15,28 @@ La porte se verra également équipée d’un capteur (mouvement ou infrarouge) 
  
 Afin de pouvoir installer notre projet dans une entreprise, il faudra des techniciens qui mettront en place les caméras au-dessus des portes souhaitées et nous prendrons en charge l’implémentation du réseau et fourniront un accès privé au site internet. 
 
+</details>
+
+##
+
+<details>
+<summary>Découvrir</summary>
+
+
+</details>
+
+##
+
+<details>
+<summary>Découvrir</summary>
+
+
+</details>
+
+##
+
+<details>
+<summary>Découvrir</summary>
+
+
+</details>
