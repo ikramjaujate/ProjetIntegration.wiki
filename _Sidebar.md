@@ -87,8 +87,8 @@
 
 <h1> RSE </h1>
 
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Lien-projet-&-ODD">Lien projet & ODD</a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Synth%C3%A8se-de-l'analyse-RSE-&-D%C3%A9ontologie">Analyse RSE & Déontologie</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Analyse-aspects-d%C3%A9ontologiques">Analyse de l'aspect déontologique</a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Synth%C3%A8se-de-l'analyse-RSE-&-D%C3%A9ontologie">Synthèse de l'analyse</a>
 
 <h1> A mettre en avant </h1>
 
