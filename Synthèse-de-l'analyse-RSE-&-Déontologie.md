@@ -31,7 +31,7 @@ Dans le cadre de notre projet, nous souhaitons développer un système de reconn
 <details>
 <summary>Découvrir</summary>
 
-
+La solution envisagée serait de créer un service de gestion des portes basé sur la reconnaissance faciale à implanter dans les réseaux des centres médicaux. Cela permettrait une meilleure sécurisation des enceintes, une impression d’autonomie pour les patients ainsi qu’un allègement de travail pour le personnel soignant souvent surmené. 
 
 </details>
 
@@ -59,5 +59,12 @@ Le personnel soignant est débordé et travaille énormément pour veiller sur l
 Ce produit pourrait aider un nombre de personnes incalculable, autant en termes de développement de l’autonomie que de diminution de la charge de travail. <br></br>
 À terme, ce produit pourrait également être intéressant pour toutes les entreprises qui utilisent un système de badge, où pour tous les systèmes nécessitant une certaine limitation pour l’accès à certains endroits, mais pour l’instant nous allons nous concentrer sur les différents groupes cités ci-dessus.
 
+Au niveau environnemental, afin de réduire au maximum notre empreinte carbone, nous avons décidé de n’utiliser aucun emballage, que ce soit en plastique ou en carton, pour notre produit. De plus, afin d’éviter un coût supplémentaire pour notre produit, nous avons pris l’initiative de récupérer des caméras et réparer celles-ci, si elles sont défectueuses, afin de les réutiliser pour notre projet. Non seulement ceci réduit le coût du produit mais cela réduit la pollution que notre produit pourrait engendrer. <br></br>
+De plus, notre produit se veut bien évidemment durable. 
+Afin de pouvoir réaliser ceci, nous avons tout d’abord utilisé un Raspberry Pi, carte électronique permettant un ajout de nombreux modules. De base le Raspberry ne possède qu’une carte mère et des interfaces. Il est donc facilement possible de remplacer chaque pièce sur celui-ci tant que la carte mère reste intacte. <br></br>
+Nous avons aussi imaginé de faire un partenariat avec un électronicien afin d’essayer de réparer toutes pièces défectueuses avant de directement les jeter. <br></br>
+Enfin, nous avons essayé de mettre tout en œuvre pour que chaque module ait une longévité la plus accessible. C’est à dire que nous avons opté pour le meilleur rapport qualité/prix, notre module est donc de qualité et durable sans pour autant être trop cher et donc accessible à plus de monde. 
+Des matériaux peu chers auraient certainement baissé la durabilité de notre produit. 
+Il est bien évidemment possible de modifier ceux-ci dans le futur pour avoir une meilleure qualité si nous en avons les moyens. 
 
 </details>
