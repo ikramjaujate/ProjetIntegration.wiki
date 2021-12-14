@@ -160,6 +160,8 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 52 Chinda, G. (2020, 13 novembre). Mocha.js, the JavaScript test framework : A tutorial. LogRocket Blog. Consulté le 14 novembre 2021, à l’adresse https://blog.logrocket.com/a-quick-and-complete-guide-to-mocha-testing-d0e0ea09f09d/
 * 53 Ribeiro Pereira, C. (2016, 19 mai). Testing APIs with Mocha. Jscrambler. Consulté le 14 novembre 2021, à l’adresse https://blog.jscrambler.com/testing-apis-mocha-2/
 * 54 Zaza, S. (2020, 21 septembre). Test a Node RESTful API with Mocha and Chai. DigitalOcean. Consulté le 14 novembre 2021, à l’adresse https://www.digitalocean.com/community/tutorials/test-a-node-restful-api-with-mocha-and-chai
+* 55 Duthoit, T. (2019, 14 juin). Comprendre les différents types de tests. Thibaud Duthoit. Consulté le 13 décembre 2021, à l’adresse https://www.thibaud-duthoit.fr/blog/comprendre-differents-types-tests
+* 56 End to End Testing Framework. (s. d.). JavaScript End to End Testing Framework | Cypress.Io. Consulté le 13 décembre 2021, à l’adresse https://www.cypress.io/how-it-works/
 
 ## ♾ DevOps
 * 1 https://semaphoreci.com/cicd ➝ Continuous Integration
