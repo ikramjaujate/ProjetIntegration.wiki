@@ -14,7 +14,7 @@ Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
 ## 📃 Déscription
 
 > L’administrateur peut modifier le grade de cette personne afin d'éviter que cette dernière puisse passer par des endroits non autorisés.  Il peut également mettre à jour les photos d’identité ainsi que le nom si nécessaire.
-De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus partie de l'équipe ou n'a plus accès au bâtiment.
+
 
 ## 👥 Définition des utilisateurs
 
@@ -35,23 +35,23 @@ De plus, l'administrateur peut également supprimer ce dernier s'il ne fait plus
   - La table `Photo` doit exister dans la DB.
 
 - **Logique:**
-  - Pour pouvoir accéder à cette fonctionnalité, la page `Communauté` doit exister auparavant.
+  - Pour pouvoir accéder à cette fonctionnalité, la page `Membres` doit exister auparavant.
   - L'utilisateur doit exister et avoir un grade.
   - Implémenter un mode `éditer` representé par un ✏️ dans la carte de l'utilisateur. 
  
 ## 🔓 Critères de validation 
 
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur une carte d'un utilisateur, un pop-up s'affiche avec toutes les infos sur ce dernier.
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté du grade de l'utilisateur choisi, je puisse choisir un autre grade.
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté le nom de l'utilisateur choisi, je puisse attribuer un nouveau nom à ce dernier.
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je click sur le bouton ayant les nombre de photo dans la carte de l'utilisateur, je puisse voir toutes les photos lui appartenant.
-- [ ] En tant qu'administrateur, je m’attends à pouvoir éliminer des photos de l'utilisateur.
-- [ ] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône 🗑 situé dans la carte de l'utilisateur, je puisse éliminer définitivement ce dernier.
+- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur une carte d'un utilisateur, un pop-up s'affiche avec toutes les infos sur ce dernier afin de maintenir les données à jour.
+- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté du grade de l'utilisateur choisi, je puisse choisir un autre grade afin de mettre à jour son nouveau status.
+- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté le nom de l'utilisateur choisi, je puisse attribuer un nouveau nom à ce dernier afin de maintenir les données à jour.
+- [X] En tant qu'administrateur, je m’attends à ce que lorsque je click sur le bouton ayant les nombre de photo dans la carte de l'utilisateur, je puisse voir toutes les photos lui appartenant.
+- [X] En tant qu'administrateur, je m’attends à pouvoir éliminer des photos de l'utilisateur.
+
 
 #### ℹ️ Informations supplémentaires
 
 - [ ] Le visuel est identique à la maquette
-- [ ] La page est basée sur la même template que les autres
+- [X] La page est basée sur la même template que les autres
 
 ## 📷 Exemple générique
 En tant qu’administrateur, 
@@ -79,8 +79,8 @@ Lorsque **l’administrateur appuie sur valider**<br/>
 Alors **un message de validation s'affiche en haut à droite de la page**<br/>
 Et **les données ne sont pas enregistrées dans la DB**<br/>
 
-> <u>Scénario 4</u> :Les données sont invalide ou vide<br/>
-Etant donné que **Les données sont invalide ou vide**<br/>
+> <u>Scénario 4</u> :Les données sont invalides ou vides<br/>
+Etant donné que **Les données sont invalide ou vides**<br/>
 Lorsque **le administrateur appuie sur envoyer**<br/>
 Alors **un message d'erreur s'affiche en haut à gauche de la page**<br/>
 Et **les données ne sont pas enregistrées dans la DB**<br/>
