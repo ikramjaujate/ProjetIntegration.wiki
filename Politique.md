@@ -8,6 +8,9 @@ Le RTO et RPO interviennent lors du plan de reprise d'activité qui répertorie 
 Le plus important est de tout anticiper et d’avoir une vision d’ensemble la plus complète possible pour mieux maîtriser les imprévus.
 
 ### Activités critiques qui doivent absolument être continuées
+
+Dans le cas de notre application, l'activité la plus importante reste la reconnaissance faciale qui est directement liée à l'ouverture d'une porte. 
+
 ### Recensement de tous les risques
 
 Notre server se situant en France chez OVH, les risques les plus importants sont les incendies (comme en mars 2021) ou encore les inondations et autres catastrophes naturelles. 
