@@ -1,10 +1,31 @@
 Scrum Master du Sprint : *Clémentine Sacré*
 
-## Sprint Planning Meeting - _Corentin Dallenagore_ : 
+## Sprint Planning Meeting - _Corentin Dallenogare_ : 
 
 ### US choisies & heures totales
+34. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non.<br>
+```Durée : 12h```
+24. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs afin qu'ils puissent avoir accès ou non à l'établissement <br>
+```Durée : 5h```
+36. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas supposée être là. <br>
+```Durée : 10h```
+39. En tant qu’utilisateur, je souhaite pouvoir supprimer les photos enregistrées afin d'économiser de l'espace de stockage <br>
+```Durée : 3h```
+45. En tant qu'utilisateur, je souhaite avoir la possibilité de trier les grades afin de retrouver facilement le grade que je souhaite <br>
+```Durée : 3h```
+
+
+<br>
+[[TOTAL|]] = 33h
+
+<h6>Les descriptions des différentes US sélectionnées peuvent être retrouvées sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/User-Stories]].</h6>
 
 ### Aspects intéressants du déroulement
+
+Le but de ce sprint est de terminer les dernières us stories. Nous avons également décider le supprimer les us stories n'ayant pas d'intérets.<br>
+Nous avons également rajouté différentes pages dans notre wiki, tel que la page RSE et sécurité WAF. <br>
+Le schéma réseau a également été corrigé afin de répondre aux exigences demandées.<br>
+En cette fin de sprint, nous espérons avoir fini la majoritée des fonctionnalitées de base de notre application (MVP).
 
 ## Daily Scrum Meeting - _Clémentine Sacré_ : 
 
