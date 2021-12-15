@@ -370,11 +370,6 @@ la visualiser.
 * 👥 ```Responsables``` : Analyste *Clémentine, Ikram* - Principal *Ikram, Clémentine* - Vérificateur *Corentin*
 <hr></details>
 
-### 11. Connaissance état caméra
-> En tant qu’utilisateur, <br>
-je souhaite connaître rapidement l’état de ma caméra à distance <br>
-> afin de savoir si elle est fonctionnelle. 3h
-
 ### 12. Extinction caméra à distance
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir éteindre ma caméra à distance <br>
@@ -444,38 +439,6 @@ Il doit être possible d'allumer sa caméra à distance en appuyant sur un bouto
 * 👥 ```Responsables``` : Analyste *Ikram, Clémentine* - Principal *Ikram, Clémentine, Corentin* - Vérificateur */*
 <hr></details>
 
-### 14. Notification lorsque la caméra s'éteint
-> En tant qu’utilisateur, <br>
-je souhaite être informé lorsque ma caméra s’éteint <br>
-> afin de pouvoir la réactiver. 3h
-
-<details><summary>Détails de la user story</summary><hr>
-
-Analyste : *Julie*
-Principal : *Julie, Alexandre*
-Vérificateur : *Corentin*
-
-Durée estimée
-----------------
-3 heures
-
-Description :
-----------------
-Lorsque la caméra s'éteint (déconnection) abruptement, l'utilisateur reçoit une notification le prévenant afin qu'il puisse la réactiver le plus rapidement possible.
-
-Critères d'acceptation 
-----------------
-- En tant qu'utilisateur, je m’attends à ce que je le système remarque que la caméra est déconnectée.
-- En tant qu'utilisateur, je m’attends à ce que je reçoit une notification lorsque la caméra se déconnecte.
-- En tant qu'utilisateur, je m’attends à ce que lorsqu'il y a un indicateur rouge à côte de ma caméra, celle-ci soit déconnectée.
-
-<hr></details>
-
-### 15. Aspect physique de la caméra sécurisé
-> En tant qu’utilisateur, <br>
-> je souhaite que l’accès physique à la caméra soit sécurisé <br>
-> afin d’empêcher tout le monde d’y avoir accès. 3h
-
 ### 16. Visualisation du nombre caméra
 > En tant qu'utilisateur, <br>
 je souhaite voir combien de caméra j'ai <br>
@@ -486,10 +449,7 @@ je souhaite voir combien de caméra j'ai <br>
 je souhaite pouvoir choisir la caméra à voir en live <br>
 > afin de voir ce qu'il se passe devant l'entrée. 2h
 
-### 18. Enregistremement caméra lors de mouvement
-> En tant qu’utilisateur, <br>
-je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment <br>
-> afin que je puisse identifier chaque personne qui passe. 30h
+
 
 ### 19. Activation caméra lors de mouvement
 > En tant qu’utilisateur, <br>
@@ -600,10 +560,6 @@ je souhaite pouvoir créer des utilisateurs <br>
 
 &ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-24]].
 
-### 25. Assignation grade aux membres
-> En tant qu'utilisateur, <br>
-je souhaite pouvoir assigner un rôle à un utilisateur <br>
-> afin de donner des droits à certains utilisateurs pour certaines portes. 10h
 
 ### 26. Modification données membres
 > En tant qu'utilisateur, <br>
@@ -617,17 +573,7 @@ je souhaite pouvoir modifier et/ou supprimer les données d’un membre<br>
 je souhaite pouvoir utiliser l’application sur différentes plateformes <br>
 > afin de pouvoir utiliser l'application partout où je suis. 25h
 
-### 28. Notification reconnaissance faciale refusée
-> En tant qu’utilisateur, <br>
-je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat <br>
-> afin d'être alerté si quelqu'un tente de rentrer chez moi.
 
-&ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personelle-Corentin]].
-
-### 29. Enregistrement manuel de vidéo
-> En tant qu’utilisateur, <br>
-je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel <br>
-> afin de garder une trace de ce qu'il se passe. 10h
 
 ### 30. Modification données personnelles
 > En tant qu’utilisateur, <br>
@@ -673,11 +619,6 @@ Système permettant de modifier ses données personnelles, telles que :
 * 👥 ```Responsables``` : Analyste *Clémentine* - Principal *Alexandre, Clémentine* - Vérificateur *Cécile*
 <hr></details>
 
-### 31. Ajout caméra
-> En tant qu'utilisateur, <br>
-je souhaite pouvoir ajouter une caméra à la zone <br>
-> afin d'avoir une zone plus sécurisée. 8h
-
 ### 32. Téléchargement vidéos et photos
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie personnelle <br>
@@ -685,20 +626,12 @@ je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie pers
 
 &ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32]].
 
-### 33. Dossier vidéos enregistrées automatiquement
-> En tant qu’utilisateur, <br>
-je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique <br>
-> afin de garder une trace sur mon compte. 6h
 
 ### 34. Dossier vidéos enregistrées manuellement
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié <br>
 > afin de choisir si je garde celles-ci ou non. 6h
 
-### 35. Notification personne recherchée
-> En tant qu’utilisateur, <br>
-je souhaite être informé si une caméra repère une personne recherchée <br>
-> afin de pouvoir réagir au potentiel danger. 10h
 
 ### 36. Notification grade
 > En tant qu'utilisateur, <br>
@@ -706,6 +639,93 @@ je souhaite avoir la possibilité de recevoir une notification en fonction du gr
 > afin de savoir que cette personne n'est pas supposée être là.
 
 &ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36]].
+
+
+### 39. Suppression manuelle des vidéos et photos
+> En tant qu’utilisateur, <br>
+je souhaite pouvoir supprimer les vidéos et photos enregistrées <br>
+> afin d'économiser de l'espace de stockage. 3h
+
+
+### 43. Automatisation de la porte
+> En tant qu’utilisateur, <br>
+je souhaite que la porte s’ouvre et se ferme automatiquement <br>
+> afin d'empêcher d'autres personnes de rentrer/sortir de l'établissement. 10h
+
+
+# Liste des User Stories annulées
+
+### 11. Connaissance état caméra
+> En tant qu’utilisateur, <br>
+je souhaite connaître rapidement l’état de ma caméra à distance <br>
+> afin de savoir si elle est fonctionnelle. 3h
+
+### 14. Notification lorsque la caméra s'éteint
+> En tant qu’utilisateur, <br>
+je souhaite être informé lorsque ma caméra s’éteint <br>
+> afin de pouvoir la réactiver. 3h
+
+<details><summary>Détails de la user story</summary><hr>
+
+Analyste : *Julie*
+Principal : *Julie, Alexandre*
+Vérificateur : *Corentin*
+
+Durée estimée
+----------------
+3 heures
+
+Description :
+----------------
+Lorsque la caméra s'éteint (déconnection) abruptement, l'utilisateur reçoit une notification le prévenant afin qu'il puisse la réactiver le plus rapidement possible.
+
+Critères d'acceptation 
+----------------
+- En tant qu'utilisateur, je m’attends à ce que je le système remarque que la caméra est déconnectée.
+- En tant qu'utilisateur, je m’attends à ce que je reçoit une notification lorsque la caméra se déconnecte.
+- En tant qu'utilisateur, je m’attends à ce que lorsqu'il y a un indicateur rouge à côte de ma caméra, celle-ci soit déconnectée.
+
+<hr></details>
+
+### 15. Aspect physique de la caméra sécurisé
+> En tant qu’utilisateur, <br>
+> je souhaite que l’accès physique à la caméra soit sécurisé <br>
+> afin d’empêcher tout le monde d’y avoir accès. 3h
+
+### 18. Enregistremement caméra lors de mouvement
+> En tant qu’utilisateur, <br>
+je voudrais que la caméra enregistre automatiquement les moments où une personne s’approche du bâtiment <br>
+> afin que je puisse identifier chaque personne qui passe. 30h
+
+### 25. Assignation grade aux membres
+> En tant qu'utilisateur, <br>
+je souhaite pouvoir assigner un rôle à un utilisateur <br>
+> afin de donner des droits à certains utilisateurs pour certaines portes. 10h
+
+### 28. Notification reconnaissance faciale refusée
+> En tant qu’utilisateur, <br>
+je souhaite recevoir une notification si une reconnaissance faciale ne donne pas de résultat <br>
+> afin d'être alerté si quelqu'un tente de rentrer chez moi.
+
+### 29. Enregistrement manuel de vidéo
+> En tant qu’utilisateur, <br>
+je souhaite pouvoir enregistrer une vidéo de ce que ma caméra filme en l’état actuel <br>
+> afin de garder une trace de ce qu'il se passe. 10h
+
+### 31. Ajout caméra
+> En tant qu'utilisateur, <br>
+je souhaite pouvoir ajouter une caméra à la zone <br>
+> afin d'avoir une zone plus sécurisée. 8h
+
+### 33. Dossier vidéos enregistrées automatiquement
+> En tant qu’utilisateur, <br>
+je souhaite pouvoir retrouver l’ensemble des vidéos qui contiennent un mouvement détecté dans un endroit spécifique <br>
+> afin de garder une trace sur mon compte. 6h
+
+### 35. Notification personne recherchée
+> En tant qu’utilisateur, <br>
+je souhaite être informé si une caméra repère une personne recherchée <br>
+> afin de pouvoir réagir au potentiel danger. 10h
 
 ### 37. Choix qualité vidéo et photo
 > En tant qu’utilisateur, <br>
@@ -716,11 +736,6 @@ je souhaite pouvoir décider de la qualité des vidéos et des photos <br>
 > En tant qu’utilisateur, <br>
 je souhaite que les vidéos contenant un mouvement détecté soient supprimées automatiquement au bout de 7 jours <br>
 > afin d'économiser de l'espace de stockage. 5h
-
-### 39. Suppression manuelle des vidéos et photos
-> En tant qu’utilisateur, <br>
-je souhaite pouvoir supprimer les vidéos et photos enregistrées <br>
-> afin d'économiser de l'espace de stockage. 3h
 
 ### 40. Multitude de caméras
 > En tant qu’utilisateur, <br>
@@ -736,11 +751,6 @@ je souhaite pouvoir supprimer une caméra à la zone <br>
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir déclencher une alarme si je vois une personne mal intentionnée <br>
 > afin de la dissuader de forcer la porte. 5h
-
-### 43. Automatisation de la porte
-> En tant qu’utilisateur, <br>
-je souhaite que la porte s’ouvre et se ferme automatiquement <br>
-> afin d'empêcher d'autres personnes de rentrer/sortir de l'établissement. 10h
 
 ### 44. Sécurité physique des membres
 > En tant qu'utilisateur, <br>
