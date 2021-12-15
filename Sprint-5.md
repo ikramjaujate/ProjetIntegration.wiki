@@ -3,16 +3,16 @@ Scrum Master du Sprint : *Clémentine Sacré*
 ## Sprint Planning Meeting - _Corentin Dallenogare_ : 
 
 ### US choisies & heures totales
-34. En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non.<br>
-```Durée : 12h```
-24. En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs afin qu'ils puissent avoir accès ou non à l'établissement <br>
-```Durée : 5h```
-36. En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas supposée être là. <br>
-```Durée : 10h```
-39. En tant qu’utilisateur, je souhaite pouvoir supprimer les photos enregistrées afin d'économiser de l'espace de stockage <br>
-```Durée : 3h```
-45. En tant qu'utilisateur, je souhaite avoir la possibilité de trier les grades afin de retrouver facilement le grade que je souhaite <br>
-```Durée : 3h```
+34: En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non.<br>
+```Durée : 12h```<br>
+24: En tant qu'utilisateur, je souhaite pouvoir créer des utilisateurs afin qu'ils puissent avoir accès ou non à l'établissement <br>
+```Durée : 5h```<br>
+36: En tant qu'utilisateur, je souhaite avoir la possibilité de recevoir une notification en fonction du grade se trouvant devant une certaine caméra afin de savoir que cette personne n'est pas supposée être là. <br>
+```Durée : 10h```<br>
+39: En tant qu’utilisateur, je souhaite pouvoir supprimer les photos enregistrées afin d'économiser de l'espace de stockage <br>
+```Durée : 3h```<br>
+45: En tant qu'utilisateur, je souhaite avoir la possibilité de trier les grades afin de retrouver facilement le grade que je souhaite <br>
+```Durée : 3h```<br>
 
 
 <br>
