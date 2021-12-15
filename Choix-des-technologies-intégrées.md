@@ -54,7 +54,9 @@ Bootstrap étant assez limité au niveau de l'originalité, nous penserons peut 
 
 Après de nombreuses hésitation entre Caddy et NGinx, nous avons finalement décidé d'utiliser  Caddy qui permet la mise en place du protocole HTTPS de manière très aisée, de plus, le renouvellement des certificats SSL/TLS est automatique. <br></br>
 En termes de performances, Caddy reste derrière Nginx à la fois en termes de requêtes traitées par seconde et de stabilité sous charge.
- 
+  
+Caddy simplifie votre infrastructure. Il prend également en charge le service de fichiers statiques, le proxy inverse, ... De plus, Caddy fonctionne très bien dans les conteneurs car il n'y a pas de dépendances.  <br></br> Caddy est à la fois un serveur de fichiers statique flexible et efficace et un proxy inverse puissant et évolutif, on peut également l'utilise comme proxy inverse dynamique pour un nombre illimité de backends, ...
+
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs-web]].</h6>
 
 
