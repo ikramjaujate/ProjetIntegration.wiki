@@ -115,14 +115,6 @@ Si nous souhaitons modifier l'un de ces éléments, nous devons cliquer sur le *
 > #### ⚠️ **Si lors d'une modification, un message d'erreur s'affiche en haut à droite de l'écran, cela veut dire que le changement n'a pas été réalisé !**
 
 
-### Suppression d'un utilisateur
-
-Si vous souhaitez supprimer définitivement un utilisateur, cliquez sur l'icône 🗑 située sur la carte de l'utilisateur.
-
-Une fois que nous avons cliqué sur cette icône, une fenêtre pop-up s'ouvrira pour nous demander si nous voulons supprimer l'utilisateur de manière définitive ou non. 
-
-Si vous cliquez sur `j'accepte`, l'utilisateur sera complètement **supprimé**.  
-
 ## 📤 API
 
 ### Obtention des données d'un utilisateur
