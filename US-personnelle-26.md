@@ -177,4 +177,4 @@ La requête recherchera l'id de l'utilisateur dans la base de données. <br/>
 ❌ Si la requête est erronée, l'utilisateur ne sera pas supprimé dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
 
 
-⚠️ Les routes API sont susceptible d'être modifiées au cours de l'implémentation du projet. Vous trouverez la documentation complète [ici](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API) 
+⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet. Vous trouverez la documentation complète** [ici](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API) 
