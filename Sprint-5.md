@@ -97,7 +97,7 @@ Le second Daily Scrum Meeting, du 8/12/2021, a également permis de voir l'avanc
 
 ```Aurélien```
 * <u>Réalisé depuis la dernière réunion</u>: refait css de la page membres elle est responsive elle est finie, fin rse, résumé du sprint review 4
-* <u>Problème(s) rencontré(s)</u>: bouton radio, il ne sait pas le déselectionner
+* <u>Problème(s) rencontré(s)</u>: bouton radio, il ne sait pas le dé-selectionner
 
 ```Cécile```
 * <u>Réalisé depuis la dernière réunion</u>: fin rse, merger GDPR et WAF, résolution des bugs de son côté
@@ -135,17 +135,17 @@ Le second Daily Scrum Meeting, du 8/12/2021, a également permis de voir l'avanc
 
 
 ## Sprint Retrospective - _Cécile Bonnet_ :
-Introduction
+### Introduction
 Lors de ce sprint final, nous nous sommes plus concentré sur des tâches techniques que sur la programmation. De ce fait, il n'y a pas beaucoup de contenu à montrer. Nous avons eu une réunion avec le client et nous avons commencé à appliquer ses remarques.
 
-Point positifs et négatifs
-🟢 Comme lors des sprints précédents, l'entente, la communication et l'entraide à été très bonne au sein du groupe. 
-🟢 Nous avons continué le pair programming qui nous soulage de la tâche de review des US et qui nous permet d'avancer plus vite que si nous étions seul.
-🔴 Nous devrions essayer de moins laisser trainer les tâches afin de ne pas avoir des branches trop vieilles qui provoques des erreurs lors du merge. 
+### Point positifs et négatifs
+🟢 Comme lors des sprints précédents, l'entente, la communication et l'entraide à été très bonne au sein du groupe.  
+🟢 Nous avons continué le pair programming qui nous soulage de la tâche de review des US et qui nous permet d'avancer plus vite que si nous étions seul.  
+🔴 Nous devrions essayer de moins laisser trainer les tâches afin de ne pas avoir des branches trop vieilles qui provoques des erreurs lors du merge.   
 
-Points à améliorer
+### Points à améliorer
 ❗ Nous nous rendons compte en approchant de la fin de notre projet que nous aurions dû passer plus de temps à définir des critère en début de projet tel que les couleurs, les polices.. 
 De la même manière, définir des components tels que les boutons auraient permis de gagner du temps en réutilisant à chaque fois le même ainsi que d'avoir une harmonie d'une page à l'autre. 
 
-Conclusion
+### Conclusion
 En conclusion, nous terminons le dernier sprint en étant satisfait du travail accomplis et en ayant réalisé la casi totalité des tâches que nous souhaitions effectuer. 
