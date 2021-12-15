@@ -1,4 +1,7 @@
-# Liste US triées par ordre de priorité
+# Liste des User Stories triées par ordre de priorité
+
+<details>
+<summary>Voir plus</summary>
 
 ### 1. Connexion caméra au Raspberry
 > En tant qu’utilisateur, <br>
@@ -227,7 +230,6 @@ Lors du visionnage, l'admin est libre de prendre des photos screenshot ainsi que
 **En tant qu'utilisateur, je souhaite pouvoir trier mes caméras selon leurs status, afin
 d'obtenir une vue clair.** 
 
-
 En tant qu'utilisateur, je souhaite posséder une page qui reprend l'ensemble de mes caméras, 
 afin de faciliter le monitoring. **=> Us numéro 16** 
 
@@ -449,8 +451,6 @@ je souhaite voir combien de caméra j'ai <br>
 je souhaite pouvoir choisir la caméra à voir en live <br>
 > afin de voir ce qu'il se passe devant l'entrée. 2h
 
-
-
 ### 19. Activation caméra lors de mouvement
 > En tant qu’utilisateur, <br>
 je souhaite que ma caméra s’allume lorsqu’il y a un mouvement devant elle <br> 
@@ -573,8 +573,6 @@ je souhaite pouvoir modifier et/ou supprimer les données d’un membre<br>
 je souhaite pouvoir utiliser l’application sur différentes plateformes <br>
 > afin de pouvoir utiliser l'application partout où je suis. 25h
 
-
-
 ### 30. Modification données personnelles
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir gérer mes données personnelles <br>
@@ -626,12 +624,10 @@ je souhaite pouvoir télécharger des vidéos et des photos dans ma galerie pers
 
 &ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32]].
 
-
 ### 34. Dossier vidéos enregistrées manuellement
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir retrouver l’ensemble de mes vidéos et photos enregistrées dans un endroit approprié <br>
 > afin de choisir si je garde celles-ci ou non. 6h
-
 
 ### 36. Notification grade
 > En tant qu'utilisateur, <br>
@@ -640,20 +636,22 @@ je souhaite avoir la possibilité de recevoir une notification en fonction du gr
 
 &ensp; ```US PERSONNELLE``` détaillée entièrement sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36]].
 
-
 ### 39. Suppression manuelle des vidéos et photos
 > En tant qu’utilisateur, <br>
 je souhaite pouvoir supprimer les vidéos et photos enregistrées <br>
 > afin d'économiser de l'espace de stockage. 3h
-
 
 ### 43. Automatisation de la porte
 > En tant qu’utilisateur, <br>
 je souhaite que la porte s’ouvre et se ferme automatiquement <br>
 > afin d'empêcher d'autres personnes de rentrer/sortir de l'établissement. 10h
 
+</details>
 
 # Liste des User Stories annulées
+
+<details>
+<summary>Voir plus</summary>
 
 ### 11. Connaissance état caméra
 > En tant qu’utilisateur, <br>
@@ -756,3 +754,5 @@ je souhaite pouvoir déclencher une alarme si je vois une personne mal intention
 > En tant qu'utilisateur, <br>
 je souhaite que la porte ne se referme pas sur moi lorsque je la traverse, <br>
 > afin de ne pas me blesser. 5h
+
+</details>
