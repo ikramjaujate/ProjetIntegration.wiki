@@ -4,7 +4,7 @@
 ## 🧔🏽 Responsable
 
 Le responsable de cette tache est **Corentin Dallenogare**. <br/>
-La personne en charge de la valider est **François Charlier**.<br/>
+La personne en charge de la valider est **Alexandre Derwa**.<br/>
 
 ## ⏰ Durées
 Durée estimée par le responsable : **6 heures** <br>
@@ -14,7 +14,7 @@ Durée estimée par le responsable et le vérificateur : **12 heures**<br/>
 > Etant donné que je suis un administrateur, je souhaite visionner mes photos lorsque celles-ci ont été entregistrée.
 Je souhaite également avoir un bouton enregistrer et supprimer afin de garder uniquement les photos utiles. <br>
 Je veux pouvoir agrandir les photos afin d'observer les détails de celles-ci.
-Il sera également possible d'afficher les photo en fonction de leurs date de création.
+Il sera également possible d'afficher les photos en fonction de leurs date de création.
 
 ## 👥 Définition des utilisateurs
 
@@ -31,20 +31,20 @@ Il sera également possible d'afficher les photo en fonction de leurs date de cr
 
 En tant qu'administrateur   **je clique sur l'onglet gallerie**<br/>
 Je veux          **recevoir une liste de photos**<br/>
-Afin de          ** visionner celles-ci**<br/>
+Afin de          **visionner celles-ci**<br/>
 
 
 ### Scénario 1 : Une ou plusieurs photos existent
 
 Etant donné qu' **au moins une photo existe**<br/>
-Lorsque **je me rend sur la page gallerie**<br/>
+Lorsque **je me rend sur la page galerie**<br/>
 Alors **les différentes photos sont affichées**
 
 
 ### Scénario 2 : Aucunes photos existe
 
-Etant donné qu' **aucunes photos exister**<br/>
-Lorsque **je me rend sur la page gallerie**<br/>
+Etant donné qu' **aucunes photos existe**<br/>
+Lorsque **je me rend sur la page galerie**<br/>
 Alors **rien ne s'affiche**
 
 ### Scénario 3 : L'administrateur clique sur la photo
@@ -62,7 +62,7 @@ Alors **La liste de photo est triée **
 ## 🔓 Critères de validation 
 
 - [ ]  En tant qu'administrateur, je m’attends a obtenir une liste de photos
-- [ ]  En tant qu'administrateur, je m’attends a pouvoir aggrandir les photos
+- [ ]  En tant qu'administrateur, je m’attends a pouvoir agrandir les photos
 - [ ]  En tant qu'administrateur, je m’attends a avoir un bouton supprimer
 - [ ]  En tant qu'administrateur, je m’attends a avoir un bouton télécharger
 - [ ]  En tant qu'administrateur, je m’attends a obtenir la date et le nom des photos
