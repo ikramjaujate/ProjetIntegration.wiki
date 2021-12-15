@@ -50,16 +50,11 @@ Bootstrap étant assez limité au niveau de l'originalité, nous penserons peut 
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-frameworks-CSS]].</h6>
 
 
-## Serveur web : [[Nginx|]]
+## Serveur web : [[Caddy|]]
 
-Au niveau de la technologie du serveur web, nous désirons utiliser Nginx. <br>
-Nginx est un serveur web opensource robuste et performant qui fait également office d'équilibreur de charge, de proxy inverse, de serveur proxy IMAP/POP3 et de passerelle API. Nginx est devenu l'un des serveurs Web les plus stables et les plus fiables. Nginx tire sa notoriété de sa faible utilisation des ressources, de son évolutivité et de son haut niveau de concurrence. C'est le serveur Web le plus idéal pour l'hébergement de sites Web à fort trafic. 
-
-Dans un premier temps, étant donné que notre projet risque de générer beaucoup de trafic sur l'application, Nginx semble tout à fait correspondre à ce que nous cherchons. <br>
-De plus, il assure évidement SSL/TLS ainsi que l'authentification HTTPS, ce qui va nous être indispensable afin de protéger toutes les données qui voyageront. <br>
-Nginx permet une faible utilisation des ressources, étant donné qu'il peut gérer jusqu'à 500 000 demandes par seconde avec une faible utilisation du processeur. Cela est tout à fait bénéfique pour nous étant donné que le flux vidéo retransmis en live que nous prévoyons de mettre en place risque de demander des ressources. <br>
-Et pour finir, Nginx est open-source, avantage non-négligeable au vu de nos moyens actuels.
-
+Après de nombreuses hésitation entre Caddy et NGinx, nous avons finalement décidé d'utiliser  Caddy qui permet la mise en place du protocole HTTPS de manière très aisée, de plus, le renouvellement des certificats SSL/TLS est automatique. <br></br>
+En termes de performances, Caddy reste derrière Nginx à la fois en termes de requêtes traitées par seconde et de stabilité sous charge.
+ 
 <h6>Il est possible de retrouver les sources ainsi que plus d'informations sur cette [[page-ci|https://github.com/ikramjaujate/ProjetIntegration/wiki/Technologies-serveurs-web]].</h6>
 
 
