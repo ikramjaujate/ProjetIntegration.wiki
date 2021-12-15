@@ -58,7 +58,12 @@ En tant qu’administrateur,
 je souhaite pouvoir modifier et/ou supprimer les données d’un utilisateur afin d’éviter qu'une personne ait accès à une zone interdite. 
 
 ## 🎥 Différents scénarios
-> <u>Scénario 1</u> : L’utilisateur n'a plus le bon grade<br/>
+> <u>Scénario 1</u> : L’utilisateur clique sur un membre<br/>
+Étant donné un **membre existe**<br/>
+Lorsque l’administrateur **appuie sur le membre**<br/>
+Alors **un pop-up s'ouvre ayant tout le détail sur le membre**<br/>
+
+> <u>Scénario 2</u> : L’utilisateur n'a plus le bon grade<br/>
 Étant donné un **utilisateur qui n’a plus le bon grade**<br/>
 Lorsque l’administrateur **appuie sur modifier le grade**<br/>
 Et que, après modification, **il appuie sur le bouton valider**<br/>
@@ -66,20 +71,26 @@ Alors **un message de validation s’afficher en haut à droite de la page**<br/
 Et l’utilisateur **n’a plus les permissions qu’avant**<br/>
 Et **les données sont enregistrées dans la DB**
 
-> <u>Scénario 2</u> : L’utilisateur change de nom/prénom<br/>
+> <u>Scénario 3</u> : L’utilisateur change de nom/prénom<br/>
 Étant donnée un **utilisateur qui a changé de nom**<br/>
 Lorsque l’administrateur **appuie sur modifier le nom**<br/>
 Et que, après modification, **il appuie sur le bouton valider**<br/>
 Alors **un message de validation s’afficher en haut à droite de la page**<br/>
 Et **les nouvelles données sont enregistrées dans la DB**<br/>
 
-> <u>Scénario 3</u> : Toutes les données sont valides<br/>
+> <u>Scénario 4</u> : L’utilisateur n'a pas de photo<br/>
+Étant donné un **membre n'ayant pas de photo**<br/>
+Lorsque l’administrateur **appuie le membre**<br/>
+Et que, celui-ci, **n'a pas de photo**<br/>
+Alors **une photo d'une personne vide sera affichée**<br/>
+
+> <u>Scénario 5</u> : Toutes les données sont valides<br/>
 Etant donné que **les données sont valides**<br/>
 Lorsque **l’administrateur appuie sur valider**<br/>
 Alors **un message de validation s'affiche en haut à droite de la page**<br/>
 Et **les données ne sont pas enregistrées dans la DB**<br/>
 
-> <u>Scénario 4</u> :Les données sont invalides ou vides<br/>
+> <u>Scénario 6</u> :Les données sont invalides ou vides<br/>
 Etant donné que **Les données sont invalide ou vides**<br/>
 Lorsque **le administrateur appuie sur envoyer**<br/>
 Alors **un message d'erreur s'affiche en haut à gauche de la page**<br/>
