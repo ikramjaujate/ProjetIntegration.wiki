@@ -13,7 +13,7 @@ Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
 
 ## 📃 Déscription
 
-> L’administrateur peut modifier le grade de cette personne afin d'éviter que cette dernière puisse passer par des endroits non autorisés.  Il peut également mettre à jour les photos d’identité ainsi que le nom si nécessaire.
+> L’administrateur peut modifier les données relatives à un membre tel que son garde, son identité et la suppression de ces photos.
 
 
 ## 👥 Définition des utilisateurs
@@ -41,16 +41,16 @@ Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
  
 ## 🔓 Critères de validation 
 
-- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur une carte d'un utilisateur, un pop-up s'affiche avec toutes les infos sur ce dernier afin de maintenir les données à jour.
-- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté du grade de l'utilisateur choisi, je puisse choisir un autre grade afin de mettre à jour son nouveau status.
+- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur une carte d'un utilisateur, un pop-up s'affiche avec toutes les infos sur ce dernier.
+- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté du grade de l'utilisateur choisi, je puisse choisir un autre grade afin de mettre les données à jour.
 - [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur l'icône ✏️ à côté le nom de l'utilisateur choisi, je puisse attribuer un nouveau nom à ce dernier afin de maintenir les données à jour.
-- [X] En tant qu'administrateur, je m’attends à ce que lorsque je click sur le bouton ayant les nombre de photo dans la carte de l'utilisateur, je puisse voir toutes les photos lui appartenant.
-- [X] En tant qu'administrateur, je m’attends à pouvoir éliminer des photos de l'utilisateur.
+- [X] En tant qu'administrateur, je m’attends à ce que lorsque je clique sur le bouton ayant les nombres de photo dans la carte de l'utilisateur, je puisse voir toutes les photos lui appartenant.
+- [X] En tant qu'administrateur, je m’attends à pouvoir supprimer des photos de l'utilisateur.
 
 
 #### ℹ️ Informations supplémentaires
 
-- [ ] Le visuel est identique à la maquette
+- [X] Le visuel est proche de la maquette
 - [X] La page est basée sur la même template que les autres
 
 ## 📷 Exemple générique
@@ -88,7 +88,7 @@ Alors **une photo d'une personne vide sera affichée**<br/>
 Etant donné que **les données sont valides**<br/>
 Lorsque **l’administrateur appuie sur valider**<br/>
 Alors **un message de validation s'affiche en haut à droite de la page**<br/>
-Et **les données ne sont pas enregistrées dans la DB**<br/>
+Et **les données sont enregistrées dans la DB**<br/>
 
 > <u>Scénario 6</u> :Les données sont invalides ou vides<br/>
 Etant donné que **Les données sont invalide ou vides**<br/>
@@ -134,7 +134,7 @@ Quand l'administrateur clique sur la carte de l'utilisateur à modifier, une req
 
 ```
 method  : GET
-url     : /api/user/:id
+url     : /api/membre/:id
 ```
 
 Récupération de toutes les informations personnelles de l'utilisateur ayant l'id `X` tel que: `photo`, `nom`, `prénom` et `grade`. 
@@ -151,7 +151,7 @@ Dans le cas ou l'utilisateur souhaite modifié, par exemple, le nom de l'utilisa
 
 ```
 method  : PUT
-url     : /api/user/:id/name
+url     : /api/membre/:id/name
 ```
 > ⚠️ Le paramètres pouvant être modifier sont : `Nom`, `Photo`, `Grade`.
 
@@ -167,7 +167,7 @@ Si l'administrateur soit éliminer définitivement un utilisateur, il doit cliqu
 
 ```
 method  : DELETE
-url     : /api/user/:id
+url     : /api/membre/:id
 ```
 
 La requête recherchera l'id de l'utilisateur dans la base de données. <br/>
@@ -177,3 +177,4 @@ La requête recherchera l'id de l'utilisateur dans la base de données. <br/>
 ❌ Si la requête est erronée, l'utilisateur ne sera pas supprimé dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
 
 
+⚠️ Les routes API sont susceptible d'être modifiées au cours de l'implémentation du projet. Vous trouverez la documentation complète [ici](https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-de-l'API) 
