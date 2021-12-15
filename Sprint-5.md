@@ -22,8 +22,8 @@ Scrum Master du Sprint : *Clémentine Sacré*
 
 ### Aspects intéressants du déroulement
 
-Le but de ce sprint est de terminer les dernières us stories. Nous avons également décider le supprimer les us stories n'ayant pas d'intérets.<br>
-Nous avons également rajouté différentes pages dans notre wiki, tel que la page RSE et sécurité WAF. <br>
+Le but de ce sprint est de terminer les dernières us stories. Nous avons également décidé le supprimer les us stories n'ayant pas d'intéret.<br>
+Différentes pages ont été rajoutées dans notre wiki, tel que la page RSE et sécurité WAF. <br>
 Le schéma réseau a également été corrigé afin de répondre aux exigences demandées.<br>
 En cette fin de sprint, nous espérons avoir fini la majoritée des fonctionnalitées de base de notre application (MVP).
 
