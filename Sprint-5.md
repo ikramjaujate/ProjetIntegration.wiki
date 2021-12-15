@@ -135,11 +135,17 @@ Le second Daily Scrum Meeting, du 8/12/2021, a également permis de voir l'avanc
 
 
 ## Sprint Retrospective - _Cécile Bonnet_ :
-### Comment le sprint s'est-il déroulé ?
-### Qu'est-ce qui s'est bien passé
-### Qu'est-ce qui devrait être changé ? Comment faire pour le changer ?
-### Que pensez-vous…
-#### des résultats obtenus ?
-#### de l'efficacité de l'équipe ? Des relations dans l'équipe ?
-#### de vos méthodes de travail ? Des outils que vous utilisez ?
-#### de ce que vous pourriez faire pour améliorer votre productivité ?
+Introduction
+Lors de ce sprint final, nous nous sommes plus concentré sur des tâches techniques que sur la programmation. De ce fait, il n'y a pas beaucoup de contenu à montrer. Nous avons eu une réunion avec le client et nous avons commencé à appliquer ses remarques.
+
+Point positifs et négatifs
+🟢 Comme lors des sprints précédents, l'entente, la communication et l'entraide à été très bonne au sein du groupe. 
+🟢 Nous avons continué le pair programming qui nous soulage de la tâche de review des US et qui nous permet d'avancer plus vite que si nous étions seul.
+🔴 Nous devrions essayer de moins laisser trainer les tâches afin de ne pas avoir des branches trop vieilles qui provoques des erreurs lors du merge. 
+
+Points à améliorer
+❗ Nous nous rendons compte en approchant de la fin de notre projet que nous aurions dû passer plus de temps à définir des critère en début de projet tel que les couleurs, les polices.. 
+De la même manière, définir des components tels que les boutons auraient permis de gagner du temps en réutilisant à chaque fois le même ainsi que d'avoir une harmonie d'une page à l'autre. 
+
+Conclusion
+En conclusion, nous terminons le dernier sprint en étant satisfait du travail accomplis et en ayant réalisé la casi totalité des tâches que nous souhaitions effectuer. 
