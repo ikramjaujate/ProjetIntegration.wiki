@@ -29,10 +29,10 @@ L'estimation de temps est de **10 heures**
 
 Critères de validation
 ---
-- [ ] La caméra reconnait le visage
+- [X] La caméra reconnait le visage
 - [ ] L'accès est vérifié selon le grade de la personne
-- [ ] Une notification est envoyée à l'administrateur sur l'application web indiquant que le membre avec tel grade a tenté de rentrer 
-- [ ] Un sms est envoyé à l'administrateur indiquant que le membre avec tel grade a tenté de rentrer
+- [X] Création d'un bouton pour simuler l'envoie du mail
+- [X] Un mail est envoyé à l'administrateur indiquant qu'une personne se trouve devant la caméra 
 
 Maquette
 ---
