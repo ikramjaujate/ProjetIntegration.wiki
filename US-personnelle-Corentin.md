@@ -29,7 +29,7 @@ Il sera également possible d'afficher les photos en fonction de leurs date de c
 
 ## 📷 Exemple générique
 
-En tant qu'administrateur   **je clique sur l'onglet gallerie**<br/>
+En tant qu'administrateur   **je clique sur l'onglet galerie**<br/>
 Je veux          **recevoir une liste de photos**<br/>
 Afin de          **visionner celles-ci**<br/>
 
