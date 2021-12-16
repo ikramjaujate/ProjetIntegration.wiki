@@ -1,5 +1,5 @@
 
-### En tant qu'administrateur, je souhaite pouvoir modifier et/ou supprimer les données d’un membre afin de garder ses données à jour. 
+### En tant qu'administrateur, je souhaite pouvoir modifier les données d’un membre afin de garder ses données à jour. 
 
 
 ## 🙋🏽‍♀️ Responsable
