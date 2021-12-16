@@ -27,7 +27,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-23"> US personnelle 23 - *Clémentine* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-24"> US personnelle 24 - *Aurélien* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-26"> US personnelle 26 - *Ikram* </a>
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personelle-Corentin"> US personnelle 28 - *Corentin* </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-Corentin"> US personnelle 28 - *Corentin* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Us-Personelle--32"> US personnelle 32 - *Cécile* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/US-personnelle-36"> US personnelle 36 - *Julie* </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/T%C3%A2ches-techniques"> Tâches techniques </a>
