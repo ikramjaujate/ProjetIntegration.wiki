@@ -49,8 +49,8 @@ Et que la caméra s'éteint après passage
 
 ## Responsable 
 
-Le responsable de cette tache est Alexandre . 
-Personne en charge de la validation : Corentin
+Le responsable de cette tache est Alexandre . <br>
+Personne en charge de la validation : Corentin <br>
 Durée : 10H
 
 ## Taches techniques 
