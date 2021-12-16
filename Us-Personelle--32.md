@@ -3,7 +3,9 @@ Responsable : Cécile (US personnelle)
 Vérificateur : Merwan   
 Utilisateur : Admin     
 Temps estimé : 1h 
-Temps réel : 1h30    
+Temps réel : 1h30  
+
+# En tant qu'utilisateur, je souhaite pouvoir télécharger des photos dans ma galerie personnelle afin de garder une trace en local.   
 
 
 ✏ Description 
