@@ -18,10 +18,6 @@ Durée estimée par le responsable et le vérificateur : **10 heures**<br/>
 
 ## 👥 Définition des utilisateurs
 
-- **Personne** : toute personne n'étant pas enregistré dans le système et qui, par conséquent, n'a `aucun accès`.
-
-- **Membre** : par défault, un membre normal est bien enregistré dans le système et qui possède un `certain grade` et qui, grâce à ce dernier, il a des `accès spécifiques`.
-
 - **Administrateur** : un utilisateur ayant `tous les droits` sur tous les utilisateur du batiment. Il peut ajouter des nouveaux utilisateur, changer le grade des utilisateurs et supprimer.
 
 
