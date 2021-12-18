@@ -11,14 +11,34 @@ D'autre part, nous utilisons flask, qui permet de s'occuper de la partie python 
 	    | _ Backend/
 
 	        | _ server.js
-            | _ package.json
-            | _ package-lock.json
+                | _ package.json
+                | _ package-lock.json
+                | _ wafbase.js
+                | _ waffilter.js
+                | _ wafrules.js
+                | _ wafutils.js
 
-	    | _ Reconaissance/
-                | _ app.py
-                | _ images/
-                     | _ personne1.jpg
-                     | _ personne2.jpg
+	        | _ Reconaissance/
+                    | _ app.py
+                    | _ images/
+                         | _ personne1.jpg
+                         | _ personne2.jpg
+
+	        | _ routes/
+                    | _ back-cameras.js
+                    | _ back-grades.js
+                    | _ back-members.js
+                    | _ back-photos.js
+                    | _ back-privatedata.js
+
+	        | _ test/
+                    | _ grade.test.js
+                    | _ members.test.js
+                    | _ unittMembers.test.js
+
+	    | _ docker/
+                | _ docker-compose.yml
+
 	    | _ frontend/
                 | _ public/
                      | _ index.html
@@ -27,8 +47,17 @@ D'autre part, nous utilisons flask, qui permet de s'occuper de la partie python 
                      | _ component/
                           | _ camera.js
                           | _ navbar.js
+                          .
+                          .
+                          .
                      | _ css/
                           | _ App.css
+                          .
+                          .
+                          .
                      | _ App.js
                      | _ grades.js
                      | _ index.js
+                     .
+                     .
+                     .
