@@ -2,7 +2,7 @@
 
 Pour la réalisation des tests, nous avons décidé de se répartir et d'effectuer chacun un type spécifique de test : 
  
-- **Tests unitaires** : Clémentine, Cécile et Alexandre
+- **Tests unitaires** : Clémentine, Cécile, Alexandre et Ikram
 - **Tests d'intégration** : Clémentine, Ikram, Corentin et Aurélien
 - **Tests end-to-end** : Corentin, Julie, Ikram
 
