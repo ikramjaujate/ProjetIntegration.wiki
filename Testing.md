@@ -1,3 +1,11 @@
+## Répartition des tests
+
+Pour la réalisation des tests, nous avons décidé de se répartir et d'effectuer chacun un type spécifique de test : 
+ 
+- **Tests unitaires** : Clémentine, Cécile et Alexandre
+- **Tests d'intégration** : Clémentine, Ikram, Corentin et Aurélien
+- **Tests end-to-end** : Corentin, Julie, Ikram
+
 ## Tests unitaires
  
 Tout d'abord le test unitaire est le premier test à effectuer sur son produit car il va tester séparément chaque "portion"(ou unité). Ainsi il sera possible de détecter les petites erreurs locales et il est important que chaque unité soit testée en profondeur. Pour réaliser les différents tests sur ces unités , on y définit des valeurs d'entrée et de sortie du test et si les valeurs prévues ne sont pas les mêmes que celles qu'on reçoit l'erreur est détectée ainsi nous pouvons la corrigé. Et donc via le test unitaire, on s'assure que l'unité testée répond aux spécifications fonctionnelles et qu'elle fonctionne correctement en toute circonstance.
@@ -85,6 +93,9 @@ On constate que nos 20 tests sont passés et on voit également l'exemple de l'u
 L'objectif avec ces tests est de vérifier le fonctionnement d'une fonctionnalité entière du point de vue de l'utilisateur. C'est le type de test le plus difficile à mettre en place, on le réserve généralement pour vérifier des parcours critiques de l'application comme l'authentification ou l'achat en ligne. <br></br>
 Pour réaliser ces tests-ci, nous avons décidé d'utiliser Cypress, ce framework est très pratique à utiliser et facile à lancer. 
 
-Nous avons donc réaliser une suite de tests qui simule l'accès à l'application web, les différents composants des pages, l'ajout d'utilisateur (et la gestion des erreurs, par exemple si on souhaite ajouter un utilisateur qui existe déjà), la modification d'un grade, ...
+Nous avons donc réaliser une suite de tests qui simule : 
+- L'accès à l'application web (connexion)
+- Les différents composants des pages (titres & composants react)
+- L'ajout d'utilisateur (et la gestion des erreurs : ajouter un utilisateur qui existe déjà, ajouter un utilisateur sans grade sélectionné)
+- La modification d'un grade
 
-*ajouter capture du lancement des tests* 
