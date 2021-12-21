@@ -91,7 +91,7 @@ On constate que nos 20 tests sont passés et on voit également l'exemple de l'u
 ## Test end-to-end
 
 L'objectif avec ces tests est de vérifier le fonctionnement d'une fonctionnalité entière du point de vue de l'utilisateur. C'est le type de test le plus difficile à mettre en place, on le réserve généralement pour vérifier des parcours critiques de l'application comme l'authentification ou l'achat en ligne. <br></br>
-Pour réaliser ces tests-ci, nous avons décidé d'utiliser Cypress, ce framework est très pratique à utiliser et facile à lancer. 
+Pour réaliser ces tests-ci, nous avons décidé d'utiliser Cypress, ce framework est très pratique à utiliser et facile à lancer. Nous avons réalisé au total **9** tests.
 
 Nous avons donc réaliser une suite de tests qui simule : 
 - L'accès à l'application web (connexion)
