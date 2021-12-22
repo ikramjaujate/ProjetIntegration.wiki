@@ -1,14 +1,20 @@
-des graphiques permettant de bien visualiser le nombre d'heures total de travail, le nombres d'heures sur les différents aspects du projet et le nombre d'heures par personne,
-Concernant le nombres d'heures passées sur le projet, voici différents graphique représentatif  : 
-1. Le premier graphique reprend le nombre d'heure totale passée sur le projet, avec le temps passé pour chacun des aspect du projet : 
-*graphique*
+Concernant le nombres d'heures passées sur le projet, voici différents graphiques représentatifs  : 
+1. Le premier graphique reprend le nombre d'heure totale passé sur le projet, avec le temps passé pour chacun des aspect du projet : 
+![clock-total](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyTotal.png)
+Où l'on peut donc voir que les tâches qui ont pris le plus de temps sont le frontend, la documentation/l'analyse et le backend.
 
 2. Voici les graphiques représentant les heures de chacun
-
-1. Alexandre
-2. Aurélien
-3. Cécile
-4. Clémentine
-5. Corentin
-6. Ikram
-7. Julie 
+   1. Alexandre Derwa
+![clock-alexandre](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyAlexandre.png)
+   2. Aurélien Brille
+![clock-aurelien](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyAurelien.png)
+   3. Cécile Bonnet
+![clock-cecile](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyCecile.png)
+   4. Clémentine Sacré
+![clock-clementine](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyClementine.png)
+   5. Corentin Dallenogare
+![clock-corentin](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyCorentin.png)
+   6. Ikram Jaujate
+![clock-ikram](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyIkram.png)
+   7. Julie Fino
+![clock-julie](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyJulie.png)
