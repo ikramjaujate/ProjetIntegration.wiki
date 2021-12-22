@@ -158,3 +158,61 @@ Des matériaux peu chers auraient certainement baissé la durabilité de notre p
 Il est bien évidemment possible de modifier ceux-ci dans le futur pour avoir une meilleure qualité si nous en avons les moyens. 
 
 </details>
+
+
+## Etude de marché et chiffres 
+
+<details>
+<summary>Découvrir</summary>
+Notre cible pour notre projet sera donc majoritairement les maisons de repos afin d’aider celle-ci à surveiller au mieux ses résidents.
+Selon une étude du CPAS, le Belgique comporte environ 1500 établissements d’hébergement pour personnes âgées soit 150 000 lits. 
+Et actuellement, la majorité de ces maisons de repos ne disposent que de très peu de sécurité quant à l’accessibilité des portes au sein de leur établissement. Il arrive assez fréquemment qu’une personne atteinte de démence arrive à se faufiler en dehors et se perde dans la nature.    
+En ce qui concerne les chiffres, selon l'ASBL Ligue Alzheimer, plus de 200 000 personnes seraient atteintes de démence (en 2018) dont 65% par Alzheimer. 
+70% Des personnes atteintes de démence, vivent toujours à domicile. Ce qui nous donne une estimation de 60 000 personnes atteintes de démence qui sont en établissement d’hébergement.   
+Ce serait donc surtout ces personnes à mettre en sécurité maximale, ce qui représente 40% des résidents. 
+
+</details>
+
+## Du produit au service 
+
+<details>
+<summary>Découvrir</summary>
+
+Notre projet représente actuellement un produit que nous mettons à disposition de nos clients en installant des caméras dans leur entreprise. Mais il serait également possible de changer ce produit en un service. Pour se faire nous pourrions choisir de monitorer nous-mêmes (ou une équipe désignée) les caméras que nous installons tout en donnant toutes les informations nécessaires à l’établissement. Nous louerions donc nos services pour une certaine période dans le temps sans que l’entreprise n’ait à gérer quoi que ce soit. 
+
+</details>
+
+## Attribution des grades 
+
+<details>
+<summary>Découvrir</summary>
+En belgique, la loi prévaut deux cas de tutelles. 
+La tutelle extrajudiciaire : qu'une personne qui ne se sent plus capable de s'assumer 
+peut chosir d'elle même en désignant la personne et les conditions de la tutelle. 
+
+La tutuelle judiciaire : qui est séparé en deux catégorie. 
+La tutelle d'assistance qui permet à la personne protégée de garder une certaine 
+autonomie et la tutelle de co-assistance qui elle ne laisse plus de liberté à la 
+personne 
+
+La tutelle peut porter sur les biens ou sur la personne en elle même si elle n'est 
+capable d'assumer ses responsabilitées. 
+
+Les limitations de sorties seront décidés de concert avec la famille et le personnelle 
+soignant sans le cas d'une tutelle de co-assistance sur la personne et dans le cas 
+d'une tutelle d'assistance ou estrajudiciaire, la décision sera prise par la personne 
+avec l'accord du personnelle qualifié.
+
+
+</details>
+
+## Reconnaissance faciale en Europe
+
+<details>
+<summary>Découvrir</summary>
+ Le conseil européen préconsise des règles strict pour protéger la vie privée des 
+utilisateurs. Il serait interdit d'utiliser la reconnaissance ficiale pour déterminer,
+la religion, l'état de santé, la couleur de peau ou même les émotions d'une personne. 
+https://www.coe.int/fr/web/portal/-/facial-recognition-strict-regulation-is-needed-to-prevent-human-rights-violations-
+Devoir obtenir le consentement des personnes qui seront concernés 
+</details>
