@@ -3,8 +3,16 @@ Nous avons implémenté plusieurs éléments dans le cadre de DevOps :
 
 1. Nous avons utilisé les workflow yml de GitHub afin d'automatiser divers éléments  : 
    1. Nous automatisons les tests du backend (lien vers les test)
+déclenchés lors d'un PUSH sur la develop
+* uniquement lancement des test
+
    2. Nous automatisons le déploiement sur le VPS
-   3.
+déclenchés lors d'un PUSH sur la develop
+* build du frontend et déplacement dans le backend
+* push du backend sur le VPS
+* relancement des services adéquats du VPS
+
+  
 
 --> Si les tests du points a ne passent pas, alors le déploiement au point b n'a pas lieu
 
