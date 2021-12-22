@@ -1,4 +1,3 @@
-* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/AFAIREFINAL"> A FAIRE AVANT LA FIN !! </a>
 <h1> Liens </h1>
 
 * <a href="https://trello.com/b/pb6Ctg5a/projet-dint%C3%A9gration"> Gestionnaire de tâches </a>
@@ -12,6 +11,7 @@
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Description-du-projet"> Description du projet </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Maquette"> Maquettes du projet </a>
 * <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Contraintes-techniques-et-solutions-existantes"> Contraintes techniques et solutions existantes </a>
+* <a href="https://github.com/ikramjaujate/ProjetIntegration/wiki/Nombre-d'heures"> Nombre d'heures de travail </a>
 
 <h1> Client </h1>
 
