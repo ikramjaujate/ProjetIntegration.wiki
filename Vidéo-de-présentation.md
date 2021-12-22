@@ -1,1 +1,1 @@
-[Vidéo de présentation] (https://youtu.be/ntLB6-uGrPI "lien vers vidéo présentation")
+<a href="https://youtu.be/ntLB6-uGrPI" title="lien vers vidéo présentation">Vidéo de présentation</a>
