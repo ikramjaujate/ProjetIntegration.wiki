@@ -1,10 +1,11 @@
 # DevOps
-Nous avons implémenté plusieurs éléments dans le cadre de DevOps :
+Nous avons implémenté plusieurs éléments dans le cadre de DevOps / du cours de Monsieur Castiaux :
 
-1. Nous avons utilisé les workflow yml de GitHub afin d'automatiser divers éléments  : 
-   1. Nous automatisons les tests du backend (lien vers les test)
-déclenchés lors d'un PUSH sur la develop
-* uniquement lancement des test
+1. Nous avons utilisé les workflow yml de GitHub afin d'automatiser plusieurs éléments  : 
+   1. Nous automatisons les tests du backend 
+Pour ce faire, le workflow est déclenché lors d'un ```PUSH``` sur la branche develop, notre branche principale. <br>
+Cela lance les test d'intégration.
+<img src="https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/WorkflowBackend.PNG" alt="Girl in a jacket" width="600">
 
    2. Nous automatisons le déploiement sur le VPS
 déclenchés lors d'un PUSH sur la develop
