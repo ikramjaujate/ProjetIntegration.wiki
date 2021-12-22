@@ -1,7 +1,7 @@
 Concernant le nombres d'heures passées sur le projet, voici différents graphiques représentatifs  : 
 1. Le premier graphique reprend le nombre d'heure totale passé sur le projet, avec le temps passé pour chacun des aspect du projet : 
 ![clock-total](https://github.com/ikramjaujate/ProjetIntegration/blob/main/Resources/clockifyTotal.png)
-Où l'on peut donc voir que les tâches qui ont pris le plus de temps sont le frontend, la documentation/l'analyse et le backend.
+<br>Où l'on peut donc voir que les tâches qui ont pris le plus de temps sont le frontend, la documentation/l'analyse et le backend.
 
 2. Voici les graphiques représentant les heures de chacun
    1. Alexandre Derwa
