@@ -144,7 +144,31 @@ Le second Daily Scrum Meeting, du **8/12/2021**, a également permis de voir l'a
 
 ## Sprint Review - _Alexandre Derwa_ :
 ### Comment s'est passé la démo
+
+Dans l'ensemble la démonstration s'est bien passée, il restait que quelques petits détails à peaufiné pour finaliser le projet. 
+Le gros point à présenter était la page galerie qui regroupe les photos prise sur les caméras. 
+Nous avons pris en compte ces remarques pour finir le projet comme il faut.
+Nous avons eu quelques remarques sur quelques détails voici un résumé : 
+
+👉🏼 US 34 : En tant qu’utilisateur, je souhaite pouvoir retrouver l’ensemble de mes photos enregistrées dans un endroit approprié afin de choisir si je garde celles-ci ou non. <br>
+Remarques : 
+- si on veut en garder, il est mieux de la télécharger <br>
+- GDPR : pourquoi on a exporter la photo ? car plus en règle avec le GDPR -> on a besoin de le documenter et inisiter sur la responsabilité de l'utilisateur(demander double confirmation)
+
+👉🏼 Chiffrement du dossier contenant les photos 
+
+👉🏼 LE port 5430 : le port est filtré alors qu'il n'est pas exposé. Si il n'est pas exposé on ne peut pas le voir 
+-> il faut l'exposé pour le voir
+
+👉🏼 le type de vpn : caméra connectée au pc comme ça mais réfléchir au type de vpn
+
+
+
+
 ### Impact sur le projet et avis du client
+
+
+
 
 
 ## Sprint Retrospective - _Cécile Bonnet_ :
