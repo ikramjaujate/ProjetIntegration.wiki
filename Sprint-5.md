@@ -164,13 +164,6 @@ Remarques :
 
 
 
-
-### Impact sur le projet et avis du client
-
-
-
-
-
 ## Sprint Retrospective - _Cécile Bonnet_ :
 ### Introduction
 Lors de ce sprint final, nous nous sommes plus concentré sur des tâches techniques que sur la programmation. De ce fait, il n'y a pas beaucoup de contenu à montrer. Nous avons eu une réunion avec le client et nous avons commencé à appliquer ses remarques.
