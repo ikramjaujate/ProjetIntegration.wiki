@@ -116,6 +116,8 @@
 * https://ipvm.com/reports/gdpr-guide
 * https://www.axis.com/blog/secure-insights/video-surveillance-gdpr-guest/
 * https://docs.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/gdpr-compliance?view=o365-worldwide
+* Alzheimer. (s. d.). Alzheimer. Consulté le 22 décembre 2021, à l’adresse https://alzheimer.be/la-maladie-dalzheimer/en-chiffres/ 
+* De nombreux défis à venir pour les maisons de repos en Belgique. (s. d.). CCIFB. Consulté le 22 décembre 2021, à l’adresse https://ccifrancebelgique.be 
 
 </details>
 
