@@ -1,4 +1,4 @@
-> L'utilisateur recevra une notification chaque fois qu'une personne voudra passer la porte accompagnée du grade la cette personne pour savoir qui essaye de rentrer dans l'établissement
+> L'utilisateur recevra une notification mail chaque fois qu'une personne voudra passer la porte accompagnée du grade la cette personne pour savoir qui essaye de rentrer dans l'établissement
 
 Type d'utilisateur
 ---
@@ -10,9 +10,9 @@ Scénario
 
 > Etant donné un membre de l'établissement avec un certain grade, lorsque ce membre tente de rentrer dans une pièce à laquelle il a accès, alors il est reconnu par la caméra et la porte se déverrouille.
 
-> Etant donné un membre de l'établissement avec un certain grade, lorsque ce membre tente de rentrer dans une pièce où il n'a pas accès, alors une notification sera envoyée à l'administrateur (sms et notification sur l'application web) indiquant le nom et le grade de la personne souhaitant rentrer et l'accès est refusé au membre.
+> Etant donné un membre de l'établissement avec un certain grade, lorsque ce membre tente de rentrer dans une pièce où il n'a pas accès, alors un mail sera envoyée à l'administrateur indiquant le nom et le grade de la personne souhaitant rentrer et l'accès est refusé au membre.
 
-> Etant donné une personne inconnue, lorsque cette personne tente de rentrer dans une pièce où il n'a pas accès, alors une notification sera envoyée à l'administrateur (sms et notification sur l'application web) indiquant qu'une personne souhaite rentrer et l'accès est refusé. (voir US 28)
+> Etant donné une personne inconnue, lorsque cette personne tente de rentrer dans une pièce où il n'a pas accès, alors une notification sera envoyée à l'administrateur indiquant qu'une personne souhaite rentrer et l'accès est refusé. (voir US 28)
 
 Préconditions
 ---
@@ -30,8 +30,8 @@ L'estimation de temps est de **10 heures**
 Critères de validation
 ---
 - [X] La caméra reconnait le visage
-- [ ] L'accès est vérifié selon le grade de la personne
-- [X] Création d'un bouton pour simuler l'envoie du mail
+- [X] Le grade de la personne est récupéré
+- [X] L'accès est vérifié selon le grade de la personne
 - [X] Un mail est envoyé à l'administrateur indiquant qu'une personne se trouve devant la caméra 
 
 Maquette
