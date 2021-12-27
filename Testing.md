@@ -44,7 +44,6 @@ Vous pouvez voir ci-dessus que nous avons un code coverage se rapprochant des 10
 Et donc notre code est bel et bien testé, fonctionnel et proche de la perfection.
 
 
-_Qu'avez-vous réalisé comme tests ? Quand ? De Quel type ? Quel code coverage est obtenu?_
 
 ## Tests d'intégration
 
