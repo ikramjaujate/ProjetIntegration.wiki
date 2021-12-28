@@ -56,6 +56,7 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 29 Implementing Dark Mode In React Apps Using styled-components. (2020, 2 mai). Smashing Magazine. Consulté le 21 novembre 2021, à l’adresse https://www.smashingmagazine.com/2020/04/dark-mode-react-apps-styled-components/
 * 30 atlassian. (2021, 22 mars). GitHub - atlassian/react-beautiful-dnd: Beautiful and accessible drag and drop for lists with React. GitHub. Consulté le 28 novembre 2021, à l’adresse https://github.com/atlassian/react-beautiful-dnd
 * 31 Hossain, A. (2020, 3 mai). Advanced ReactJS : Drag and drop to re order a list with react beautiful dnd library. YouTube. Consulté le 28 novembre 2021, à l’adresse https://www.youtube.com/watch?v=y1w6C9A5a2A
+* 32 Gowtham, S. (2020, 29 mars). How to refresh a Page in React. Reactgo. Consulté le 12 décembre 2021, à l’adresse https://reactgo.com/react-refresh-page/
 
 ## ♻ Backend Node
 * 1 https://javascript.plainenglish.io/how-to-write-postgresql-queries-for-node-js-714393c3fc04 ➝ Postgresql dans Node js
@@ -82,6 +83,10 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 22 Nalpas, M. (2021, 14 octobre). Referer and Referrer-Policy best practices. Web.Dev. Consulté le 15 novembre 2021, à l’adresse https://web.dev/referrer-best-practices/
 * 23 Referrer-Policy - HTTP. (s. d.). MDN Web Docs. Consulté le 15 novembre 2021, à l’adresse https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy
 * 24 Using Helmet to remove the X-Powered-By header. (s. d.). O’Reilly. Consulté le 15 novembre 2021, à l’adresse https://www.oreilly.com/library/view/nodejs-web-development/9781788626859/5e7681a1-3ff2-4830-a035-d8a8755ce00b.xhtml
+* 25 Huang, J. (2020, 11 juin). How to Build a Node.js Error-handling System. Toptal Engineering Blog. Consulté le 13 décembre 2021, à l’adresse https://www.toptal.com/nodejs/node-js-error-handling
+* 26 Error : EPERM : operation not permitted, open « C : \Users\username\.node_repl_history » · Issue #5261 · nodejs/node. (2016, 16 février). GitHub. Consulté le 21 décembre 2021, à l’adresse https://github.com/nodejs/node/issues/5261
+* 27 npm : folder-encrypt. (2020, 15 janvier). Npm. Consulté le 21 décembre 2021, à l’adresse https://www.npmjs.com/package/folder-encrypt
+* 28 How can I wait In Node.js (JavaScript) ? l need to pause for a period of time. (2013, 10 janvier). Stack Overflow. Consulté le 21 décembre 2021, à l’adresse https://stackoverflow.com/questions/14249506/how-can-i-wait-in-node-js-javascript-l-need-to-pause-for-a-period-of-time
 
 ## 🐍 Backend Python
 * 1 https://stackoverflow.com/questions/29882642/how-to-run-a-flask-application ➝ Lancer une application flask
@@ -104,6 +109,14 @@ Multiple modals overlay. (2013, 10 octobre). Stack Overflow. Consulté le 8 déc
 * 3 https://www.postgresqltutorial.com/postgresql-list-users/ ➝ PostgreSQL users
 * 4 https://kb.objectrocket.com/postgresql/how-to-run-an-sql-file-in-postgres-846 ➝ SQL file in Postgres
 * 5 https://ldarren.medium.com/number-of-ways-to-setup-database-in-github-actions-2cd48df9faae ➝ Setup PostgreSQL explanation
+* 6 PostgreSQL Tutorial. (s. d.). PostgreSQL Transaction. Consulté le 19 décembre 2021, à l’adresse https://www.postgresqltutorial.com/postgresql-transaction/
+* 7 PostgreSQL Tutorial. (s. d.). PL/pgSQL For Loop. Consulté le 19 décembre 2021, à l’adresse https://www.postgresqltutorial.com/plpgsql-for-loop/
+* 8 PostgreSQL function for last inserted ID. (2010, 31 mai). Stack Overflow. Consulté le 19 décembre 2021, à l’adresse https://stackoverflow.com/questions/2944297/postgresql-function-for-last-inserted-id
+* 9 Can I use return value of INSERT. . . RETURNING in another INSERT? (2011, 3 juillet). Stack Overflow. Consulté le 19 décembre 2021, à l’adresse https://stackoverflow.com/questions/6560447/can-i-use-return-value-of-insert-returning-in-another-insert
+* 10 PostgreSQL Tutorial. (s. d.). PostgreSQL CREATE PROCEDURE. Consulté le 19 décembre 2021, à l’adresse https://www.postgresqltutorial.com/postgresql-create-procedure/
+* 11 PostgreSQL. (2013, 7 février). Transactions. PostgreSQL Documentation. Consulté le 19 décembre 2021, à l’adresse https://www.postgresql.org/docs/8.3/tutorial-transactions.html
+* 12 node-postgres. (s. d.). Transactions. Consulté le 19 décembre 2021, à l’adresse https://node-postgres.com/features/transactions/
+* 13 postgresql — ne peut pas insérer plusieurs commandes dans une instruction préparée. (2017, 24 mai). it-swarm-fr. Consulté le 19 décembre 2021, à l’adresse https://www.it-swarm-fr.com/fr/postgresql/ne-peut-pas-inserer-plusieurs-commandes-dans-une-instruction-preparee/l966396882/
 
 ## 🛠 Test 
 * 1 https://mochajs.org/ ➝ Mocha test nodejs
